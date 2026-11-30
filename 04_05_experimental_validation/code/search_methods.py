@@ -19,5 +19,5 @@ for key,query in queries.items():
  except Exception as e:log.append({'search_id':key,'query':query,'date':AS_OF,'url':url,'status':'ACCESS_FAILED','error':str(e)})
  time.sleep(.3)
 write_json(out/'search_log.json',log)
-if hits:write_csv(ROOT/'06_manuscript/result/validation/table/audit/method_search_hits.csv',hits)
+if hits:write_csv(ROOT/'07_quality_control/result/validation/table/audit/method_search_hits.csv',hits)
 print(json.dumps({'queries':len(log),'successful':sum(r['status']=='SUCCESS' for r in log),'discovery_hits_with_repeated_query_matches':len(hits)}))

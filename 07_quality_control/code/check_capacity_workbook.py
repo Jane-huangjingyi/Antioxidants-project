@@ -35,5 +35,5 @@ for name in z.namelist():
         errors += [(name,c.attrib['r']) for c in E.fromstring(z.read(name)).iter() if c.tag.endswith('}c') and c.attrib.get('t')=='e']
 assert not errors,errors
 out=dict(status='PASS',worksheet_count=len(names),new_sheet_rows=dict(zip(names[:5],expected)),error_cells=errors)
-(R/'06_manuscript/result/qc/table/audit/workbook_package_qc.json').write_text(json.dumps(out,indent=2)+'\n')
+(R/'07_quality_control/result/qc/table/audit/workbook_package_qc.json').write_text(json.dumps(out,indent=2)+'\n')
 print(json.dumps(out))

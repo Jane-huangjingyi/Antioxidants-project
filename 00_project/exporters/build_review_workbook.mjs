@@ -16,7 +16,7 @@ const specs=[
  ['Capacity model inputs','03_candidate_selection/01_activity_model/results/Model_Input_Candidates.csv',['candidate_id','compound','doi','molar_mean_candidate','molar_SD_candidate','reported_plus_minus','reported_error_scale','error_type','independent_experiments_as_reported','variance_of_mean_candidate','variance_assumptions','vehicle','source_form','model_status','human_review_status']],
  ['Endpoint definitions','04_05_experimental_validation/01_endpoint_definition/results/Endpoint_Method_Comparison.csv',null],
  ['Chemical observations','06_manuscript/result/table/evidence/chemical_observation_index.csv',null],
- ['Methods','06_manuscript/result/validation/table/method_comparison.csv',null],
+ ['Methods','07_quality_control/result/validation/table/method_comparison.csv',null],
  ['Manuscript claims','06_manuscript/result/table/manuscript/audit/Manuscript_Claim_Map.csv',null],
  ['Researcher decisions','03_candidate_selection/config/researcher_decisions.csv',null],
  ['Source directory','06_manuscript/result/table/evidence/source_file_index.csv',null],
@@ -58,5 +58,5 @@ const inspection=await wb.inspect({kind:'sheet',include:'id,name',maxChars:2500}
 const out=path.join(root,'06_manuscript/result/table/manuscript/Candidate_Review_Workbook.xlsx');
 await(await SpreadsheetFile.exportXlsx(wb)).save(out);
 await fs.rm(`${out}.inspect.ndjson`,{force:true});
-await fs.writeFile(path.join(root,'06_manuscript/result/qc/table/audit/workbook_export_qc.json'),JSON.stringify({status:'EXPORTED',tabs:counts,inspection:inspection.ndjson,formulas:'NONE_STATIC_SOURCE_LINKED_SNAPSHOT'},null,2)+'\n');
+await fs.writeFile(path.join(root,'07_quality_control/result/qc/table/audit/workbook_export_qc.json'),JSON.stringify({status:'EXPORTED',tabs:counts,inspection:inspection.ndjson,formulas:'NONE_STATIC_SOURCE_LINKED_SNAPSHOT'},null,2)+'\n');
 console.log(`Exported ${out}; ${counts.length+1} worksheets.`);

@@ -167,7 +167,7 @@
 
 - 远程：`origin = https://github.com/Jane-huangjingyi/Antioxidants-project.git`。
 - 提交：**75 个**（2026-09-18 起）；最近提交集中在 2026-11-05 → 11-24（系统综述范围冻结 → Stage2 检索 → Results 1 可重复发布 → Part 1 论文与第一轮证据检查点 → 化合物证据账本 → 定向 ORAC 证据与酚酸试验 → 可编辑筛选流程图）。
-- 本地分支 10 个；当前 `codex/systematic-antioxidant-evidence-20261117`（与 origin 同步）。按 [branch_inventory.json](06_manuscript/result/qc/table/audit/branch_inventory.json)（2026-11-05 审计）：phase1c 治理 / AFF-0061 批次 / Track B / repository-review 等 7 个分支已包含在布局基线 `c6bca4d` 中，保留为可追溯里程碑，不重复合并；`codex/food-candidate-manuscript-workflow-20261105` 与当前分支为活动工作链。
+- 本地分支 10 个；当前 `codex/systematic-antioxidant-evidence-20261117`（与 origin 同步）。按 [branch_inventory.json](07_quality_control/result/qc/table/audit/branch_inventory.json)（2026-11-05 审计）：phase1c 治理 / AFF-0061 批次 / Track B / repository-review 等 7 个分支已包含在布局基线 `c6bca4d` 中，保留为可追溯里程碑，不重复合并；`codex/food-candidate-manuscript-workflow-20261105` 与当前分支为活动工作链。
 - **main = `d29a693`，是较旧祖先**；[Git_Workflow.md](00_project/Git_Workflow.md) 给出经显式批准后的 `--ff-only` 集成路径（指令而非已执行操作；不强制推送、不改远程默认）。
 - **未提交改动（3 项）**：
   1. `Latest_Results.md` 修改（+2 行：链接新体内机制证据图）；

@@ -16,7 +16,7 @@
     "model": "06_manuscript/result/model/selection",
     "document": "06_manuscript/result/document/manuscript",
     "document_evidence": "06_manuscript/result/document/evidence",
-    "qc": "06_manuscript/result/qc",
-    "validation": "06_manuscript/result/validation"
+    "qc": "07_quality_control/result/qc",
+    "validation": "07_quality_control/result/validation"
   }
 }

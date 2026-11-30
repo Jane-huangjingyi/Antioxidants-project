@@ -22,4 +22,4 @@ git switch --track origin/codex/food-candidate-manuscript-workflow-20261105
 python run_pipeline.py --tables-only
 ```
 
-Future changes should use one purpose-specific branch from the agreed current authority, retain source baselines, and commit only reviewed scope. See `06_manuscript/result/qc/table/audit/branch_inventory.json` for actual tips and containment.
+Future changes should use one purpose-specific branch from the agreed current authority, retain source baselines, and commit only reviewed scope. See `07_quality_control/result/qc/table/audit/branch_inventory.json` for actual tips and containment.
