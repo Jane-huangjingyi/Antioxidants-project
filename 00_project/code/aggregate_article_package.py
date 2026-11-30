@@ -6,7 +6,7 @@ import shutil, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from project_paths import ROOT, table, DOC
-MAIN_TAB = ROOT / "result/table/main"
+MAIN_TAB = ROOT / "06_manuscript/result/table/main"
 MAIN_TAB.mkdir(parents=True, exist_ok=True)
 TABLES = [
  (table("manuscript") / "Table_1_Discovery_and_Selection_Flow.csv", "Table_1_Discovery_and_Selection_Flow.csv"),
@@ -22,4 +22,4 @@ DOCS = ["01_methods_working.md", "04_part1_manuscript_sections.md", "Methods.md"
 for d in DOCS:
     shutil.copy2(ROOT / "06_manuscript" / d, DOC / d)
 print("main tables:", len(TABLES), "| article docs copied:", len(DOCS))
-print("result/table/main:", sorted(p.name for p in MAIN_TAB.iterdir()))
+print("06_manuscript/result/table/main:", sorted(p.name for p in MAIN_TAB.iterdir()))

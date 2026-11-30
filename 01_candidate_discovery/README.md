@@ -12,4 +12,4 @@ To extend discovery, record the database/export version, query/date, raw record 
 
 **Manuscript link:** Methods 1 and Table 1 describe the actual enumeration and coverage boundary. Results must distinguish discovery records, candidate profiles and independent studies.
 
-**Handoff.** Open the [discovery register](../result/table/discovery/discovery_register.csv) for the full roster and send its stable candidate identifiers to [02 evidence and identity review](../02_identity_and_evidence/README.md). Check that the literal seed identifiers and the twelve inherited exclusions remain traceable.
+**Handoff.** Open the [discovery register](../06_manuscript/result/table/discovery/discovery_register.csv) for the full roster and send its stable candidate identifiers to [02 evidence and identity review](../02_identity_and_evidence/README.md). Check that the literal seed identifiers and the twelve inherited exclusions remain traceable.

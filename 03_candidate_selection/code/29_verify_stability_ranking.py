@@ -3,8 +3,8 @@ import csv, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
-T = ROOT / "result/table/selection"
-FIG = ROOT / "result/figure/selection/stability_priority_ranking_2026-11-30"
+T = ROOT / "06_manuscript/result/table/selection"
+FIG = ROOT / "06_manuscript/result/figure/selection/stability_priority_ranking_2026-11-30"
 ok = True
 def check(n, c):
     global ok; print(("PASS " if c else "FAIL ") + n); ok = ok and c

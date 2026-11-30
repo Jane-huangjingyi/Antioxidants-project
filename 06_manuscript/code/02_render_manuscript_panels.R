@@ -11,7 +11,7 @@ RANK_PANEL_HEIGHT <- 7
 DPI <- 300
 COLOR <- c(evidence = "#165A7C", candidate = "#236B58", prior = "#64748B",
            sensitivity = "#AA6329", ink = "#183143", line = "#CBD5E1")
-OUT <- "result/figure/supplementary"
+OUT <- "06_manuscript/result/figure/supplementary"
 dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 theme_set(theme_minimal(base_family = FONT, base_size = FONT_SIZE) +
             theme(panel.grid.minor = element_blank(), text = element_text(color = COLOR[["ink"]]),
@@ -25,10 +25,10 @@ export_panel <- function(plot, name, height = HEIGHT) {
 
 evidence <- "02_identity_and_evidence"
 model <- "03_candidate_selection"
-discover <- read.csv("result/table/discovery/discovery_register.csv")
+discover <- read.csv("06_manuscript/result/table/discovery/discovery_register.csv")
 profiles <- read.csv(file.path(evidence, "results/candidate_evidence_profiles.csv"))
-summary <- jsonlite::read_json(file.path(evidence, "result/table/audit/Screening_QC.json"))
-batches <- jsonlite::read_json(file.path(evidence, "result/table/audit/Fulltext_Batch_Summary.json"))
+summary <- jsonlite::read_json(file.path(evidence, "06_manuscript/result/table/audit/Screening_QC.json"))
+batches <- jsonlite::read_json(file.path(evidence, "06_manuscript/result/table/audit/Fulltext_Batch_Summary.json"))
 
 count_plot <- function(frame, caption, color) {
   frame$stage <- factor(frame$stage, levels = rev(frame$stage))
@@ -56,7 +56,7 @@ literature <- data.frame(stage = c("Title and abstract", "Title only", "Priority
 export_panel(count_plot(literature, "Recorded review scopes are targeted checks. Final inclusion has not been adjudicated.",
                         COLOR[["evidence"]]), "figure1-2_literature_screening")
 
-validation <- jsonlite::read_json(file.path(model, "result/model/02_whole_doi_validation.json"))$models
+validation <- jsonlite::read_json(file.path(model, "06_manuscript/result/model/02_whole_doi_validation.json"))$models
 series <- c("Prior fit", "Plus 2021 conditional source", "Plus both sources (sensitivity)")
 model_metrics <- data.frame(
   analysis = factor(series, levels = rev(series)),
@@ -72,7 +72,7 @@ export_panel(ggplot(model_metrics, aes(rmse, analysis)) +
                                     "estimable observations using whole-DOI holdouts.")),
              "figure2-1_model_validation")
 
-ranks <- read.csv(file.path(model, "result/table/03_rank_sensitivity.csv"))
+ranks <- read.csv(file.path(model, "06_manuscript/result/table/03_rank_sensitivity.csv"))
 selected <- ranks$plus_both_sensitivity <= 20 | ranks$candidate_id == "AFF-0104"
 plot_ranks <- ranks[selected, ]
 plot_ranks <- plot_ranks[order(plot_ranks$plus_both_sensitivity), ]

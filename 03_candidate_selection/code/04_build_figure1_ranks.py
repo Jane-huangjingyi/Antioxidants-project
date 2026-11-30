@@ -6,8 +6,8 @@ from pathlib import Path
 from statistics import median
 
 STEP = Path(__file__).resolve().parents[1]
-TABLE = STEP / "result/table"
-EVIDENCE = STEP.parent / "result/table/evidence"
+TABLE = STEP / "06_manuscript/result/table"
+EVIDENCE = STEP.parent / "06_manuscript/result/table/evidence"
 MAX_RANK_SHIFT = 10
 SD_TYPES = {"SD", "SD_TRIPLICATE_EXPERIMENTS"}
 SCENARIOS = ("plus_2021_conditionally", "prior", "plus_both_sensitivity",

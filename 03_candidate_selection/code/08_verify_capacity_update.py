@@ -5,7 +5,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
 RUN = ROOT / "03_candidate_selection/12_evidence_expansion/run_carthamus_2026-11-27"
 INTAKE = ROOT / "03_candidate_selection/12_evidence_expansion/intake_carthamus_2026-11-27.csv"
-FIG = ROOT / "result/figure/selection/capacity_update_carthamus_2026-11-27"
+FIG = ROOT / "06_manuscript/result/figure/selection/capacity_update_carthamus_2026-11-27"
 ok = True
 def check(name, cond):
     global ok

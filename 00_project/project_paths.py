@@ -10,6 +10,6 @@ _cfg = json.loads((ROOT / "config/paths.json").read_text(encoding="utf-8"))["res
 def fig(key): return ROOT / _cfg["figure"][key]
 def table(key): return ROOT / _cfg["table"][key]
 FIG_MAIN = fig("main"); FIG_SELECTION = fig("selection"); FIG_EVIDENCE = fig("evidence"); FIG_SUPP = fig("supplementary")
-TAB_DISCOVERY = table("discovery"); TAB_EVIDENCE = table("evidence"); TAB_SELECTION = table("selection"); TAB_MANUSCRIPT = table("manuscript")
+TAB_DISCOVERY = table("discovery"); TAB_EVIDENCE = table("evidence"); TAB_SELECTION = table("selection"); TAB_MANUSCRIPT = table("manuscript"); TAB_MAIN = table("main")
 MODEL = ROOT / _cfg["model"]; DOC = ROOT / _cfg["document"]; DOC_EVIDENCE = ROOT / _cfg["document_evidence"]
 QC = ROOT / _cfg["qc"]; VALIDATION = ROOT / _cfg["validation"]

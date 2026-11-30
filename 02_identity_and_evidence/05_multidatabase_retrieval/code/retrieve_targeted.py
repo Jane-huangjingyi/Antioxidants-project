@@ -5,7 +5,7 @@ from retrieve_pubmed import CACHE, ROOT, CUTOFF, METHOD, search, terms, write
 
 def main():
     CACHE.mkdir(parents=True, exist_ok=True)
-    source = ROOT/'result/table/evidence/candidate_evidence_profiles.csv'
+    source = ROOT/'06_manuscript/result/table/evidence/candidate_evidence_profiles.csv'
     with source.open(encoding='utf-8-sig',newline='') as handle:
         profiles = list(csv.DictReader(handle))
     queries, audit, links = [], [], []

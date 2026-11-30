@@ -39,7 +39,7 @@ STYLE <- theme_minimal(base_family = FONT, base_size = BASE_SIZE) +
 
 save_pair <- function(plot, name, width, height) {
   for (format in c("png", "svg")) {
-    folder <- file.path("result/figure/supplementary", name, "analysis_v0.1")
+    folder <- file.path("06_manuscript/result/figure/supplementary", name, "analysis_v0.1")
     dir.create(folder, recursive = TRUE, showWarnings = FALSE)
     filename <- file.path(folder, paste0(name, ".", format))
     if (format == "png") {

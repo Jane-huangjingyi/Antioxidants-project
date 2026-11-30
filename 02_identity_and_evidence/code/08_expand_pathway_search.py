@@ -9,7 +9,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-TBL = ROOT / "result/table/evidence"
+TBL = ROOT / "06_manuscript/result/table/evidence"
 
 COMPOUND = {
  "Quercetin": ["quercetin"], "Catechin": ["catechin"], "Hesperetin": ["hesperetin"],

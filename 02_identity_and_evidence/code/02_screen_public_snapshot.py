@@ -29,8 +29,8 @@ FOOD = re.compile(r"\b(?:food|dietary|edible|fruit|vegetable|tea|coffee|cocoa|gr
 FACTORS = re.compile(r"\b(?:processing|storage|temperature|ripening|cultivar|stability|solvent|ph|extraction|cooking|fermentation)\b")
 METHOD_PATTERNS = {tag:re.compile(expr) for tag,expr in METHODS.items()}
 REFERENCE = HERE.parent/"inputs/provenance/results1_v1.0"
-PROFILE_FILE = HERE.parent/"result/table/candidate_evidence_profiles.csv"
-TABLE = HERE.parent/"result/table"
+PROFILE_FILE = HERE.parent/"06_manuscript/result/table/candidate_evidence_profiles.csv"
+TABLE = HERE.parent/"06_manuscript/result/table"
 AUDIT = TABLE/"audit"
 SEARCH_ALIASES = HERE.parent/"06_machine_screening/Search_Alias_Leads.csv"
 
@@ -236,7 +236,7 @@ def main():
     for item in rows(REFERENCE/"original_observations.csv"):
         index[item["doi"]].add(item["assay"])
     rank_counts = Counter(r["doi"] for r in rows(REFERENCE/"assay_specific_reference_ranks.csv"))
-    model_counts = Counter(r["doi"] for r in rows(ROOT/"result/table/selection/01_connected_model_input.csv"))
+    model_counts = Counter(r["doi"] for r in rows(ROOT/"06_manuscript/result/table/selection/01_connected_model_input.csv"))
     for doi in model_counts:
         index.setdefault(doi,set()).add("ORAC-FL")
     save(TABLE/"03_quantitative_report_crosswalk.csv",[

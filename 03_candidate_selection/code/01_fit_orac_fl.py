@@ -8,9 +8,9 @@ from statistics import median, stdev
 import sys
 
 HERE = Path(__file__).resolve().parent
-TABLE = HERE.parent / "result/table"
+TABLE = HERE.parent / "06_manuscript/result/table"
 AUDIT = TABLE / "audit"
-MODEL = HERE.parent / "result/model"
+MODEL = HERE.parent / "06_manuscript/result/model"
 BASE = HERE.parent / "08_capacity_review_validation"
 sys.path.insert(0, str(HERE.parent / "06_verified_source_update"))
 from fit_verified_source_diagnostics import design, fit_shrunk_paper_effects, np
@@ -179,7 +179,7 @@ def main():
         by_study[key].append(float(v))
         if r["applied_cv"] is not None:
             by_study_cv[key].append(r["applied_cv"])
-    names = {r["candidate_id"]:r["compound_name"] for r in read(HERE.parents[1]/"result/table/evidence/candidate_evidence_profiles.csv")}
+    names = {r["candidate_id"]:r["compound_name"] for r in read(HERE.parents[1]/"06_manuscript/result/table/evidence/candidate_evidence_profiles.csv")}
     output=[]
     for cid in sorted(ids,key=lambda cid:ranks["updated_cv"][cid]):
         values = [median(v) for (c,d),v in by_study.items() if c==cid]

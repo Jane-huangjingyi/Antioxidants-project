@@ -12,7 +12,7 @@ if (.Platform$OS.type=="windows") windowsFonts(Arial=windowsFont("Arial"))
 STYLE <- theme_minimal(base_family=FONT,base_size=BASE_SIZE)+theme(panel.grid.minor=element_blank(),plot.title=element_text(size=TITLE_SIZE,face="bold"),plot.caption=element_text(hjust=0),plot.margin=margin(12,15,12,12))
 save_pair <- function(plot,name,width,height) {
  for (format in c("png","svg")) {
-  folder <- file.path("result/figure/supplementary",name,"analysis_v0.1")
+  folder <- file.path("06_manuscript/result/figure/supplementary",name,"analysis_v0.1")
   dir.create(folder,recursive=TRUE,showWarnings=FALSE)
   path <- file.path(folder,paste0(name,".",format))
   if (format=="png") ggsave(path,plot,width=width,height=height,dpi=DPI,bg=BACKGROUND)
@@ -25,7 +25,7 @@ long <- do.call(rbind,lapply(c("baseline","OLS","Huber"),function(model) data.fr
 p <- ggplot(long,aes(observed,predicted,color=model))+geom_abline(intercept=0,slope=1,color="#AAAAAA",linetype="dashed")+geom_point(size=POINT_SIZE,alpha=.8)+facet_wrap(~model,nrow=1)+scale_color_manual(values=COLORS)+STYLE+guides(color="none")+labs(title="Leave-paper-out model comparison",subtitle="35 matched observations; previously observed candidate identities",x="Observed log reference capacity",y="Held-out log-location prediction",caption="Exploratory cross-protocol references; new-paper effect assumed to equal the training mean.")
 save_pair(p,"Evidence_Model_Heldout",11,4.5)
 r <- read.csv(file.path(input,"Candidate_Model_Sensitivity.csv"))
-profiles <- read.csv("result/table/evidence/candidate_evidence_profiles.csv")
+profiles <- read.csv("06_manuscript/result/table/evidence/candidate_evidence_profiles.csv")
 r$compound <- profiles$compound_name[match(r$candidate_id,profiles$candidate_id)]
 stopifnot(nrow(r)==34,!anyNA(r$compound))
 r <- r[order(r$OLS_component_order,r$candidate_id),]

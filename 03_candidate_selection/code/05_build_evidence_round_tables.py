@@ -10,10 +10,10 @@ from importlib import import_module
 rank_builder = import_module("04_build_figure1_ranks")
 STEP = Path(__file__).resolve().parents[1]
 ROOT = STEP.parent
-TABLE = STEP / "result/table"
+TABLE = STEP / "06_manuscript/result/table"
 IDENTITY = ROOT / "02_identity_and_evidence"
 BASELINE = "e4c300c4220a8c671d899149ae079336dabfbebc"
-RANK_PATH = "result/table/selection/04_figure1_candidate_ranks.csv"
+RANK_PATH = "06_manuscript/result/table/selection/04_figure1_candidate_ranks.csv"
 SCOPED = {
     "CACHED_XML_SCOPE_RECORDED", "PUBLIC_FULLTEXT_SCOPE_RECORDED",
     "REUSE_RECORDED_SCOPE", "SCOPED_REVIEW_THIS_BATCH",
@@ -42,8 +42,8 @@ def main():
                         "download_raw/stage2_machine_screening/ORAC_Fulltext_Batches.csv")
     args = parser.parse_args()
     read = rank_builder.read
-    profiles = {r["candidate_id"]: r for r in read(IDENTITY / "result/table/candidate_evidence_profiles.csv")}
-    coverage = {r["candidate_id"]: r for r in read(IDENTITY / "result/table/01_candidate_report_coverage.csv")}
+    profiles = {r["candidate_id"]: r for r in read(IDENTITY / "06_manuscript/result/table/candidate_evidence_profiles.csv")}
+    coverage = {r["candidate_id"]: r for r in read(IDENTITY / "06_manuscript/result/table/01_candidate_report_coverage.csv")}
     first_sha, first = snapshot(BASELINE)
     current = {r["candidate_id"]: r for r in read(ROOT / RANK_PATH)}
     assert profiles.keys() == coverage.keys() == current.keys()

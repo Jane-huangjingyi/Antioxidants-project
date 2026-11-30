@@ -68,7 +68,7 @@ def main():
     assert not out.exists(), "Choose an unused output directory."
     base = readjson(REFERENCE / "evidence_snapshot.json")
     profiles = {r["candidate_id"]:r["compound_name"] for r in readcsv(
-        ROOT / "result/table/evidence/candidate_evidence_profiles.csv")}
+        ROOT / "06_manuscript/result/table/evidence/candidate_evidence_profiles.csv")}
     existing = {(r["candidate_id"],r["doi"],r["assay"],r["locator"]) for r in base["observations"]}
     source_ids = {r["source_id"] for r in base["observations"]}
     combined = list(base["observations"])

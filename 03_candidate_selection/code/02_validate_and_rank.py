@@ -161,7 +161,7 @@ def ranking(base, conditional, protocol, profiles):
 
 
 def main():
-    profiles = {r["candidate_id"]:r for r in read(IDENTITY/"result/table/candidate_evidence_profiles.csv")}
+    profiles = {r["candidate_id"]:r for r in read(IDENTITY/"06_manuscript/result/table/candidate_evidence_profiles.csv")}
     reviews = {r["doi"]:r for r in read(FOLLOWUP/"Source_Review.csv")}
     counts, batch = review_queue(reviews)
     prior_path = model.TABLE/"01_connected_model_input.csv"

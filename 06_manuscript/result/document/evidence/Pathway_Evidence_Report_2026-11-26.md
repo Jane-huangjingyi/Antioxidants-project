@@ -2,14 +2,14 @@
 
 **Question.** Which pathways does each of the 12 rank-stable candidates participate in, which study reports it, where is the evidence in the original report, and which pathways overlap across compounds?
 
-**Source of truth.** The checked mechanism evidence map [04_candidate_in_vivo_mechanism_evidence.csv](../../result/table/evidence/04_candidate_in_vivo_mechanism_evidence.csv) (28 observations, 26 primary reports) and its [narrative](../../result/table/evidence/04_candidate_in_vivo_mechanism_evidence.md). Every assignment below is grounded only in the recorded `molecular_node`, `pathway_or_process` and `redox_endpoint` fields. **All 28 rows remain `NOT_REVIEWED` / `change_applied=NO`.** This report organizes existing evidence; it does not approve any claim or add new literature.
+**Source of truth.** The checked mechanism evidence map [04_candidate_in_vivo_mechanism_evidence.csv](../../table/evidence/04_candidate_in_vivo_mechanism_evidence.csv) (28 observations, 26 primary reports) and its [narrative](../../table/evidence/04_candidate_in_vivo_mechanism_evidence.md). Every assignment below is grounded only in the recorded `molecular_node`, `pathway_or_process` and `redox_endpoint` fields. **All 28 rows remain `NOT_REVIEWED` / `change_applied=NO`.** This report organizes existing evidence; it does not approve any claim or add new literature.
 
 **Deliverables.**
-- Compound × pathway × study inventory: [05_compound_pathway_inventory.csv](../../result/table/evidence/05_compound_pathway_inventory.csv) (55 rows; one row per observation–pathway assignment, with DOI, PMID, source locator, study type, evidence grade and boundary).
-- Controlled vocabulary: [Pathway_Dictionary.csv](../../result/table/evidence/audit/Pathway_Dictionary.csv).
-- Overlap counts: [06_pathway_overlap_counts.csv](../../result/table/evidence/06_pathway_overlap_counts.csv).
-- Figures (PNG + editable SVG): [evidence matrix](../../result/figure/evidence/pathway_evidence_matrix.png) · [set sizes](../../result/figure/evidence/pathway_set_sizes.png) · [UpSet](../../result/figure/evidence/pathway_upset_signaling.png).
-- Generator: [05_render_pathway_figures.R](../code/05_render_pathway_figures.R).
+- Compound × pathway × study inventory: [05_compound_pathway_inventory.csv](../../table/evidence/05_compound_pathway_inventory.csv) (55 rows; one row per observation–pathway assignment, with DOI, PMID, source locator, study type, evidence grade and boundary).
+- Controlled vocabulary: [Pathway_Dictionary.csv](../../table/evidence/audit/Pathway_Dictionary.csv).
+- Overlap counts: [06_pathway_overlap_counts.csv](../../table/evidence/06_pathway_overlap_counts.csv).
+- Figures (PNG + editable SVG): [evidence matrix](../../figure/evidence/pathway_evidence_matrix.png) · [set sizes](../../figure/evidence/pathway_set_sizes.png) · [UpSet](../../figure/evidence/pathway_upset_signaling.png).
+- Generator: [05_render_pathway_figures.R](../../../../02_identity_and_evidence/code/05_render_pathway_figures.R).
 
 ## Method and evidence grading
 
@@ -54,7 +54,7 @@ Compound members per pathway (solid): P1 = Quercetin, Genistein, Hesperidin, Myr
 | P8 | Glutathione | 1 |
 | (no solid signaling pathway) | Catechin, p-Coumaric acid, L-Ascorbic acid | 3 |
 
-Catechin and p-Coumaric acid have NRF2 associations only at abstract level (ME12-04, ME12-10), so they fall out of the solid signaling set; L-Ascorbic acid has no protein-target pathway (Gulo is a model genotype). See the [UpSet figure](../../result/figure/evidence/pathway_upset_signaling.png) and the [full evidence matrix](../../result/figure/evidence/pathway_evidence_matrix.png) (which retains abstract-only cells in a distinct color so nothing is hidden).
+Catechin and p-Coumaric acid have NRF2 associations only at abstract level (ME12-04, ME12-10), so they fall out of the solid signaling set; L-Ascorbic acid has no protein-target pathway (Gulo is a model genotype). See the [UpSet figure](../../figure/evidence/pathway_upset_signaling.png) and the [full evidence matrix](../../figure/evidence/pathway_evidence_matrix.png) (which retains abstract-only cells in a distinct color so nothing is hidden).
 
 ## Per-compound pathway summary (solid evidence; DOIs and locators in the inventory)
 
@@ -75,15 +75,15 @@ Catechin and p-Coumaric acid have NRF2 associations only at abstract level (ME12
 
 ## Figures
 
-1. [Pathway evidence matrix](../../result/figure/evidence/pathway_evidence_matrix.png) ([SVG](../../result/figure/evidence/pathway_evidence_matrix.svg)) — 11 pathways × 12 compounds, colored by highest recorded grade; `*` marks the hesperetin Fig. 8a concern. Signaling and redox families are faceted.
-2. [Pathway set sizes](../../result/figure/evidence/pathway_set_sizes.png) ([SVG](../../result/figure/evidence/pathway_set_sizes.svg)) — compounds per pathway, all-recorded vs solid.
-3. [UpSet of shared signaling pathways](../../result/figure/evidence/pathway_upset_signaling.png) ([SVG](../../result/figure/evidence/pathway_upset_signaling.svg)) — solid intersections (sets = pathways, elements = compounds).
+1. [Pathway evidence matrix](../../figure/evidence/pathway_evidence_matrix.png) ([SVG](../../figure/evidence/pathway_evidence_matrix.svg)) — 11 pathways × 12 compounds, colored by highest recorded grade; `*` marks the hesperetin Fig. 8a concern. Signaling and redox families are faceted.
+2. [Pathway set sizes](../../figure/evidence/pathway_set_sizes.png) ([SVG](../../figure/evidence/pathway_set_sizes.svg)) — compounds per pathway, all-recorded vs solid.
+3. [UpSet of shared signaling pathways](../../figure/evidence/pathway_upset_signaling.png) ([SVG](../../figure/evidence/pathway_upset_signaling.svg)) — solid intersections (sets = pathways, elements = compounds).
 
 A classical 12-set Venn is not readable (up to 4096 regions); the UpSet plot plus the matrix is the standard readable equivalent and preserves exact per-compound membership and counts.
 
 ## Limitations (must travel with any reuse)
 
-- All observations are `NOT_REVIEWED`; the P0 adjudication worksheet ([audit/P0_Mechanism_Adjudication_Worksheet_2026-11-26.md](../../result/table/evidence/audit/P0_Mechanism_Adjudication_Worksheet_2026-11-26.md)) proposes verdicts for quercetin, chlorogenic acid and hesperetin, pending researcher decision.
+- All observations are `NOT_REVIEWED`; the P0 adjudication worksheet ([audit/P0_Mechanism_Adjudication_Worksheet_2026-11-26.md](../../table/evidence/audit/P0_Mechanism_Adjudication_Worksheet_2026-11-26.md)) proposes verdicts for quercetin, chlorogenic acid and hesperetin, pending researcher decision.
 - **No direct binding target is established for any compound.** Functional participation (quercetin/NRF2 in vivo liver injury; chlorogenic acid/NRF2 ex vivo rings; glutathione/CFTR disposition) is pathway-level necessity in a model, not target confirmation.
 - Myricetin ME12-20: remodeling benefit was retained after cardiac NRF2 knockdown (which lacked a matched scramble arm) — NRF2 necessity is not supported for those endpoints; do not read P1 as causal there.
 - Hesperetin ME12-05 Fig. 8a is named in a separate retracted article's image-similarity concern (PMID 34428482); Fig. 8a-dependent claims stay out pending verification. The retraction applies to the melatonin article only.

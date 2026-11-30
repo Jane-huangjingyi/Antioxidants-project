@@ -1,7 +1,7 @@
 # Supplementary historical construct; not the current review-panel result.
 # Shared aesthetics only. Scientific filtering and transformations stay in each figure script.
 FIG_DPI <- 320
-FIGURE_OUTPUT_ROOT <- "result/figure/supplementary"
+FIGURE_OUTPUT_ROOT <- "06_manuscript/result/figure/supplementary"
 FIG_BACKGROUND <- "white"
 BASE_FONT_FAMILY <- "Arial"
 if(.Platform$OS.type == "windows") grDevices::windowsFonts(Arial=grDevices::windowsFont("Arial"))

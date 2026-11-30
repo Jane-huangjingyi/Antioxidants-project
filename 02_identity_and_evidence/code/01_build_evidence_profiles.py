@@ -3,7 +3,7 @@ from pathlib import Path
 import sys,collections,re
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT/'00_project'))
 from pipeline_io import *
-discovery=read_csv(ROOT/'result/table/discovery/discovery_register.csv')
+discovery=read_csv(ROOT/'06_manuscript/result/table/discovery/discovery_register.csv')
 cache=read_json(source('identity/phase2_pubchem_identity_cache.json'))
 extra_path=ROOT/'02_identity_and_evidence/inputs/pubchem_refresh.json';extra=read_json(extra_path) if extra_path.exists() else {}
 lit={r['candidate_id']:r for r in read_csv(source('data/literature_screening/master/Literature_Screening_Candidate_Master.csv'))}
@@ -30,7 +30,7 @@ for d in discovery:
  profiles.append(r)
  for n,e in enumerate(ex,1):record_index.append({'candidate_id':cid,'experiment_id':e['independent_experiment_id'],'doi':e['DOI'],'legacy_tier':e['H_ORAC_tier'],'legacy_eligibility':e['eligibility_status'],'raw_value':e['raw_reported_value'],'raw_unit':e['raw_unit'],'source_locator':'; '.join(e.get(k,'') for k in ['source_page','source_table','source_figure','source_supplement']),'source_table':locator('data/h_orac_stage25b/stage25b/Stage25B_HORAC_Experiment_Evidence.csv'),'note':'Record count is not an independent-study count; later source closure applies separately.'})
 assert len(profiles)==193
-write_csv(ROOT/'result/table/evidence/candidate_evidence_profiles.csv',profiles)
-write_csv(ROOT/'result/table/evidence/chemical_observation_index.csv',record_index)
-write_csv(ROOT/'result/table/evidence/latest_source_closure.csv',[dict(r,source_snapshot=locator('data/h_orac_stage25b/stage25b6d/Stage25B6D_Source_Closure.csv')) for r in read_csv(source('data/h_orac_stage25b/stage25b6d/Stage25B6D_Source_Closure.csv'))])
+write_csv(ROOT/'06_manuscript/result/table/evidence/candidate_evidence_profiles.csv',profiles)
+write_csv(ROOT/'06_manuscript/result/table/evidence/chemical_observation_index.csv',record_index)
+write_csv(ROOT/'06_manuscript/result/table/evidence/latest_source_closure.csv',[dict(r,source_snapshot=locator('data/h_orac_stage25b/stage25b6d/Stage25B6D_Source_Closure.csv')) for r in read_csv(source('data/h_orac_stage25b/stage25b6d/Stage25B6D_Source_Closure.csv'))])
 print('02: 193 identity/evidence profiles; independent-study closure kept distinct from publication proxies.')

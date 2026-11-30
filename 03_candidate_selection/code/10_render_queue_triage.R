@@ -2,7 +2,7 @@
 # Run: Rscript 03_candidate_selection/code/10_render_queue_triage.R
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
 d <- read.csv(file.path(root, "03_candidate_selection/12_evidence_expansion/queue_scope_triage_2026-11-27.csv"), stringsAsFactors = FALSE)
-figdir <- file.path(root, "result/figure/selection"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
+figdir <- file.path(root, "06_manuscript/result/figure/selection"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite) })
 cnt <- as.data.frame(table(d$scope))
 names(cnt) <- c("scope", "n")

@@ -57,7 +57,7 @@ def screen_qc():
 
 
 def readiness():
-    data = rows(ROOT/"result/table/selection/audit/Ranking_and_Variability.csv")
+    data = rows(ROOT/"06_manuscript/result/table/selection/audit/Ranking_and_Variability.csv")
     estimate = [float(r["between_DOI_adjusted_log_SD"]) for r in data if r["between_DOI_adjusted_log_SD"]]
     # Descriptive cohort benchmark. It is not an estimate of assay sampling variance.
     ref = median(estimate)
@@ -84,7 +84,7 @@ def readiness():
             report_coverage_factor=1-math.exp(-n/3),
             scoring_status="PENDING_EXPERIMENT_INDEPENDENCE_AND_REPORT_QUALITY"
         ))
-    save(ROOT/"result/table/selection/audit/Objective_Priority_Readiness.csv",sorted(output,key=lambda r:r["capacity_rank"]))
+    save(ROOT/"06_manuscript/result/table/selection/audit/Objective_Priority_Readiness.csv",sorted(output,key=lambda r:r["capacity_rank"]))
 
 
 if __name__=="__main__":

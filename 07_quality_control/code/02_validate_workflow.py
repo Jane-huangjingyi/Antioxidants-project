@@ -12,7 +12,7 @@ for r in manifest['records']:
  assert sha(p)==r['sha256'],'Source content changed: '+r['path']
 frozen=read_csv(source('data/h_orac_stage25b/frozen/Stage25B5_Frozen_Asset_SHA256_Manifest.csv'))
 for r in frozen:assert sha(source(r['asset_path']))==r['sha256'],r['asset_path']
-seeds=read_csv(ROOT/'result/table/discovery/discovery_register.csv');profiles=read_csv(ROOT/'result/table/evidence/candidate_evidence_profiles.csv');queue=read_csv(ROOT/'result/table/selection/top20_review_queue.csv');audit=read_csv(ROOT/'result/table/selection/all_candidate_decisions.csv')
+seeds=read_csv(ROOT/'06_manuscript/result/table/discovery/discovery_register.csv');profiles=read_csv(ROOT/'06_manuscript/result/table/evidence/candidate_evidence_profiles.csv');queue=read_csv(ROOT/'06_manuscript/result/table/selection/top20_review_queue.csv');audit=read_csv(ROOT/'06_manuscript/result/table/selection/all_candidate_decisions.csv')
 assert len(seeds)==204 and len(profiles)==193 and len({r['candidate_id'] for r in profiles})==193
 old=read_csv(source('data/candidate_universe/Antioxidant_Class_Candidate_Master.csv'))
 byid={r['candidate_id']:r for r in seeds}
@@ -29,13 +29,13 @@ for r in queue:
  original=cache.get(r['compound_name'],{})
  if original and any(str(original.get(k,''))!=str(p[v]) for k,v in [('PubChem_CID','CID'),('molecular_formula','MolecularFormula'),('InChIKey','InChIKey')]):conflicts.append(r['candidate_id'])
 assert not conflicts,conflicts
-tie=read_csv(ROOT/'result/table/selection/cutoff_tied_candidates.csv');assert len(tie)==12
+tie=read_csv(ROOT/'06_manuscript/result/table/selection/cutoff_tied_candidates.csv');assert len(tie)==12
 assert len(queue)==20 and len({r['candidate_id'] for r in queue})==20
 assert all((number(r['confirmed_independent_horac_studies']) or 0)>=1 for r in queue)
-ready=read_csv(ROOT/'result/table/selection/formal_lab_ready_panel.csv')
+ready=read_csv(ROOT/'06_manuscript/result/table/selection/formal_lab_ready_panel.csv')
 assert len(ready)<=20,'More than 20 approved materials: researcher must resolve; never silently truncate.'
 assert len(ready)==sum(r['formal_panel_eligible']=='YES' for r in audit)
-scenario=read_csv(ROOT/'result/table/selection/selection_sensitivity.csv');assert int(scenario[1]['eligible_count'])==9
+scenario=read_csv(ROOT/'06_manuscript/result/table/selection/selection_sensitivity.csv');assert int(scenario[1]['eligible_count'])==9
 # Independent analytical check: normalized triangular response has integral exactly 1 minute.
 spec=importlib.util.spec_from_file_location('kinetics',ROOT/'04_05_experimental_validation/code/03_analyze_kinetics.py');kin=importlib.util.module_from_spec(spec);spec.loader.exec_module(kin)
 assert kin.integrate([0,1,2],[1,.5,0])==1
@@ -49,7 +49,7 @@ except ValueError:pass
 bad=[dict(r,time_min='3') if r['well']=='A2' and r['time_min']=='2' else r for r in rows]
 try:kin.analyze(bad);raise AssertionError('Time-grid mismatch must fail')
 except ValueError:pass
-svg_files=[p for base in ['main','selection','evidence','supplementary'] for p in (ROOT/'result/figure'/base).rglob('*.svg')]
+svg_files=[p for base in ['main','selection','evidence','supplementary'] for p in (ROOT/'06_manuscript/result/figure'/base).rglob('*.svg')]
 for p in svg_files:
  tags=[x.tag.rsplit('}',1)[-1] for x in ET.fromstring(p.read_text(encoding='utf8')).iter()]
  assert 'text' in tags and 'image' not in tags,p

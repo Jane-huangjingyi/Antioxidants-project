@@ -60,7 +60,7 @@
 
 ### 01_candidate_discovery — 候选发现（5 个文件）
 - 入口 `code/01_build_universe.py`：只读取保留原始生成器中的字面策展声明（类别清单、名称、食物示例、排除），不执行遗留联网 / 排序代码；来源哈希写入每个重建种子行。
-- 输出 [discovery_register.csv](result/table/discovery/discovery_register.csv)：**204 条发现记录 = 191 原始种子 + 12 保留排除复筛 + 1 麦角硫因缺口补充**；谷胱甘肽旧「仅内源」排除因 Jones 1992 食物分析摘要重新开放。
+- 输出 [discovery_register.csv](06_manuscript/result/table/discovery/discovery_register.csv)：**204 条发现记录 = 191 原始种子 + 12 保留排除复筛 + 1 麦角硫因缺口补充**；谷胱甘肽旧「仅内源」排除因 Jones 1992 食物分析摘要重新开放。
 - 交接：稳定候选 ID → 02 身份与证据评审。
 
 ### 02_identity_and_evidence — 身份认定与证据评估（最大目录，2.9 GB）
@@ -74,7 +74,7 @@
   - `06_machine_screening/`（3 文件）：机筛 README 与入口说明；全量输出写入被忽略的 `download_raw/stage2_machine_screening/`。
 - `code/`（6 个脚本）：01_build_evidence_profiles → 02_screen_public_snapshot → 03_summarize_screening → 04_build_fulltext_batches（+ refresh_pubchem 等）。
 - `inputs/`（587 文件，463 MB）：`mechanism_evidence/`（251 文件，88 MB，AFF-0061 机制证据与治理，跟踪且字节不可变）、`source_corpus/`（327 MB，stage25a 本地语料被忽略）、`reference_collection/`（37 MB，157 候选框架 D1–D5 快照与来源闭合）、`catalogue_reference/Evidence_Catalog_2026-10-30.xlsx`（9.3 MB）、`provenance/`（**冻结 Results 1 v1.0 参考**：304 条原始观测、225 条测定内参考排序、证据快照、数据字典；原发布可从 commit `5ee3bc8` 回放）、`identity_reference/` + PubChem 刷新（20 评审候选 + 2 缺口化合物的官方属性响应）。
-- `result/table/`（14 个文件）：候选报告覆盖、证据角色线索、定量 DOI 交叉表、**新增（未提交）12 候选体内机制证据图**、候选证据 profiles、化学观测索引、最新来源闭合、来源文档 / 文件索引；audit/ 下机筛 QC、全文批次摘要、锚点召回。
+- `06_manuscript/result/table/`（14 个文件）：候选报告覆盖、证据角色线索、定量 DOI 交叉表、**新增（未提交）12 候选体内机制证据图**、候选证据 profiles、化学观测索引、最新来源闭合、来源文档 / 文件索引；audit/ 下机筛 QC、全文批次摘要、锚点召回。
 
 ### 03_candidate_selection — 容量建模与排序（386 文件，50.8 MB）
 - 主 README：[03 README](03_candidate_selection/README.md)。当前主链：`code/01_fit_orac_fl.py` → `code/02_validate_and_rank.py`；证据轮次表 `code/05_build_evidence_round_tables.py`；更新入口 `code/03_update_evidence.py --intake …`（只接受六门全过且 `APPROVED_FOR_NEXT_ANALYSIS` 的行，连接分析另需 `APPROVED_CONNECTED_FL`）。
@@ -94,13 +94,13 @@
 - 主 README：[06 README](06_manuscript/README.md)。
 - 工作文档：[01_methods_working.md](06_manuscript/01_methods_working.md)（Working Methods）、[04_part1_manuscript_sections.md](06_manuscript/04_part1_manuscript_sections.md)、[03_figure1_panel_order.md](06_manuscript/03_figure1_panel_order.md)、[Figure_Captions.md](06_manuscript/Figure_Captions.md)；历史描述性 [Methods.md](06_manuscript/Methods.md)（80 KB）与 [Results.md](06_manuscript/Results.md)。
 - `code/`（6 脚本）：01_build_manuscript_outputs（历史描述链）、02_render_manuscript_panels.R（组件预览）、03_build_working_results.py（生成 Results 1）、04_render_figure1.R、05_build_part1_manuscript.py（python-docx 装配）、06_render_screening_workflow.R（300 dpi PNG + 可编辑 SVG）。
-- `result/`：**[Manuscript_Part1_Nature_Communications.docx](result/document/manuscript/Manuscript_Part1_Nature_Communications.docx)**（154 KB，2026-11-23）、[02_results_working.md](result/document/manuscript/02_results_working.md)；figure/（6 组主图 PNG+SVG 对：figure1 总图、figure1a 筛选流程、figure1-1 发现、figure1-2 文献筛选、figure2-1 模型验证、figure2-2 排序稳定性 + supplementary/ 128 个文件）；table/（Candidate_Review_Workbook.xlsx、Table 1–3、Table S1、audit/Manuscript_Claim_Map.csv 声明-输入-代码-输出链映射）。
+- `result/`：**[Manuscript_Part1_Nature_Communications.docx](06_manuscript/result/document/manuscript/Manuscript_Part1_Nature_Communications.docx)**（154 KB，2026-11-23）、[02_results_working.md](06_manuscript/result/document/manuscript/02_results_working.md)；figure/（6 组主图 PNG+SVG 对：figure1 总图、figure1a 筛选流程、figure1-1 发现、figure1-2 文献筛选、figure2-1 模型验证、figure2-2 排序稳定性 + supplementary/ 128 个文件）；table/（Candidate_Review_Workbook.xlsx、Table 1–3、Table S1、audit/Manuscript_Claim_Map.csv 声明-输入-代码-输出链映射）。
 - 纪律：不得把计划步骤写成过去时「已做实验」；实验剂量反应 / 细胞获益 / 因果机制 Results 需要真实数据与科学评审。
 
 ### 07_quality_control — 科学与可重复性校验（32 文件）
 - 主 README：[07 README](07_quality_control/README.md)；状态：[workflow_qc.json](07_quality_control/workflow_qc.json)（as_of 2026-11-05，含 2026-11-12 来源扩展评估）+ [Workflow_QC.md](07_quality_control/Workflow_QC.md)：**PASS**。
 - 校验覆盖：983 登记来源 SHA256、191 字面种子重建、157 框架覆盖、参考分子式、候选/来源连接、选择门、cutoff 并列、10 个冻结资产、69 个 SVG 文本矢量无栅格、活动英文 Markdown 链接、合成 trace AUC 测试。
-- `code/`：01_build_indexes、02_validate_workflow（+1）；`result/table/audit/`：branch_inventory.json、descriptive_summary.json、determinism_qc.json、figure_export_registry.csv、workbook 导出 QC。
+- `code/`：01_build_indexes、02_validate_workflow（+1）；`06_manuscript/result/table/audit/`：branch_inventory.json、descriptive_summary.json、determinism_qc.json、figure_export_registry.csv、workbook 导出 QC。
 - `R_session_info.txt` 记录 R 会话 / 包版本；`local/`、`previews/` 被忽略。
 
 ### download_raw — 本地原始与过程数据（整体 git 忽略，约73 MB；2026-11-27 按步骤重组为 8 个文件夹）
@@ -120,16 +120,16 @@
 **发现与身份**
 - 204 条发现记录 → 193 个候选 profiles；191 个参考分子式；20 个评审候选 + 2 个缺口化合物有官方 PubChem 刷新，其余为显式标注日期的遗留缓存。
 
-**检索与机器筛选**（[Screening_QC.json](result/table/evidence/audit/Screening_QC.json)，窗口 2020-01-01 → 2026-11-17）
+**检索与机器筛选**（[Screening_QC.json](06_manuscript/result/table/evidence/audit/Screening_QC.json)，窗口 2020-01-01 → 2026-11-17）
 - PubMed 唯一 PMID 65,248；Europe PMC 路径键 62,458；WoS 本地 500；标识符对账后 provisional union **76,383**。
 - 摘要检查 65,424 + 仅标题 10,959；185/193 候选至少 linked 一条报告；候选-报告链接 55,527。
 - 机器分流：高优先 ORAC 全文队列 **567**；全文证据角色队列 19,446；上下文评审 / 引文追踪 7,913；仅标题待摘要 10,721；低优先 / 未决 36,654；标识符 / 更正 HOLD 889；撤稿记录 HOLD 193。**自动排除 = 0**；最终系统综述纳入未完成。
 
-**全文评审进度**（[12_evidence_expansion README](03_candidate_selection/12_evidence_expansion/README.md)、[Fulltext_Batch_Summary.json](result/table/evidence/audit/Fulltext_Batch_Summary.json)）
+**全文评审进度**（[12_evidence_expansion README](03_candidate_selection/12_evidence_expansion/README.md)、[Fulltext_Batch_Summary.json](06_manuscript/result/table/evidence/audit/Fulltext_Batch_Summary.json)）
 - 567 优先报告中 **88 条已有来源评审范围记录，479 待处理**（待处理批次 21 × 25）；访问路径：PMC XML 待获取 274、出版商 / 仓储查找 204、来源 ID 冲突 1。
-- 注意：生成的 [02_results_working.md](result/document/manuscript/02_results_working.md) 仍写 86/481，为上一检查点数字（见 §7 建议 2）。
+- 注意：生成的 [02_results_working.md](06_manuscript/result/document/manuscript/02_results_working.md) 仍写 86/481，为上一检查点数字（见 §7 建议 2）。
 
-**条件 ORAC-FL 模型与排序**（[02_results_working.md](result/document/manuscript/02_results_working.md)、[04_figure1_candidate_ranks.csv](result/table/selection/04_figure1_candidate_ranks.csv)）
+**条件 ORAC-FL 模型与排序**（[02_results_working.md](06_manuscript/result/document/manuscript/02_results_working.md)、[04_figure1_candidate_ranks.csv](06_manuscript/result/table/selection/04_figure1_candidate_ranks.csv)）
 - 主模型：125 条观测 / 14 个 DOI 报告 / 51 个化合物；协议敏感性 130 条 / 15 DOI。
 - 同一 81 条可估计 whole-report holdout：log-RMSE 旧模型 0.595 → 扩展条件模型 **0.518**（协议敏感性 0.521）。
 - ±10 名次规则（2026-11-23 批准）：**12/51 保留**；21 个位移超 10；18 个在至少一次 DOI 删除后失去名次。
@@ -142,7 +142,7 @@
 - 外部 fisetin 诊断：模型估计 5.973 mol TE/mol vs Moon 2022 观测 12.17（2.04 倍）——单化合物比较，不验证排序。
 - 四酚酸试验（Wang 2025，Table 1 单位假设下）：129 观测 / 15 DOI / 51 化合物；holdout log-RMSE 0.735 → 0.728；原儿茶酸 6→24、p-香豆酸 36→26、阿魏酸 42→40、没食子酸 48→47。**主分析与正式更新名次字段保持第一轮状态**，待表格/正文单位澄清与可采纳新观测后 refit。
 
-**新增（未提交）：12 候选体内机制证据图**（[04_candidate_in_vivo_mechanism_evidence.md](result/table/evidence/04_candidate_in_vivo_mechanism_evidence.md) + 同名 CSV）
+**新增（未提交）：12 候选体内机制证据图**（[04_candidate_in_vivo_mechanism_evidence.md](06_manuscript/result/table/evidence/04_candidate_in_vivo_mechanism_evidence.md) + 同名 CSV）
 - 28 条观测 / 26 篇原始文献（19 动物体内、8 人体体内、1 离体）；人体记录覆盖 6 个化合物；24 篇有 DOI；5 条仅摘要级。
 - 全部 `NOT_REVIEWED`、`change_applied=NO`；定位为临时证据图，不得用于估计流行率或给机制打分。
 - 已列出研究者评审检查点：P0——槲皮素 Fig.7/8 对比归属、绿原酸体内 vs 离体主动脉环区分、**橙皮素 Aβ 小鼠论文 Fig.8a 图像来源核查（关联撤稿图像相似性关切，核实前不得入稿）**；P1——橙皮苷 / 没食子酸人体试验摘要级提取核实、谷胱甘肽 4 周 vs 6 个月试验对比类型、儿茶素 / p-香豆酸原始方法核实。
@@ -167,11 +167,11 @@
 
 - 远程：`origin = https://github.com/Jane-huangjingyi/Antioxidants-project.git`。
 - 提交：**75 个**（2026-09-18 起）；最近提交集中在 2026-11-05 → 11-24（系统综述范围冻结 → Stage2 检索 → Results 1 可重复发布 → Part 1 论文与第一轮证据检查点 → 化合物证据账本 → 定向 ORAC 证据与酚酸试验 → 可编辑筛选流程图）。
-- 本地分支 10 个；当前 `codex/systematic-antioxidant-evidence-20261117`（与 origin 同步）。按 [branch_inventory.json](result/qc/table/audit/branch_inventory.json)（2026-11-05 审计）：phase1c 治理 / AFF-0061 批次 / Track B / repository-review 等 7 个分支已包含在布局基线 `c6bca4d` 中，保留为可追溯里程碑，不重复合并；`codex/food-candidate-manuscript-workflow-20261105` 与当前分支为活动工作链。
+- 本地分支 10 个；当前 `codex/systematic-antioxidant-evidence-20261117`（与 origin 同步）。按 [branch_inventory.json](06_manuscript/result/qc/table/audit/branch_inventory.json)（2026-11-05 审计）：phase1c 治理 / AFF-0061 批次 / Track B / repository-review 等 7 个分支已包含在布局基线 `c6bca4d` 中，保留为可追溯里程碑，不重复合并；`codex/food-candidate-manuscript-workflow-20261105` 与当前分支为活动工作链。
 - **main = `d29a693`，是较旧祖先**；[Git_Workflow.md](00_project/Git_Workflow.md) 给出经显式批准后的 `--ff-only` 集成路径（指令而非已执行操作；不强制推送、不改远程默认）。
 - **未提交改动（3 项）**：
   1. `Latest_Results.md` 修改（+2 行：链接新体内机制证据图）；
-  2. 未跟踪 `result/table/evidence/04_candidate_in_vivo_mechanism_evidence.csv`；
+  2. 未跟踪 `06_manuscript/result/table/evidence/04_candidate_in_vivo_mechanism_evidence.csv`；
   3. 未跟踪同名 `.md`。
 - 配置注意：`core.autocrlf=true` 且 `core.longpaths` **未设置**（Environment.md 建议启用）；Latest_Results.md 出现 CRLF→LF 警告（提交时按 .gitattributes 归一化，无实质影响）。
 
@@ -225,12 +225,12 @@ python 04_05_experimental_validation/code/search_methods.py
 | 项目总览 / 最新结果入口 | [README.md](README.md) · [Latest_Results.md](Latest_Results.md) |
 | 研究边界与在案决策 | [Protocol.md](00_project/Protocol.md) · [Decision_Register.md](00_project/Decision_Register.md) |
 | 系统综述协议 | [Systematic_Review_Protocol_v1.0.md](02_identity_and_evidence/04_systematic_protocol_v1/Systematic_Review_Protocol_v1.0.md) · [Protocol_Addendum_v1.1.md](02_identity_and_evidence/04_systematic_protocol_v1/Protocol_Addendum_v1.1.md) |
-| 候选名单 / 覆盖 | [discovery_register.csv](result/table/discovery/discovery_register.csv) · [01_candidate_report_coverage.csv](result/table/evidence/01_candidate_report_coverage.csv) |
-| 当前排序与保留决策 | [04_figure1_candidate_ranks.csv](result/table/selection/04_figure1_candidate_ranks.csv) · [03_rank_sensitivity.csv](result/table/selection/03_rank_sensitivity.csv) |
-| 模型诊断 | [02_whole_doi_validation.json](result/model/selection/02_whole_doi_validation.json) |
+| 候选名单 / 覆盖 | [discovery_register.csv](06_manuscript/result/table/discovery/discovery_register.csv) · [01_candidate_report_coverage.csv](06_manuscript/result/table/evidence/01_candidate_report_coverage.csv) |
+| 当前排序与保留决策 | [04_figure1_candidate_ranks.csv](06_manuscript/result/table/selection/04_figure1_candidate_ranks.csv) · [03_rank_sensitivity.csv](06_manuscript/result/table/selection/03_rank_sensitivity.csv) |
+| 模型诊断 | [02_whole_doi_validation.json](06_manuscript/result/model/selection/02_whole_doi_validation.json) |
 | 证据扩展 / 酚酸试验 | [12_evidence_expansion README](03_candidate_selection/12_evidence_expansion/README.md) |
-| 体内机制证据图（新，未提交） | [04_candidate_in_vivo_mechanism_evidence.md](result/table/evidence/04_candidate_in_vivo_mechanism_evidence.md) |
-| 论文与图 | [Part 1 docx](result/document/manuscript/Manuscript_Part1_Nature_Communications.docx) · Figure 1 按序分图 [A](result/figure/main/figure1_A.flow_chart.png)·[B](result/figure/main/figure1_B.evidence_screening_and_ranking.png)·[C](result/figure/main/figure1_C.pathway_framework.png)（无复合图） · [Working Methods](06_manuscript/01_methods_working.md) |
+| 体内机制证据图（新，未提交） | [04_candidate_in_vivo_mechanism_evidence.md](06_manuscript/result/table/evidence/04_candidate_in_vivo_mechanism_evidence.md) |
+| 论文与图 | [Part 1 docx](06_manuscript/result/document/manuscript/Manuscript_Part1_Nature_Communications.docx) · Figure 1 按序分图 [A](06_manuscript/result/figure/main/figure1_A.flow_chart.png)·[B](06_manuscript/result/figure/main/figure1_B.evidence_screening_and_ranking.png)·[C](06_manuscript/result/figure/main/figure1_C.pathway_framework.png)（无复合图） · [Working Methods](06_manuscript/01_methods_working.md) |
 | 实验设计 | [04_05 README](04_05_experimental_validation/README.md) · [01_endpoint_definition](04_05_experimental_validation/01_endpoint_definition/README.md) |
 | QC 状态 | [workflow_qc.json](07_quality_control/workflow_qc.json) · [Workflow_QC.md](07_quality_control/Workflow_QC.md) |
 | 来源哈希 / 冻结参考 | [source_manifest.json](02_identity_and_evidence/source_manifest.json) · [results1_v1.0 README](02_identity_and_evidence/inputs/provenance/results1_v1.0/README.md) |

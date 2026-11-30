@@ -33,7 +33,7 @@ def source_priority(role):
  return 20
 source_manifest['records'].sort(key=lambda r:(source_priority(r['role']),r['path']))
 roles={r['path']:r['role'] for r in source_manifest['records']}
-write_csv(ROOT/'result/table/evidence/source_document_index.csv',[{'source_file':r['path'],'scientific_role':r['role'],'sha256':r['sha256'],'bundled':r['bundled'],'available_here':(ROOT/r['path']).exists(),'interpretation':r['interpretation']} for r in source_manifest['records']])
+write_csv(ROOT/'06_manuscript/result/table/evidence/source_document_index.csv',[{'source_file':r['path'],'scientific_role':r['role'],'sha256':r['sha256'],'bundled':r['bundled'],'available_here':(ROOT/r['path']).exists(),'interpretation':r['interpretation']} for r in source_manifest['records']])
 for entry in source_manifest['records']:
  p=ROOT/entry['path']
  if not p.exists():continue
@@ -48,11 +48,11 @@ for entry in source_manifest['records']:
   source_rows.append({'source_file':rel,'record_count':n,'role':role,'sha256':sha(p),'field_names':'; '.join(headers)})
  except (UnicodeError,csv.Error) as e:source_rows.append({'source_file':rel,'record_count':'','role':'READ_ERROR_REQUIRES_REVIEW','sha256':sha(p),'field_names':type(e).__name__})
 source_rows.sort(key=lambda r:(source_priority(r['role']),r['source_file']))
-write_csv(ROOT/'result/table/evidence/source_file_index.csv',source_rows)
+write_csv(ROOT/'06_manuscript/result/table/evidence/source_file_index.csv',source_rows)
 fig=[]
 SEL_GEN={'stability_orac_dualaxis':'03_candidate_selection/code/33_render_combined_dualaxis.R','stability_ranking_with_values':'03_candidate_selection/code/31_render_stability_values.R','stability_priority_ranking':'03_candidate_selection/code/28_render_stability_ranking.R','capacity_evidence_funnel':'03_candidate_selection/code/21_render_capacity_funnel.R','capacity_queue_oa_extraction':'03_candidate_selection/code/13_render_queue_extraction.R','capacity_queue_scope_triage':'03_candidate_selection/code/10_render_queue_triage.R','capacity_queue_studytype':'03_candidate_selection/code/18_render_queue_studytype.R','capacity_update_carthamus':'03_candidate_selection/code/07_render_capacity_update.R'}
 for base in ['main','selection','evidence','supplementary']:
- for p in sorted((ROOT/'result/figure'/base).rglob('*.png')):
+ for p in sorted((ROOT/'06_manuscript/result/figure'/base).rglob('*.png')):
   svg=p.with_suffix('.svg')
   assert svg.exists(),p
   if base=='selection':
@@ -79,7 +79,7 @@ for base in ['main','selection','evidence','supplementary']:
    if p.stem=='figure1_C_pathway_upset': role,generator=('SUPPLEMENTARY_PATHWAY_ANALYSIS','06_manuscript/code/07_render_figure1_C_pathway.R')
    if p.stem.startswith(('figure1-','figure2-')): role='SUPPLEMENTARY_COMPONENT_PREVIEW'
   fig.append({'figure_name':p.stem,'role':role,'png_path':p.relative_to(ROOT).as_posix(),'svg_path':svg.relative_to(ROOT).as_posix(),'generator':generator,'png_sha256':sha(p),'svg_sha256':sha(svg)})
-write_csv(ROOT/'result/qc/table/audit/figure_export_registry.csv',fig)
+write_csv(ROOT/'06_manuscript/result/qc/table/audit/figure_export_registry.csv',fig)
 if '--figures-only' in sys.argv:
  print(f'Figure registry rebuilt: {len(fig)} figure pairs.')
  raise SystemExit(0)
@@ -91,8 +91,8 @@ for line in git('for-each-ref','--format=%(refname:short)|%(objectname)|%(upstre
  name,tip,upstream=line.split('|');contained=subprocess.run(['git','merge-base','--is-ancestor',tip,base],cwd=ROOT,stderr=subprocess.DEVNULL).returncode==0
  count=git('rev-list','--count',base+'..'+tip)
  branches.append({'branch':name,'tip_at_audit':tip,'upstream':upstream,'contained_in_layout_baseline':contained,'unique_commits_vs_layout_baseline':int(count) if count else None,'action':'KEEP_AS_TRACEABLE_ANCESTOR_NO_REPEAT_MERGE' if contained else 'ACTIVE_WORKFLOW_BRANCH_OR_NEW_WORK_REVIEW_REQUIRED'})
-write_json(ROOT/'result/qc/table/audit/branch_inventory.json',{'audit_date':AS_OF,'baseline_commit':base,'current_branch':git('branch','--show-current'),'main_tip_at_audit':git('rev-parse','main'),'branches':branches})
-lines=['# Git workflow and branch interpretation','',f'The current working branch is `{git("branch","--show-current")}`. The reorganization starts from `{base}`; the earlier review, governance and Track B branches are contained in that baseline. Their approvals and HOLD states remain as recorded. A branch name is not a scientific approval.','', '## Current handling','', 'Use the current workflow branch as the single active checkout for this task. Do not merge each old branch again: the branch inventory reports whether its tip is already an ancestor. Preserve old branch names as traceable milestones; none is deleted automatically. The new organization is committed once after QC.','', f'At audit, local main pointed to `{git("rev-parse","main")}`. Main was older than the reviewed working chain. This task does not silently merge or reset main, change remote defaults, or authorize database migration. After explicit integration approval, a fast-forward is sufficient if main has not diverged:','', '```sh','git fetch origin','git switch main','git merge --ff-only codex/food-candidate-manuscript-workflow-20261105','git push origin main','```','', 'Those integration commands are instructions, not operations performed by this task. If `--ff-only` fails, inspect divergence and resolve deliberately; do not force-push. For a fresh clone before main integration:','', '```sh','git switch --track origin/codex/food-candidate-manuscript-workflow-20261105','python run_pipeline.py --tables-only','```','', 'Future changes should use one purpose-specific branch from the agreed current authority, retain source baselines, and commit only reviewed scope. See `result/qc/table/audit/branch_inventory.json` for actual tips and containment.']
+write_json(ROOT/'06_manuscript/result/qc/table/audit/branch_inventory.json',{'audit_date':AS_OF,'baseline_commit':base,'current_branch':git('branch','--show-current'),'main_tip_at_audit':git('rev-parse','main'),'branches':branches})
+lines=['# Git workflow and branch interpretation','',f'The current working branch is `{git("branch","--show-current")}`. The reorganization starts from `{base}`; the earlier review, governance and Track B branches are contained in that baseline. Their approvals and HOLD states remain as recorded. A branch name is not a scientific approval.','', '## Current handling','', 'Use the current workflow branch as the single active checkout for this task. Do not merge each old branch again: the branch inventory reports whether its tip is already an ancestor. Preserve old branch names as traceable milestones; none is deleted automatically. The new organization is committed once after QC.','', f'At audit, local main pointed to `{git("rev-parse","main")}`. Main was older than the reviewed working chain. This task does not silently merge or reset main, change remote defaults, or authorize database migration. After explicit integration approval, a fast-forward is sufficient if main has not diverged:','', '```sh','git fetch origin','git switch main','git merge --ff-only codex/food-candidate-manuscript-workflow-20261105','git push origin main','```','', 'Those integration commands are instructions, not operations performed by this task. If `--ff-only` fails, inspect divergence and resolve deliberately; do not force-push. For a fresh clone before main integration:','', '```sh','git switch --track origin/codex/food-candidate-manuscript-workflow-20261105','python run_pipeline.py --tables-only','```','', 'Future changes should use one purpose-specific branch from the agreed current authority, retain source baselines, and commit only reviewed scope. See `06_manuscript/result/qc/table/audit/branch_inventory.json` for actual tips and containment.']
 workflow_path=ROOT/'00_project/Git_Workflow.md'
 workflow_text='\n'.join(lines)+'\n'
 if not workflow_path.exists() or workflow_path.read_text(encoding='utf-8-sig') != workflow_text:

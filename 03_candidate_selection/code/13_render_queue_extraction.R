@@ -2,7 +2,7 @@
 # Run: Rscript 03_candidate_selection/code/13_render_queue_extraction.R
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
 d <- read.csv(file.path(root, "03_candidate_selection/12_evidence_expansion/queue_oa_extraction_2026-11-27.csv"), stringsAsFactors = FALSE)
-figdir <- file.path(root, "result/figure/selection"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
+figdir <- file.path(root, "06_manuscript/result/figure/selection"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite); library(patchwork) })
 d$status <- ifelse(d$oa == "NO", "Paywalled / no OA",
             ifelse(d$ready_for_review == "YES", "OA + ORAC evidence", "OA, no ORAC snippet"))

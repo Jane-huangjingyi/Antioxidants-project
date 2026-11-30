@@ -2,7 +2,7 @@
 # Run: Rscript 03_candidate_selection/code/21_render_capacity_funnel.R
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
 E <- file.path(root, "03_candidate_selection/12_evidence_expansion")
-figdir <- file.path(root, "result/figure/selection"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
+figdir <- file.path(root, "06_manuscript/result/figure/selection"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite); library(jsonlite) })
 q <- fromJSON(file.path(E, "queue_scope_triage_2026-11-27_qc.json"))
 x <- fromJSON(file.path(E, "queue_oa_extraction_2026-11-27_qc.json"))

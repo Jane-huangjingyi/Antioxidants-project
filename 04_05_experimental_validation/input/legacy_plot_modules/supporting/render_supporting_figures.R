@@ -105,7 +105,7 @@ vitamin_e_lorac_path <- file.path(root,"02_identity_and_evidence/inputs/referenc
 vitamin_overview_path <- file.path(root,"02_identity_and_evidence/inputs/reference_collection/data/class_specific_antioxidant/Vitamins_ParentClass_Overview_v1.0.csv")
 global_overview_v03_path <- file.path(root,"02_identity_and_evidence/inputs/reference_collection/data/class_specific_antioxidant/Global_Top_Overview_Master_v0.3.csv")
 supervisor_overview_path <- file.path(root,"02_identity_and_evidence/inputs/reference_collection/data/supervisor/Supervisor_Class_Specific_Ranking_Overview.csv")
-outdir <- file.path(root,"result/figure/supplementary"); dir.create(outdir,showWarnings=FALSE,recursive=TRUE)
+outdir <- file.path(root,"06_manuscript/result/figure/supplementary"); dir.create(outdir,showWarnings=FALSE,recursive=TRUE)
 
 candidates <- read_csv(candidate_path,show_col_types=FALSE)
 taxonomy <- read_csv(taxonomy_path,show_col_types=FALSE)
@@ -139,7 +139,7 @@ save_atlas <- function(p,name,w=WIDTH,h=HEIGHT){
   if(!is.null(sc) && inherits(sc,"ScaleContinuous"))
    p <- p+do.call(ggplot2::guides,stats::setNames(list(ggplot2::guide_colourbar(display="rectangles")),aesthetic))
  }
- target <- file.path(root,"result/figure/supplementary",SUPPORT_OUTPUTS[[name]])
+ target <- file.path(root,"06_manuscript/result/figure/supplementary",SUPPORT_OUTPUTS[[name]])
  png_target <- file.path(dirname(target),"analysis_v0.1",basename(target))
  svg_target <- file.path(dirname(target),"analysis_v0.1",sub("\\.png$",".svg",basename(target)))
  dir.create(dirname(png_target),recursive=TRUE,showWarnings=FALSE)

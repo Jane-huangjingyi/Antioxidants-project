@@ -17,7 +17,7 @@ PALETTE <- data.frame(
   line = c("#C4B4DF", "#ABC7E5", "#A9CDBF", "#E9C49C", "#DDB1C5")
 )
 
-audit <- "result/table/evidence/audit"
+audit <- "06_manuscript/result/table/evidence/audit"
 screen <- jsonlite::read_json(file.path(audit, "Screening_QC.json"))
 queue <- jsonlite::read_json(file.path(audit, "Fulltext_Batch_Summary.json"))
 validation <- jsonlite::read_json(file.path(model_dir, "02_whole_doi_validation.json"))
