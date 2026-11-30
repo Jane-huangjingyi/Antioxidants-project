@@ -1,11 +1,11 @@
 # Latest results
 
-New to the project? Start with the [project handoff and next actions](README.md#start-here).
+New to the project? Start with the [project handoff and next actions](README.md#start-here). The complete article package (main figures, main tables, Methods/Results text) is at [result/index.md](result/index.md).
 
 ## Manuscript Part 1
 
 - [Part 1 manuscript (Word)](result/document/manuscript/Manuscript_Part1_Nature_Communications.docx)
-- [Methods](06_manuscript/01_methods_working.md)
+- [Methods](result/document/manuscript/01_methods_working.md)
 - [Results 1](result/document/manuscript/02_results_working.md)
 - [Candidate rank sensitivity](result/table/selection/03_rank_sensitivity.csv) and [model validation](result/model/selection/02_whole_doi_validation.json) from the expanded conditional analysis
 - [Figure 1 panel order](06_manuscript/03_figure1_panel_order.md) and [component and conditional rankings](result/table/selection/04_figure1_candidate_ranks.csv)
@@ -15,6 +15,18 @@ New to the project? Start with the [project handoff and next actions](README.md#
 - figure1_A.flow_chart (detailed screening workflow) | [PNG](result/figure/main/figure1_A.flow_chart.png) | [SVG](result/figure/main/figure1_A.flow_chart.svg)
 - figure1_B.evidence_screening_and_ranking | [PNG](result/figure/main/figure1_B.evidence_screening_and_ranking.png) | [SVG](result/figure/main/figure1_B.evidence_screening_and_ranking.svg)
 - figure1_C.pathway_framework (provisional top-down pathway framework) | [PNG](result/figure/main/figure1_C.pathway_framework.png) | [SVG](result/figure/main/figure1_C.pathway_framework.svg)
+- Main ranking figure: 51-compound stability + ORAC dual-axis | [PNG](result/figure/main/stability_orac_dualaxis_2026-11-30.png) | [SVG](result/figure/main/stability_orac_dualaxis_2026-11-30.svg)
+
+## Main tables (article package)
+
+| Table | File |
+|---|---|
+| 1 Discovery & selection flow | [CSV](result/table/main/Table_1_Discovery_and_Selection_Flow.csv) |
+| 2 Provisional review panel | [CSV](result/table/main/Table_2_Provisional_Review_Panel.csv) |
+| 3 Preview & frozen reference | [CSV](result/table/main/Table_3_Preview_and_Frozen_Reference.csv) |
+| 4 Candidate ranks & stability | [CSV](result/table/main/Table_4_Candidate_Ranks_and_Stability.csv) |
+| 5 Stability ranking + ORAC values | [CSV](result/table/main/Table_5_Stability_Ranking_with_ORAC_Values.csv) |
+| 6 Pathway framework matrix | [CSV](result/table/main/Table_6_Pathway_Framework_Matrix.csv) |
 
 ## Supporting component previews (supplementary)
 

@@ -1,29 +1,34 @@
-# Unified Results Entry (single viewing point)
+# Article Package — single viewing entry (result/)
 
-All final deliverables are aggregated here, organized by nature then by producing step.
-Stage-level `result/` folders have been removed; sub-step `results/` (process/intermediate) remain in each stage for process verification only.
-Canonical paths are defined once in `config/paths.json` (loaders: `00_project/project_paths.py`, `00_project/paths.R`).
+Everything needed to read the manuscript is here: main figures, main tables, and the Methods / Results / abstract text.
+Canonical/process outputs remain in the stage folders and in `figure/selection|evidence|supplementary`, `table/selection|evidence|...`.
+Paths are defined once in `config/paths.json`; the package is rebuilt by `00_project/code/aggregate_article_package.py`.
 
-## figure/
-- `main/` — Figure 1 parts A (flow), B (evidence+ranking), C (pathway framework), plus the 51-compound stability+ORAC dual-axis ranking. [A](figure/main/figure1_A.flow_chart.png) · [B](figure/main/figure1_B.evidence_screening_and_ranking.png) · [C](figure/main/figure1_C.pathway_framework.png) · [dual-axis 51](figure/main/stability_orac_dualaxis_2026-11-30.png)
-- `selection/` — capacity/stability figures: [stability+values](figure/selection/stability_ranking_with_values_2026-11-30.png) · [stability ranking](figure/selection/stability_priority_ranking_2026-11-30.png) · [funnel](figure/selection/capacity_evidence_funnel_2026-11-27.png) · queue triage/extraction/studytype · [Carthamus update](figure/selection/capacity_update_carthamus_2026-11-27.png)
-- `evidence/` — bottom-up pathway figures (matrix / set sizes / upset).
-- `supplementary/` — legacy, consolidated to 3 groups: `legacy_atlas/`, `model_diagnostics/`, `legacy_panels/` (incl. pathway UpSet).
+## Main figures (`figure/main/`)
+| Figure | File | Content |
+|---|---|---|
+| Fig 1A | [flow](figure/main/figure1_A.flow_chart.png) | discovery/screening/verification flow |
+| Fig 1B | [evidence+ranking](figure/main/figure1_B.evidence_screening_and_ranking.png) | evidence support + conditional ranks + retention |
+| Fig 1C | [pathway framework](figure/main/figure1_C.pathway_framework.png) | 20-pathway × 12-candidate top-down framework |
+| Fig 2 | [stability+ORAC dual-axis](figure/main/stability_orac_dualaxis_2026-11-30.png) | all 51 modeled compounds: rank shift (left) + observed/model ORAC (right) |
 
-## table/
-- `discovery/` — discovery register.
-- `evidence/` — profiles, mechanism, pathway matrix/verification/adjudication, source indexes (+ `audit/`).
-- `selection/` — connected model input, harmonized obs, rank sensitivity, candidate ranks, stability ranking (+values), decisions.
-- `manuscript/` — claim map / manuscript tables.
+## Main tables (`table/main/`)
+| Table | File | Content |
+|---|---|---|
+| 1 | [Discovery & selection flow](table/main/Table_1_Discovery_and_Selection_Flow.csv) | screening counts |
+| 2 | [Provisional review panel](table/main/Table_2_Provisional_Review_Panel.csv) | 20 review slots |
+| 3 | [Preview & frozen reference](table/main/Table_3_Preview_and_Frozen_Reference.csv) | frozen first-round reference |
+| 4 | [Candidate ranks & stability](table/main/Table_4_Candidate_Ranks_and_Stability.csv) | 51-compound conditional ranks + ±10 stability |
+| 5 | [Stability ranking + ORAC values](table/main/Table_5_Stability_Ranking_with_ORAC_Values.csv) | stability-priority order + observed/model ORAC |
+| 6 | [Pathway framework matrix](table/main/Table_6_Pathway_Framework_Matrix.csv) | 240-cell pathway evidence |
 
-## model/
-- `selection/` — ORAC-FL fit summary, whole-DOI validation.
+## Article text (`document/manuscript/`)
+- [Abstract / Introduction / Discussion / legends](document/manuscript/04_part1_manuscript_sections.md)
+- [Methods (working)](document/manuscript/01_methods_working.md) · [Methods (full)](document/manuscript/Methods.md)
+- [Results](document/manuscript/02_results_working.md)
+- [Figure captions](document/manuscript/Figure_Captions.md)
+- [Part 1 Word manuscript](document/manuscript/Manuscript_Part1_Nature_Communications.docx)
 
-## document/
-- `manuscript/` — Part 1 docx + working Results.
-- `evidence/` — Pathway evidence report.
-
-## qc/ · validation/
-- QC outputs; endpoint/validation tables.
-
-Regenerate figures via the independent R/Python generators listed in `qc/table/audit/figure_export_registry.csv`.
+## Supporting / process (not main)
+- `figure/selection/` capacity & queue diagnostics; `figure/evidence/` bottom-up pathway; `figure/supplementary/` legacy (3 groups).
+- `table/selection|evidence|discovery|manuscript/` canonical + audit tables; `model/selection/` fit/validation; `qc/`, `validation/`.

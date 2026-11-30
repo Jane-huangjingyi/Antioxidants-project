@@ -1,6 +1,6 @@
 # 06. Manuscript assembly
 
-The [Part 1 manuscript (Word)](../result/document/manuscript/Manuscript_Part1_Nature_Communications.docx) combines the [editable manuscript sections](04_part1_manuscript_sections.md), [Methods](01_methods_working.md), [generated Results 1](../result/document/manuscript/02_results_working.md) and Figure 1 as ordered independent part-figures A/B/C (each PNG+SVG). See [Latest results](../Latest_Results.md) for the analysis data and diagnostics and the [historical release reference](../02_identity_and_evidence/inputs/provenance/results1_v1.0/README.md) for the prior snapshot.
+The complete article package (main figures, main tables, Methods/Results text) is at [result/index.md](../result/index.md). The [Part 1 manuscript (Word)](../result/document/manuscript/Manuscript_Part1_Nature_Communications.docx) combines the [editable manuscript sections](04_part1_manuscript_sections.md), [Methods](01_methods_working.md), [generated Results 1](../result/document/manuscript/02_results_working.md) and Figure 1 as ordered independent part-figures A/B/C (each PNG+SVG). See [Latest results](../Latest_Results.md) for the analysis data and diagnostics and the [historical release reference](../02_identity_and_evidence/inputs/provenance/results1_v1.0/README.md) for the prior snapshot.
 
 Once the literature pipeline and rank tables are current, run these commands from the project root. The R script requires svglite, and Word assembly requires python-docx.
 
