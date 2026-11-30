@@ -4,7 +4,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "03_candidate_selection/12_evidence_expansion"
-FIG = ROOT / "03_candidate_selection/result/figure/capacity_queue_scope_triage_2026-11-27"
+FIG = ROOT / "result/figure/selection/capacity_queue_scope_triage_2026-11-27"
 QUEUE = ROOT / "download_raw/07_机构与机器筛选_2026-11-26/stage2_machine_screening/ORAC_Fulltext_Review_Queue.csv"
 ok = True
 def check(n, c):

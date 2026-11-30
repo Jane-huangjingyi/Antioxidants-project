@@ -37,7 +37,7 @@ python 04_05_experimental_validation/04_endpoint_stress_test/simulate_endpoint.p
 Rscript 04_05_experimental_validation/code/figure_support/render_endpoint_simulation.R
 ```
 
-The [sensitivity table](results/Synthetic_Endpoint_Sensitivity.csv) contains 45 scenario/window diagnostics. The [trace table](results/Synthetic_Probe_Traces.csv) contains synthetic probe/capacity trajectories for the specified display dose. All outputs carry simulation-only identifiers. The [R script](../code/figure_support/render_endpoint_simulation.R) exposes colors, line types, fonts, labels and image dimensions. It exports [PNG](../../06_manuscript/result/figure/supplementary/Capacity_Kinetics_Toy_Diagnostic/simulation_v0.1/Capacity_Kinetics_Toy_Diagnostic.png) and [editable SVG](../../06_manuscript/result/figure/supplementary/Capacity_Kinetics_Toy_Diagnostic/simulation_v0.1/Capacity_Kinetics_Toy_Diagnostic.svg). This is a method-development illustration, not an empirical manuscript result.
+The [sensitivity table](results/Synthetic_Endpoint_Sensitivity.csv) contains 45 scenario/window diagnostics. The [trace table](results/Synthetic_Probe_Traces.csv) contains synthetic probe/capacity trajectories for the specified display dose. All outputs carry simulation-only identifiers. The [R script](../code/figure_support/render_endpoint_simulation.R) exposes colors, line types, fonts, labels and image dimensions. It exports [PNG](../../result/figure/supplementary/model_diagnostics/simulation_v0.1/Capacity_Kinetics_Toy_Diagnostic.png) and [editable SVG](../../result/figure/supplementary/model_diagnostics/simulation_v0.1/Capacity_Kinetics_Toy_Diagnostic.svg). This is a method-development illustration, not an empirical manuscript result.
 
 ## Reference
 

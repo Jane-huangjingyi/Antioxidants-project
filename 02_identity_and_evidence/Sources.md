@@ -1,6 +1,6 @@
 # Scientific sources
 
-Use the [source document index](result/table/source_document_index.csv) to locate every retained scientific input and process record. The [table index](result/table/source_file_index.csv) adds row counts and original field names for CSV sources. Both describe current source locations; repeated records and review versions are not independent studies.
+Use the [source document index](../result/table/evidence/source_document_index.csv) to locate every retained scientific input and process record. The [table index](../result/table/evidence/source_file_index.csv) adds row counts and original field names for CSV sources. Both describe current source locations; repeated records and review versions are not independent studies.
 
 | Research purpose | Source collection | Interpretation |
 |---|---|---|
@@ -15,7 +15,7 @@ Use the [source document index](result/table/source_document_index.csv) to locat
 
 The [source manifest](source_manifest.json) records SHA256 and whether each source is bundled. Offline calculations require only bundled sources. Locally held corpora remain excluded from publication. Original source files retain their original language, schemas and content. Current instructions and outputs are English. Relative paths inside an original source are interpreted in that source's recorded historical context; locate current material by filename and scientific role in the source indexes.
 
-The dated [full evidence catalogue](inputs/catalogue_reference/Evidence_Catalog_2026-10-30.xlsx) remains a supporting source snapshot. The generated [current review workbook](../06_manuscript/result/table/Candidate_Review_Workbook.xlsx) provides the current selection chain and source indexes. Journal metrics retain their reported year and verification status; they are not updated by moving files and do not enter selection.
+The dated [full evidence catalogue](inputs/catalogue_reference/Evidence_Catalog_2026-10-30.xlsx) remains a supporting source snapshot. The generated [current review workbook](../result/table/manuscript/Candidate_Review_Workbook.xlsx) provides the current selection chain and source indexes. Journal metrics retain their reported year and verification status; they are not updated by moving files and do not enter selection.
 
 ## Source inconsistencies requiring interpretation
 

@@ -50,7 +50,7 @@ plot <- ggplot(data, aes(window_end, diagnostic_slope_ratio, color=scenario,
        color=NULL, linetype=NULL)
 
 name <- "Capacity_Kinetics_Toy_Diagnostic"
-base <- file.path("06_manuscript/result/figure/supplementary", name, "simulation_v0.1")
+base <- file.path("result/figure/supplementary", name, "simulation_v0.1")
 for (format in c("png","svg")) {
   folder <- base
   dir.create(folder,recursive=TRUE,showWarnings=FALSE)

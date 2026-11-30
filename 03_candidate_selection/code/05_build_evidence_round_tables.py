@@ -13,7 +13,7 @@ ROOT = STEP.parent
 TABLE = STEP / "result/table"
 IDENTITY = ROOT / "02_identity_and_evidence"
 BASELINE = "e4c300c4220a8c671d899149ae079336dabfbebc"
-RANK_PATH = "03_candidate_selection/result/table/04_figure1_candidate_ranks.csv"
+RANK_PATH = "result/table/selection/04_figure1_candidate_ranks.csv"
 SCOPED = {
     "CACHED_XML_SCOPE_RECORDED", "PUBLIC_FULLTEXT_SCOPE_RECORDED",
     "REUSE_RECORDED_SCOPE", "SCOPED_REVIEW_THIS_BATCH",

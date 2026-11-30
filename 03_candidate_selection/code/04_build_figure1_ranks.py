@@ -7,7 +7,7 @@ from statistics import median
 
 STEP = Path(__file__).resolve().parents[1]
 TABLE = STEP / "result/table"
-EVIDENCE = STEP.parent / "02_identity_and_evidence/result/table"
+EVIDENCE = STEP.parent / "result/table/evidence"
 MAX_RANK_SHIFT = 10
 SD_TYPES = {"SD", "SD_TRIPLICATE_EXPERIMENTS"}
 SCENARIOS = ("plus_2021_conditionally", "prior", "plus_both_sensitivity",

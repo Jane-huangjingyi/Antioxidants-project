@@ -7,7 +7,7 @@ from pathlib import Path
 from statistics import median
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
-T = ROOT / "03_candidate_selection/result/table"
+T = ROOT / "result/table/selection"
 RUN = ROOT / "03_candidate_selection/12_evidence_expansion/run_carthamus_2026-11-27"
 rank = list(csv.DictReader((T / "07_stability_priority_ranking.csv").open(encoding="utf-8-sig", newline="")))
 mp = {r["candidate_id"]: r for r in csv.DictReader((RUN / "Model_Positions.csv").open(encoding="utf-8-sig", newline=""))}

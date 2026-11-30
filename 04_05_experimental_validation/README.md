@@ -2,7 +2,7 @@
 
 **Input.** Start with the conditional candidate and uncertainty tables from [03 modeling](../03_candidate_selection/README.md), the assay source registry and the reader specification. Future raw absorbance traces use the input schema in this step.
 
-**Workflow.** The numbered scripts in `code/` build the method comparison, check the capacity formula, analyze matched kinetic traces and compare compatible AUC blocks. Read the [method comparison](result/table/method_comparison.csv) and the pilot and platform documents before applying the analysis to measurements. Simulated results and historical plotting support remain linked below.
+**Workflow.** The numbered scripts in `code/` build the method comparison, check the capacity formula, analyze matched kinetic traces and compare compatible AUC blocks. Read the [method comparison](../result/validation/table/method_comparison.csv) and the pilot and platform documents before applying the analysis to measurements. Simulated results and historical plotting support remain linked below.
 
 **Handoff.** Send the tested protocol, QC flags and any future estimates to [06 manuscript](../06_manuscript/README.md). The current output is experimental preparation.
 

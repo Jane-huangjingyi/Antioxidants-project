@@ -1,18 +1,18 @@
 # Machine-assisted literature screening and numeric priority readiness
 
-Start with the [Methods draft](../../06_manuscript/01_methods_working.md) and [screening counts](../result/table/audit/Screening_QC.json). The current corpus comprises the PubMed export, the Europe PMC route snapshot and the available WoS batch. The screen performs title/abstract triage and routes pending evidence. Full-text eligibility, independent experiment adjudication and final systematic inclusion remain open.
+Start with the [Methods draft](../../06_manuscript/01_methods_working.md) and [screening counts](../../result/table/evidence/audit/Screening_QC.json). The current corpus comprises the PubMed export, the Europe PMC route snapshot and the available WoS batch. The screen performs title/abstract triage and routes pending evidence. Full-text eligibility, independent experiment adjudication and final systematic inclusion remain open.
 
 | Output | Use |
 |---|---|
-| [Candidate report coverage](../result/table/01_candidate_report_coverage.csv) | One row per profile, with previous report links, deduplicated current links, literal name leads, ORAC priority leads and pending inclusion counts |
-| [Candidate role leads](../result/table/02_candidate_evidence_role_leads.csv) | Per-candidate counts by possible evidence role, allowing multiple roles |
-| [Quantitative report crosswalk](../result/table/03_quantitative_report_crosswalk.csv) | Existing report DOIs, assay groups and rows used for descriptive ranks or the connected model |
+| [Candidate report coverage](../../result/table/evidence/01_candidate_report_coverage.csv) | One row per profile, with previous report links, deduplicated current links, literal name leads, ORAC priority leads and pending inclusion counts |
+| [Candidate role leads](../../result/table/evidence/02_candidate_evidence_role_leads.csv) | Per-candidate counts by possible evidence role, allowing multiple roles |
+| [Quantitative report crosswalk](../../result/table/evidence/03_quantitative_report_crosswalk.csv) | Existing report DOIs, assay groups and rows used for descriptive ranks or the connected model |
 | [Original observation locators](../inputs/provenance/results1_v1.0/original_observations.csv) | Assay rows with original units, methods and source locator |
 | [New source and extraction decisions](../../03_candidate_selection/10_orac_evidence_increment/README.md) | Source-specific review, harmonization, uncertainty and expanded conditional fit |
-| [Anchor recall](../result/table/audit/Anchor_Recall_Pilot.csv) | Control retrieval and routing |
-| [Numeric priority readiness](../../03_candidate_selection/result/table/audit/Objective_Priority_Readiness.csv) | Sensitivity gate, report counts and dispersion evidence by modeled compound |
+| [Anchor recall](../../result/table/evidence/audit/Anchor_Recall_Pilot.csv) | Control retrieval and routing |
+| [Numeric priority readiness](../../result/table/selection/audit/Objective_Priority_Readiness.csv) | Sensitivity gate, report counts and dispersion evidence by modeled compound |
 
-The [full-text batch summary](../result/table/audit/Fulltext_Batch_Summary.json) gives access and scoped-review status for the 567 priority records. The [scoped reviews](../inputs/provenance/Fulltext_Scope_Review.csv) record the exact JATS body sections and tables examined. They distinguish novel pure-compound measures, secondary ORAC values, different endpoints and matrix studies. The generated local `ORAC_Fulltext_Batches.csv` assigns unresolved records to work batches of up to 25 by access route and reports cached PMCID/DOI checks and table leads. Use the publisher or the [Europe PMC open-access API](https://dev.europepmc.org/RestfulWebService) for missing eligible XML.
+The [full-text batch summary](../../result/table/evidence/audit/Fulltext_Batch_Summary.json) gives access and scoped-review status for the 567 priority records. The [scoped reviews](../inputs/provenance/Fulltext_Scope_Review.csv) record the exact JATS body sections and tables examined. They distinguish novel pure-compound measures, secondary ORAC values, different endpoints and matrix studies. The generated local `ORAC_Fulltext_Batches.csv` assigns unresolved records to work batches of up to 25 by access route and reports cached PMCID/DOI checks and table leads. Use the publisher or the [Europe PMC open-access API](https://dev.europepmc.org/RestfulWebService) for missing eligible XML.
 
 From the repo root run `python run_pipeline.py --literature` for discovery, identity, screening, original-source model diagnostics and batch routing. To replay only the title/abstract screen and its QC, run:
 

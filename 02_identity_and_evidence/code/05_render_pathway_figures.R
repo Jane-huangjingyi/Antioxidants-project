@@ -11,14 +11,15 @@ suppressPackageStartupMessages({
   library(patchwork)
 })
 
-tbl <- file.path(root, "02_identity_and_evidence", "result", "table")
-figdir <- file.path(root, "02_identity_and_evidence", "result", "figure")
+library(jsonlite); source(file.path(root, "00_project", "paths.R"))
+tbl <- tab_evidence
+figdir <- fig_evidence
 dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 
 dict <- read.csv(file.path(tbl, "audit", "Pathway_Dictionary.csv"), stringsAsFactors = FALSE)
 inv <- read.csv(file.path(tbl, "05_compound_pathway_inventory.csv"), stringsAsFactors = FALSE)
 cnt <- read.csv(file.path(tbl, "06_pathway_overlap_counts.csv"), stringsAsFactors = FALSE)
-ranks <- read.csv(file.path(root, "03_candidate_selection", "result", "table", "04_figure1_candidate_ranks.csv"), stringsAsFactors = FALSE)
+ranks <- read.csv(file.path(tab_selection, "04_figure1_candidate_ranks.csv"), stringsAsFactors = FALSE)
 
 ret <- ranks[ranks$validation_review_status == "RETAIN_STABLE_WITHIN_10", ]
 ret <- ret[order(as.integer(ret$conditional_rank)), ]

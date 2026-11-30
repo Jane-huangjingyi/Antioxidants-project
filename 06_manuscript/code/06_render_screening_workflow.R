@@ -2,6 +2,8 @@
 library(grid)
 local_lib <- "04_05_experimental_validation/local_library"
 if (dir.exists(local_lib)) .libPaths(c(normalizePath(local_lib), .libPaths()))
+root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
+source(file.path(root, "00_project", "paths.R"))
 
 WIDTH <- 10
 HEIGHT <- 14.7
@@ -15,12 +17,12 @@ PALETTE <- data.frame(
   line = c("#C4B4DF", "#ABC7E5", "#A9CDBF", "#E9C49C", "#DDB1C5")
 )
 
-audit <- "02_identity_and_evidence/result/table/audit"
+audit <- "result/table/evidence/audit"
 screen <- jsonlite::read_json(file.path(audit, "Screening_QC.json"))
 queue <- jsonlite::read_json(file.path(audit, "Fulltext_Batch_Summary.json"))
-validation <- jsonlite::read_json("03_candidate_selection/result/model/02_whole_doi_validation.json")
+validation <- jsonlite::read_json(file.path(model_dir, "02_whole_doi_validation.json"))
 fit <- validation$models$plus_2021_conditionally
-ranks <- read.csv("03_candidate_selection/result/table/04_figure1_candidate_ranks.csv")
+ranks <- read.csv(file.path(tab_selection, "04_figure1_candidate_ranks.csv"))
 outcomes <- table(ranks$validation_review_status)
 retained <- outcomes[["RETAIN_STABLE_WITHIN_10"]]
 shifted <- outcomes[["HOLD_RANK_SHIFT_OVER_10"]]
@@ -217,7 +219,7 @@ draw <- function() {
 }
 
 if (!exists("FIG1_COMPOSITE_BUILD")) {
-  output <- "06_manuscript/result/figure/figure1_A.flow_chart"
+  output <- file.path(fig_main, "figure1_A.flow_chart")
   png(paste0(output, ".png"), width = WIDTH, height = HEIGHT, units = "in", res = DPI, bg = "white")
   draw()
   invisible(dev.off())

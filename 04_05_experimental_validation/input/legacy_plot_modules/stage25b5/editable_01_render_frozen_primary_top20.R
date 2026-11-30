@@ -4,7 +4,7 @@ args <- commandArgs(trailingOnly=FALSE); script_arg <- sub("--file=", "", args[g
 root <- normalizePath(".", winslash="/", mustWork=TRUE)
 source(file.path(root,"04_05_experimental_validation/input/legacy_plot_modules/common/bootstrap.R"))
 input <- file.path(root, "03_candidate_selection/inputs/frozen_reference/tables/Stage25B_Frozen_Primary_HORAC_Top20.csv")
-outdir <- file.path(root, "06_manuscript/result/figure/supplementary/aqueous_antioxidant_atlas"); dir.create(outdir, recursive=TRUE, showWarnings=FALSE)
+outdir <- file.path(root, "result/figure/supplementary/aqueous_antioxidant_atlas"); dir.create(outdir, recursive=TRUE, showWarnings=FALSE)
 dir.create(file.path(outdir,"analysis_v0.1"),recursive=TRUE,showWarnings=FALSE)
 dir.create(file.path(outdir,"analysis_v0.1"),recursive=TRUE,showWarnings=FALSE)
 d <- read.csv(input, check.names=FALSE, stringsAsFactors=FALSE)

@@ -236,7 +236,7 @@ def main():
     for item in rows(REFERENCE/"original_observations.csv"):
         index[item["doi"]].add(item["assay"])
     rank_counts = Counter(r["doi"] for r in rows(REFERENCE/"assay_specific_reference_ranks.csv"))
-    model_counts = Counter(r["doi"] for r in rows(ROOT/"03_candidate_selection/result/table/01_connected_model_input.csv"))
+    model_counts = Counter(r["doi"] for r in rows(ROOT/"result/table/selection/01_connected_model_input.csv"))
     for doi in model_counts:
         index.setdefault(doi,set()).add("ORAC-FL")
     save(TABLE/"03_quantitative_report_crosswalk.csv",[

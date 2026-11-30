@@ -7,7 +7,7 @@ import csv, sys
 from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
-T = ROOT / "03_candidate_selection/result/table"
+T = ROOT / "result/table/selection"
 rows = list(csv.DictReader((T / "04_figure1_candidate_ranks.csv").open(encoding="utf-8-sig", newline="")))
 def group(r):
     s = r["validation_review_status"]

@@ -2,8 +2,9 @@
 # Left y = rank shift (status colors); right y = ORAC mol TE/mol (observed interval #C7D6E3, median #3977A8, model marker).
 # Run: Rscript 03_candidate_selection/code/33_render_combined_dualaxis.R
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
-d <- read.csv(file.path(root, "03_candidate_selection/result/table/08_stability_ranking_with_values.csv"), stringsAsFactors = FALSE)
-figdir <- file.path(root, "03_candidate_selection/result/figure"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
+library(jsonlite); source(file.path(root, "00_project", "paths.R"))
+d <- read.csv(file.path(tab_selection, "08_stability_ranking_with_values.csv"), stringsAsFactors = FALSE)
+figdir <- fig_selection; dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite) })
 d <- d[!is.na(d$model_orac_mol_te_per_mol) & d$model_orac_mol_te_per_mol != "", ]
 d <- d[order(as.numeric(d$priority_rank)), ]

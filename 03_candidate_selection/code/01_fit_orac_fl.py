@@ -179,7 +179,7 @@ def main():
         by_study[key].append(float(v))
         if r["applied_cv"] is not None:
             by_study_cv[key].append(r["applied_cv"])
-    names = {r["candidate_id"]:r["compound_name"] for r in read(HERE.parents[1]/"02_identity_and_evidence/result/table/candidate_evidence_profiles.csv")}
+    names = {r["candidate_id"]:r["compound_name"] for r in read(HERE.parents[1]/"result/table/evidence/candidate_evidence_profiles.csv")}
     output=[]
     for cid in sorted(ids,key=lambda cid:ranks["updated_cv"][cid]):
         values = [median(v) for (c,d),v in by_study.items() if c==cid]

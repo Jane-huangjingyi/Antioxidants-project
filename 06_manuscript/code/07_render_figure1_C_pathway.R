@@ -6,15 +6,16 @@ root <- dirname(dirname(here))
 .libPaths(c(file.path(root, "04_05_experimental_validation", "local_library"), .libPaths()))
 suppressPackageStartupMessages({ library(ggplot2); library(svglite); library(patchwork) })
 
-tbl02 <- file.path(root, "02_identity_and_evidence", "result", "table")
-figdir <- file.path(root, "06_manuscript", "result", "figure")
-supp <- file.path(figdir, "supplementary")
+library(jsonlite); source(file.path(root, "00_project", "paths.R"))
+tbl02 <- tab_evidence
+figdir <- fig_main
+supp <- file.path(fig_supp, "legacy_panels")
 dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 dir.create(supp, showWarnings = FALSE, recursive = TRUE)
 
 mat <- read.csv(file.path(tbl02, "07_pathway_framework_matrix.csv"), stringsAsFactors = FALSE)
 univ <- read.csv(file.path(tbl02, "audit", "Pathway_Universe_Curated.csv"), stringsAsFactors = FALSE)
-ranks <- read.csv(file.path(root, "03_candidate_selection", "result", "table", "04_figure1_candidate_ranks.csv"), stringsAsFactors = FALSE)
+ranks <- read.csv(file.path(tab_selection, "04_figure1_candidate_ranks.csv"), stringsAsFactors = FALSE)
 ret <- ranks[ranks$validation_review_status == "RETAIN_STABLE_WITHIN_10", ]
 ret <- ret[order(as.integer(ret$conditional_rank)), ]
 comp_order <- ret$compound

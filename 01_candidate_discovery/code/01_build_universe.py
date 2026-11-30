@@ -28,6 +28,6 @@ for r in discovery:
  if not r['candidate_id']:r['scope_disposition']='EXCLUDE_OR_HOLD_WITH_LEGACY_REASON'
  elif r['parent_class']=='Antioxidant-related micronutrients / mineral cofactors':r['scope_disposition']='HOLD_UNSPECIFIED_ELEMENT_FORM'
  else:r['scope_disposition']='RETAIN_FOR_IDENTITY_AND_FOOD_VERIFICATION'
-write_csv(ROOT/'01_candidate_discovery/results/discovery_register.csv',discovery)
-write_json(ROOT/'01_candidate_discovery/results/discovery_summary.json',{'curated_seed_names':191,'rescreened_legacy_exclusions':12,'targeted_new_name':1,'discovery_rows':len(discovery),'food_scope_reopenings':['Glutathione'],'scope_gap_additions':['L-Ergothioneine'],'not_exhaustive':True,'legacy_enumeration_sha256':sha(source(script))})
+write_csv(ROOT/'result/table/discovery/discovery_register.csv',discovery)
+write_json(ROOT/'result/table/discovery/discovery_summary.json',{'curated_seed_names':191,'rescreened_legacy_exclusions':12,'targeted_new_name':1,'discovery_rows':len(discovery),'food_scope_reopenings':['Glutathione'],'scope_gap_additions':['L-Ergothioneine'],'not_exhaustive':True,'legacy_enumeration_sha256':sha(source(script))})
 print('01: 204 auditable discovery records; legacy exclusions preserved, food-scope gaps visible.')

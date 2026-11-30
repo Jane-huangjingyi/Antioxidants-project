@@ -1,6 +1,8 @@
 # Editable black-text Figure 1. Run from the repository root.
 local_lib <- "04_05_experimental_validation/local_library"
 if (dir.exists(local_lib)) .libPaths(c(normalizePath(local_lib), .libPaths()))
+root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
+source(file.path(root, "00_project", "paths.R"))
 suppressPackageStartupMessages({ library(ggplot2); library(patchwork); library(svglite) })
 FONT <- "sans"
 BLUE <- "#176382"
@@ -10,10 +12,10 @@ PALE <- "#E9F2F6"
 WIDTH <- 9.2
 HEIGHT <- 7.8
 DPI <- 300
-ranks <- read.csv("03_candidate_selection/result/table/04_figure1_candidate_ranks.csv")
-screen <- jsonlite::read_json("02_identity_and_evidence/result/table/audit/Screening_QC.json")
-queue <- jsonlite::read_json("02_identity_and_evidence/result/table/audit/Fulltext_Batch_Summary.json")
-fit <- jsonlite::read_json("03_candidate_selection/result/model/02_whole_doi_validation.json")$models$plus_2021_conditionally
+ranks <- read.csv(file.path(tab_selection, "04_figure1_candidate_ranks.csv"))
+screen <- jsonlite::read_json(file.path(tab_evidence, "audit", "Screening_QC.json"))
+queue <- jsonlite::read_json(file.path(tab_evidence, "audit", "Fulltext_Batch_Summary.json"))
+fit <- jsonlite::read_json(file.path(model_dir, "02_whole_doi_validation.json"))$models$plus_2021_conditionally
 keep <- ranks$validation_review_status == "RETAIN_STABLE_WITHIN_10"
 show <- keep | ranks$candidate_id %in% c("AFF-0084", "AFF-0006")
 d <- ranks[show, ]
@@ -101,7 +103,7 @@ build_B <- function() {
     )
 }
 if (!exists("FIG1_COMPOSITE_BUILD")) {
-  out <- "06_manuscript/result/figure/figure1_B.evidence_screening_and_ranking"
+  out <- file.path(fig_main, "figure1_B.evidence_screening_and_ranking")
   pB <- build_B()
   ggsave(paste0(out, ".png"), pB, width = 9.2, height = 5.6, dpi = DPI, bg = "white")
   svglite::svglite(paste0(out, ".svg"), width = 9.2, height = 5.6, bg = "white")

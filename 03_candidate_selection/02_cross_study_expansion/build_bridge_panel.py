@@ -2,7 +2,7 @@
 import csv,json
 from pathlib import Path
 P=Path(__file__).resolve().parent;ROOT=P.parents[1]
-with (ROOT/'02_identity_and_evidence/result/table/candidate_evidence_profiles.csv').open(encoding='utf-8-sig') as f:
+with (ROOT/'result/table/evidence/candidate_evidence_profiles.csv').open(encoding='utf-8-sig') as f:
     profiles={r['candidate_id']:r for r in csv.DictReader(f)}
 config=json.loads((P/'inputs/bridge_panel.json').read_text(encoding='utf-8'))
 platform=json.loads((ROOT/'04_05_experimental_validation/config/platform_decisions.json').read_text(encoding='utf-8'))

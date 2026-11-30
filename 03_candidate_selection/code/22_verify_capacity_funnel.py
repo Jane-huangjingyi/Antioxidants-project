@@ -4,7 +4,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "03_candidate_selection/12_evidence_expansion"
-FIG = ROOT / "03_candidate_selection/result/figure/capacity_evidence_funnel_2026-11-27"
+FIG = ROOT / "result/figure/selection/capacity_evidence_funnel_2026-11-27"
 ok = True
 def check(n, c):
     global ok; print(("PASS " if c else "FAIL ") + n); ok = ok and c

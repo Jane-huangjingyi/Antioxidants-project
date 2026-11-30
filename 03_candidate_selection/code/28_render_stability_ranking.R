@@ -1,8 +1,9 @@
 # Independent figure code: stability-priority ranking (why the 12 were chosen; extend to 15/20). PNG+SVG.
 # Run: Rscript 03_candidate_selection/code/28_render_stability_ranking.R
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
-d <- read.csv(file.path(root, "03_candidate_selection/result/table/07_stability_priority_ranking.csv"), stringsAsFactors = FALSE)
-figdir <- file.path(root, "03_candidate_selection/result/figure"); dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
+library(jsonlite); source(file.path(root, "00_project", "paths.R"))
+d <- read.csv(file.path(tab_selection, "07_stability_priority_ranking.csv"), stringsAsFactors = FALSE)
+figdir <- fig_selection; dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite) })
 d <- d[d$priority_rank <= 25, ]
 d$shift <- ifelse(d$max_rank_shift == "unavailable", 45, as.numeric(d$max_rank_shift))

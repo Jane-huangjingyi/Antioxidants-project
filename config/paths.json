@@ -1,0 +1,21 @@
+{
+  "result": {
+    "figure": {
+      "main": "result/figure/main",
+      "selection": "result/figure/selection",
+      "evidence": "result/figure/evidence",
+      "supplementary": "result/figure/supplementary"
+    },
+    "table": {
+      "discovery": "result/table/discovery",
+      "evidence": "result/table/evidence",
+      "selection": "result/table/selection",
+      "manuscript": "result/table/manuscript"
+    },
+    "model": "result/model/selection",
+    "document": "result/document/manuscript",
+    "document_evidence": "result/document/evidence",
+    "qc": "result/qc",
+    "validation": "result/validation"
+  }
+}

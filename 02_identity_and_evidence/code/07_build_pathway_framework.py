@@ -8,11 +8,11 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
-TBL = ROOT / "02_identity_and_evidence/result/table"
+TBL = ROOT / "result/table/evidence"
 AUDIT = TBL / "audit"
 MECH = TBL / "04_candidate_in_vivo_mechanism_evidence.csv"
 UNIV = AUDIT / "Pathway_Universe_Curated.csv"
-RANK = ROOT / "03_candidate_selection/result/table/04_figure1_candidate_ranks.csv"
+RANK = ROOT / "result/table/selection/04_figure1_candidate_ranks.csv"
 
 univ = list(csv.DictReader(UNIV.open(encoding="utf-8-sig", newline="")))
 UCODES = [u["pathway_code"] for u in univ]

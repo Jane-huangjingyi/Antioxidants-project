@@ -4,7 +4,7 @@ args <- commandArgs(trailingOnly = TRUE)
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
 run <- if (length(args) >= 1) args[1] else "run_carthamus_2026-11-27"
 rundir <- file.path(root, "03_candidate_selection/12_evidence_expansion", run)
-figdir <- file.path(root, "03_candidate_selection/result/figure")
+figdir <- file.path(root, "result/figure/selection")
 .libPaths(c(file.path(root, "04_05_experimental_validation", "local_library"), .libPaths()))
 dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite); library(patchwork); library(jsonlite) })

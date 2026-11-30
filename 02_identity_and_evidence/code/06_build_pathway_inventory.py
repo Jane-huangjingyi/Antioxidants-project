@@ -8,9 +8,9 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[2]
-MECH = ROOT / "02_identity_and_evidence/result/table/04_candidate_in_vivo_mechanism_evidence.csv"
-RANK = ROOT / "03_candidate_selection/result/table/04_figure1_candidate_ranks.csv"
-OUT_TABLE = ROOT / "02_identity_and_evidence/result/table"
+MECH = ROOT / "result/table/evidence/04_candidate_in_vivo_mechanism_evidence.csv"
+RANK = ROOT / "result/table/selection/04_figure1_candidate_ranks.csv"
+OUT_TABLE = ROOT / "result/table/evidence"
 OUT_AUDIT = OUT_TABLE / "audit"
 
 DICT = [

@@ -11,7 +11,7 @@ RANK_PANEL_HEIGHT <- 7
 DPI <- 300
 COLOR <- c(evidence = "#165A7C", candidate = "#236B58", prior = "#64748B",
            sensitivity = "#AA6329", ink = "#183143", line = "#CBD5E1")
-OUT <- "06_manuscript/result/figure/supplementary"
+OUT <- "result/figure/supplementary"
 dir.create(OUT, recursive = TRUE, showWarnings = FALSE)
 theme_set(theme_minimal(base_family = FONT, base_size = FONT_SIZE) +
             theme(panel.grid.minor = element_blank(), text = element_text(color = COLOR[["ink"]]),
@@ -25,7 +25,7 @@ export_panel <- function(plot, name, height = HEIGHT) {
 
 evidence <- "02_identity_and_evidence"
 model <- "03_candidate_selection"
-discover <- read.csv("01_candidate_discovery/results/discovery_register.csv")
+discover <- read.csv("result/table/discovery/discovery_register.csv")
 profiles <- read.csv(file.path(evidence, "results/candidate_evidence_profiles.csv"))
 summary <- jsonlite::read_json(file.path(evidence, "result/table/audit/Screening_QC.json"))
 batches <- jsonlite::read_json(file.path(evidence, "result/table/audit/Fulltext_Batch_Summary.json"))

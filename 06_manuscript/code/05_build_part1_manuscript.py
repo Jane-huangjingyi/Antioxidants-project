@@ -1,5 +1,6 @@
 """Assemble Part 1 with the repository Methods, Results and Figure 1."""
 import re
+import sys
 from pathlib import Path
 
 from docx import Document
@@ -8,6 +9,9 @@ from docx.image.image import Image
 from docx.shared import Inches, Pt, RGBColor
 
 HERE = Path(__file__).resolve().parents[1]
+ROOT = HERE.parent
+sys.path.insert(0, str(ROOT / "00_project"))
+from project_paths import FIG_MAIN, DOC
 LINK = re.compile(r"\[([^\]]+)\]\([^)]+\)")
 CITATIONS = re.compile(r"(\[\d+(?:,\d+)*\])")
 
@@ -47,7 +51,7 @@ def main():
         if name in sections:
             add_body(document, sections[name])
         else:
-            path = HERE / ("01_methods_working.md" if name == "Methods" else "result/02_results_working.md")
+            path = HERE / "01_methods_working.md" if name == "Methods" else DOC / "02_results_working.md"
             text = path.read_text(encoding="utf-8-sig").partition("\n")[2]
             add_body(document, text)
     document.add_page_break()
@@ -55,7 +59,7 @@ def main():
                  "figure1_C.pathway_framework"):
         picture = document.add_paragraph()
         picture.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        path = HERE / f"result/figure/{part}.png"
+        path = FIG_MAIN / f"{part}.png"
         image = Image.from_file(str(path))
         section = document.sections[-1]
         available_width = section.page_width - section.left_margin - section.right_margin
@@ -67,7 +71,7 @@ def main():
     document.core_properties.title = title
     document.core_properties.author = ""
     document.core_properties.subject = "Part 1 of the food-derived antioxidant study"
-    document.save(HERE / "result/Manuscript_Part1_Nature_Communications.docx")
+    document.save(DOC / "Manuscript_Part1_Nature_Communications.docx")
 
 
 if __name__ == "__main__":
