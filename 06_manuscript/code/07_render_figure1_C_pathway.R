@@ -56,10 +56,10 @@ p_mat <- ggplot(mat, aes(x=xlab, y=plab)) +
   geom_tile(aes(fill=cell_state), color="white", linewidth=0.5) +
   scale_fill_manual(values=cols, labels=labs, guide=guide_legend(nrow=2, byrow=TRUE)) +
   facet_wrap(~cl, scales="free_y", ncol=1) +
-  scale_x_discrete(position="top") +
+  scale_x_discrete(position="bottom") +
   labs(x=NULL, y=NULL, fill="Evidence grade") +
   theme_minimal(base_size=11, base_family="sans") +
-  theme(axis.text.x=element_text(angle=40,hjust=0,vjust=0.5,size=8,margin=margin(b=6)),
+  theme(axis.text.x=element_text(angle=40,hjust=1,vjust=1,size=8,margin=margin(t=6)),
         axis.text.y=element_text(size=8), panel.grid=element_blank(),
         strip.text=element_text(face="bold",size=10), legend.position="bottom",
         legend.key=element_rect(colour="grey75"),
@@ -104,7 +104,7 @@ save_pair <- function(plot, path, w, h) {
   svglite::svglite(paste0(path,".svg"), width=w, height=h, bg="white"); print(plot); dev.off()
   cat("saved", path, "\n")
 }
-save_pair(p_C, file.path(figdir,"figure1_C.pathway_framework"), 13, 9)
+save_pair(p_C, file.path(figdir,"figure1_C.pathway_framework"), 13, 10.5)
 
 # Supplementary UpSet of full-text-supported pathway sets.
 comp_set <- list()
