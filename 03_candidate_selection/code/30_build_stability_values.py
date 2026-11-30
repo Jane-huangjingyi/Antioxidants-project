@@ -21,9 +21,12 @@ for r in rank:
     cid = r["candidate_id"]; m = mp.get(cid)
     model = f"{math.exp(float(m['next_location'])):.3f}" if m else ""
     ov = f"{median(obs[cid]):.3f}" if cid in obs else ""
+    omin = f"{min(obs[cid]):.3f}" if cid in obs else ""
+    omax = f"{max(obs[cid]):.3f}" if cid in obs else ""
     out.append(dict(priority_rank=r["priority_rank"], candidate_id=cid, compound=r["compound"], status=r["status"],
                     max_rank_shift=r["max_rank_shift"], model_orac_mol_te_per_mol=model,
-                    observed_orac_mol_te_per_mol_median=ov, n_obs=len(obs.get(cid, [])),
+                    observed_orac_mol_te_per_mol_median=ov, observed_min=omin, observed_max=omax,
+                    n_obs=len(obs.get(cid, [])),
                     in_top12=r["in_top12"], in_top15=r["in_top15"], in_top20=r["in_top20"]))
 with (T / "08_stability_ranking_with_values.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator="\n"); w.writeheader(); w.writerows(out)
