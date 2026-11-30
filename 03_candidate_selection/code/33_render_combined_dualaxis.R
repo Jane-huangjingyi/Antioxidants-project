@@ -4,7 +4,7 @@
 root <- normalizePath(file.path(dirname(sub("--file=", "", grep("--file=", commandArgs(), value = TRUE))), "..", ".."))
 library(jsonlite); source(file.path(root, "00_project", "paths.R"))
 d <- read.csv(file.path(tab_selection, "08_stability_ranking_with_values.csv"), stringsAsFactors = FALSE)
-figdir <- fig_selection; dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
+figdir <- fig_main; dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite) })
 d <- d[!is.na(d$model_orac_mol_te_per_mol) & d$model_orac_mol_te_per_mol != "", ]
 d <- d[order(as.numeric(d$priority_rank)), ]
