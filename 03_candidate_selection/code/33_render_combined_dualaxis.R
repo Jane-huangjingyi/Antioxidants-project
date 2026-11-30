@@ -34,7 +34,7 @@ p <- ggplot(d, aes(x = compound)) +
   theme(axis.text.x = element_text(angle = 90, hjust = 1, vjust = 0.5, size = 6.5),
         legend.position = "bottom", plot.title = element_text(face = "bold", size = 11),
         plot.caption = element_text(size = 7, color = "grey30"), panel.grid.minor = element_blank())
-out <- file.path(figdir, "stability_orac_dualaxis_2026-11-30")
+out <- file.path(figdir, "figure2_stability_orac_dualaxis_2026-11-30")
 ggsave(paste0(out, ".png"), p, width = 16, height = 8, dpi = 300, bg = "white")
 svglite(paste0(out, ".svg"), width = 16, height = 8, bg = "white"); print(p); dev.off()
 cat("saved", out, ".png/.svg | compounds:", nrow(d), "| O:", O, "\n")

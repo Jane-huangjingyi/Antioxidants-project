@@ -10,7 +10,7 @@ Paths are defined once in `config/paths.json`; the package is rebuilt by `00_pro
 | Fig 1A | [flow](figure/main/figure1_A.flow_chart.png) | discovery/screening/verification flow |
 | Fig 1B | [evidence+ranking](figure/main/figure1_B.evidence_screening_and_ranking.png) | evidence support + conditional ranks + retention |
 | Fig 1C | [pathway framework](figure/main/figure1_C.pathway_framework.png) | 20-pathway × 12-candidate top-down framework |
-| Fig 2 | [stability+ORAC dual-axis](figure/main/stability_orac_dualaxis_2026-11-30.png) | all 51 modeled compounds: rank shift (left) + observed/model ORAC (right) |
+| Fig 2 | [stability+ORAC dual-axis](figure/main/figure2_stability_orac_dualaxis_2026-11-30.png) | all 51 modeled compounds: rank shift (left) + observed/model ORAC (right) |
 
 ## Main tables (`table/main/`)
 | Table | File | Content |

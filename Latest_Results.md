@@ -15,7 +15,7 @@ New to the project? Start with the [project handoff and next actions](README.md#
 - figure1_A.flow_chart (detailed screening workflow) | [PNG](06_manuscript/result/figure/main/figure1_A.flow_chart.png) | [SVG](06_manuscript/result/figure/main/figure1_A.flow_chart.svg)
 - figure1_B.evidence_screening_and_ranking | [PNG](06_manuscript/result/figure/main/figure1_B.evidence_screening_and_ranking.png) | [SVG](06_manuscript/result/figure/main/figure1_B.evidence_screening_and_ranking.svg)
 - figure1_C.pathway_framework (provisional top-down pathway framework) | [PNG](06_manuscript/result/figure/main/figure1_C.pathway_framework.png) | [SVG](06_manuscript/result/figure/main/figure1_C.pathway_framework.svg)
-- Main ranking figure: 51-compound stability + ORAC dual-axis | [PNG](06_manuscript/result/figure/main/stability_orac_dualaxis_2026-11-30.png) | [SVG](06_manuscript/result/figure/main/stability_orac_dualaxis_2026-11-30.svg)
+- Main ranking figure: 51-compound stability + ORAC dual-axis | [PNG](06_manuscript/result/figure/main/figure2_stability_orac_dualaxis_2026-11-30.png) | [SVG](06_manuscript/result/figure/main/figure2_stability_orac_dualaxis_2026-11-30.svg)
 
 ## Main tables (article package)
 
