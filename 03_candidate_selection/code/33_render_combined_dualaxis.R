@@ -31,7 +31,7 @@ p <- ggplot(d, aes(x = compound)) +
        subtitle = "x = compounds in stability order; blue band = observed min-max (#C7D6E3), blue dot = median (#3977A8), orange diamond = model; values above band; dashed = +/-10",
        x = NULL, caption = "Source: 08_stability_ranking_with_values.csv (30_build_stability_values.py). Dual axis: left shift, right ORAC.") +
   theme_minimal(base_size = 10) +
-  theme(axis.text.x = element_text(angle = 90, hjust = 1, vjust = 0.5, size = 6.5),
+  theme(axis.text.x = element_text(angle = 45, hjust = 1, vjust = 1, size = 6.5),
         legend.position = "bottom", plot.title = element_text(face = "bold", size = 11),
         plot.caption = element_text(size = 7, color = "grey30"), panel.grid.minor = element_blank())
 out <- file.path(figdir, "figure2_stability_orac_dualaxis_2026-11-30")

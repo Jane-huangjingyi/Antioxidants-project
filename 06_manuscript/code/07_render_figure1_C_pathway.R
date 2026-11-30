@@ -59,7 +59,7 @@ p_mat <- ggplot(mat, aes(x=xlab, y=plab)) +
   scale_x_discrete(position="bottom") +
   labs(x=NULL, y=NULL, fill="Evidence grade") +
   theme_minimal(base_size=11, base_family="sans") +
-  theme(axis.text.x=element_text(angle=40,hjust=1,vjust=1,size=8,margin=margin(t=6)),
+  theme(axis.text.x=element_text(angle=45,hjust=1,vjust=1,size=8,margin=margin(t=6)),
         axis.text.y=element_text(size=8), panel.grid=element_blank(),
         strip.text=element_text(face="bold",size=10), legend.position="bottom",
         legend.key=element_rect(colour="grey75"),
