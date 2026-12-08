@@ -1,0 +1,154 @@
+{
+  "go_release_archive": "https://release.geneontology.org/2026-08-05/",
+  "go_ontology_version": "releases/2026-07-26",
+  "kegg_release_info": "kegg\tKEGG (Kyoto Encyclopedia of Genes and Genomes)\n\tpathway        588  2026/12/04\n\tbrite          205  2026/12/07\n\tmodule         583  2026/11/09\n\tko          28,621  2026/12/07\n\tgenes   68,264,007  2026/12/07\n\t  ag         4,517  2026/12/07\n\t  vg       709,037  2026/12/04\n\t  vp           377  2023/08/31\n\tgenome      11,952  2026/12/07\n\tvtax        14,664  2026/11/16\n\tvgenome        359  2024/09/25\n\tcompound    19,710  2026/12/03\n\tglycan      11,286  2026/11/10\n\treaction    12,575  2026/12/04\n\trclass       3,238  2026/11/20\n\trmodule         48  2025/08/14\n\tenzyme       6,972  2026/11/30\n\tnetwork      1,633  2026/12/02\n\tntmap          155  2026/11/10\n\tvariant      2,014  2026/12/03\n\tdisease      3,137  2026/12/07\n\tdrug        12,913  2026/12/07\n\tdgroup       2,549  2026/11/25\n\tKanehisa Laboratories\n",
+  "mapping_status": {
+    "EXACT_NCBI_GENE_SYMBOL": 98,
+    "GENE_ASSIGNMENT_HELD": 19,
+    "TAXON_UNRESOLVED": 11,
+    "EXACT_NCBI_GENE_RECORD": 2,
+    "REFERENCE_NOT_IN_PILOT": 1
+  },
+  "source_records": 56,
+  "go_coverage": {
+    "9606": {
+      "gaf_header": [
+        "!gaf-version: 2.2",
+        "!generated-by: UniProt",
+        "!date-generated: 2026-07-28 19:42",
+        "!go-version: http://purl.obolibrary.org/obo/go/releases/2026-07-26/extensions/go-plus.ofn"
+      ],
+      "annotation_rows": {
+        "eligible_gaf_rows": 908679,
+        "no_exact_protein_coding_symbol": 59678
+      }
+    },
+    "10090": {
+      "gaf_header": [
+        "!gaf-version: 2.2",
+        "!generated-by: UniProt",
+        "!date-generated: 2026-08-04 15:07",
+        "!go-version: http://purl.obolibrary.org/obo/go/releases/2026-08-02/extensions/go-plus.ofn"
+      ],
+      "annotation_rows": {
+        "eligible_gaf_rows": 697147,
+        "no_exact_protein_coding_symbol": 20819
+      }
+    },
+    "10116": {
+      "gaf_header": [
+        "!gaf-version: 2.2",
+        "!generated-by: UniProt",
+        "!date-generated: 2026-08-04 15:09",
+        "!go-version: http://purl.obolibrary.org/obo/go/releases/2026-08-02/extensions/go-plus.ofn"
+      ],
+      "annotation_rows": {
+        "eligible_gaf_rows": 567040,
+        "no_exact_protein_coding_symbol": 22906
+      }
+    }
+  },
+  "minimum_annotated_query": 3,
+  "term_size_range": [
+    5,
+    500
+  ],
+  "files": [
+    {
+      "file": "Homo_sapiens.gene_info.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+      "sha256": "877c7144ae55a52a5b1b0717ef9cf113f753e57685dcdd9f535c3850692cba84",
+      "bytes": 5184345
+    },
+    {
+      "file": "Mus_musculus.gene_info.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Mus_musculus.gene_info.gz",
+      "sha256": "408151be58fc96290adf2b249b2fbc73db7b1c1d4799e7976c942462242cfd47",
+      "bytes": 3939856
+    },
+    {
+      "file": "Rattus_norvegicus.gene_info.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Rattus_norvegicus.gene_info.gz",
+      "sha256": "74b3a77c7e20b381d6772e0984f46c0e728d9dbd5252f1eec975eab1c349c205",
+      "bytes": 2657548
+    },
+    {
+      "file": "Bos_taurus.gene_info.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Bos_taurus.gene_info.gz",
+      "sha256": "575fa8b9c48a4c630eb3c05d42b92250f4774ab3508a1c75f1631aa89ddea066",
+      "bytes": 1667384
+    },
+    {
+      "file": "Caenorhabditis_elegans.gene_info.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Invertebrates/Caenorhabditis_elegans.gene_info.gz",
+      "sha256": "5fcf4a193aed9d03362c2e0bbbe69d99ab09c8312d8bb3012a3978dc0ba04fe1",
+      "bytes": 1307465
+    },
+    {
+      "file": "go-basic.2026-08-05.obo",
+      "source_url": "https://release.geneontology.org/2026-08-05/ontology/go-basic.obo",
+      "sha256": "b08d45b268b8c24ccb2513dbbbc7d4df9f6521c099b413f79eb31e06e0fa3bcc",
+      "bytes": 32227785
+    },
+    {
+      "file": "kegg_info.txt",
+      "source_url": "https://rest.kegg.jp/info/kegg",
+      "sha256": "cff0296edede374d23077d9e68c1d865f6dba7dd67faecbe6cfdefd78629c731",
+      "bytes": 811
+    },
+    {
+      "file": "HUMAN-uniprot.gaf.gz",
+      "source_url": "https://release.geneontology.org/2026-08-05/annotations/gaf/HUMAN-uniprot.gaf.gz",
+      "sha256": "a0afba19dfb1f8fa996bc1bdcd61fd0c9bd4cf0d2bf2509d09ac86993c0e70a2",
+      "bytes": 12109254
+    },
+    {
+      "file": "kegg_hsa_links.tsv",
+      "source_url": "https://rest.kegg.jp/link/pathway/hsa",
+      "sha256": "18e0612ca926d9a8cc9a3051f9c4e0178f1b4bea673977afb5c5bbb69814bebf",
+      "bytes": 935917
+    },
+    {
+      "file": "kegg_hsa_names.tsv",
+      "source_url": "https://rest.kegg.jp/list/pathway/hsa",
+      "sha256": "9f7233e5aeb75087a33a265905992ca580f83f263985e5d289559aa089851c3a",
+      "bytes": 22213
+    },
+    {
+      "file": "MOUSE-mod.gaf.gz",
+      "source_url": "https://release.geneontology.org/2026-08-05/annotations/gaf/MOUSE-mod.gaf.gz",
+      "sha256": "6cbefce3a2efd9862f102a2732e923fde525c8fa59a3e5ce22e8178c3ebb0093",
+      "bytes": 10579993
+    },
+    {
+      "file": "kegg_mmu_links.tsv",
+      "source_url": "https://rest.kegg.jp/link/pathway/mmu",
+      "sha256": "ce90c4b2d3fcc9cbe9afa563111a06b71fd9c57d6aaad7b621b6ec9f74c0bcb5",
+      "bytes": 1036363
+    },
+    {
+      "file": "kegg_mmu_names.tsv",
+      "source_url": "https://rest.kegg.jp/list/pathway/mmu",
+      "sha256": "41e385f1658be658f4f9205f816e03a105380dc7303356dfe39b754b9c2bec54",
+      "bytes": 24164
+    },
+    {
+      "file": "RAT-mod.gaf.gz",
+      "source_url": "https://release.geneontology.org/2026-08-05/annotations/gaf/RAT-mod.gaf.gz",
+      "sha256": "c34076e471912d3e00b2fc6ae4959d51d23d2d31de7dab35fcaa38955c8fa612",
+      "bytes": 8213329
+    },
+    {
+      "file": "kegg_rno_links.tsv",
+      "source_url": "https://rest.kegg.jp/link/pathway/rno",
+      "sha256": "e20ffb58dee62a14d8bbd2bbd1338054b2998ce8c205cf3f562df1255049b291",
+      "bytes": 1090667
+    },
+    {
+      "file": "kegg_rno_names.tsv",
+      "source_url": "https://rest.kegg.jp/list/pathway/rno",
+      "sha256": "56227fcb75f3248484a2c6499b4e7fa0fd38f3ec0f7d8d7d19fe9b88e5c5ee4e",
+      "bytes": 23057
+    }
+  ]
+}

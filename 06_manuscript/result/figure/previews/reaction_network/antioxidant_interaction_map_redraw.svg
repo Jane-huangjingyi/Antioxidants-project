@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='763.20pt' height='720.00pt' viewBox='0 0 763.20 720.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHw3NjMuMjB8MC4wMHw3MjAuMDA='>
+    <rect x='0.00' y='0.00' width='763.20' height='720.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHw3NjMuMjB8MC4wMHw3MjAuMDA=)'>
+<rect x='0.00' y='0.00' width='763.20' height='720.00' style='stroke-width: 0.75; stroke: none; fill: #EDF2F3;' />
+<rect x='0.00' y='-0.000000000000028' width='763.20' height='64.80' style='stroke-width: 0.75; stroke: none; fill: #113044;' />
+<text x='24.42' y='33.06' style='font-size: 30.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='360.16px' lengthAdjust='spacingAndGlyphs'>Redox reaction reference</text>
+<text x='24.42' y='53.97' style='font-size: 14.00px;fill: #D7E8EE; font-family: "Arial";' textLength='195.27px' lengthAdjust='spacingAndGlyphs'>Peroxide defence and recycling</text>
+<polygon points='26.36,706.85 736.84,706.85 736.64,706.85 737.46,706.82 738.26,706.65 739.03,706.36 739.74,705.95 740.38,705.43 740.92,704.82 741.36,704.12 741.68,703.37 741.88,702.57 741.94,701.75 741.94,701.75 741.94,83.05 741.94,83.05 741.88,82.23 741.68,81.43 741.36,80.68 740.92,79.98 740.38,79.37 739.74,78.85 739.03,78.44 738.26,78.15 737.46,77.98 736.84,77.95 26.36,77.95 26.97,77.98 26.15,77.95 25.34,78.05 24.55,78.28 23.81,78.63 23.13,79.10 22.54,79.67 22.05,80.32 21.66,81.05 21.40,81.83 21.27,82.64 21.26,83.05 21.26,701.75 21.27,701.34 21.27,702.16 21.40,702.97 21.66,703.75 22.05,704.48 22.54,705.13 23.13,705.70 23.81,706.17 24.55,706.52 25.34,706.75 26.15,706.85 ' style='stroke-width: 0.75; stroke: #CFDDE2; fill: #FFFFFF;' />
+<text x='48.08' y='124.31' style='font-size: 23.00px; font-weight: bold;fill: #162D3D; font-family: "Arial";' textLength='214.75px' lengthAdjust='spacingAndGlyphs'>B   Redox reactions</text>
+<text x='48.08' y='154.76' style='font-size: 13.00px;fill: #405D6C; font-family: "Arial";' textLength='239.23px' lengthAdjust='spacingAndGlyphs'>Enzymes, substrates and electron donors</text>
+<polygon points='45.93,388.59 717.27,388.59 717.06,388.58 717.88,388.55 718.69,388.39 719.45,388.09 720.16,387.68 720.80,387.16 721.35,386.55 721.78,385.86 722.11,385.10 722.30,384.30 722.37,383.48 722.37,383.48 722.37,183.96 722.37,183.96 722.30,183.14 722.11,182.34 721.78,181.58 721.35,180.89 720.80,180.28 720.16,179.76 719.45,179.35 718.69,179.05 717.88,178.89 717.27,178.85 45.93,178.85 46.55,178.89 45.73,178.86 44.91,178.96 44.12,179.18 43.38,179.54 42.71,180.00 42.11,180.57 41.62,181.23 41.24,181.96 40.98,182.73 40.85,183.55 40.83,183.96 40.83,383.48 40.85,383.07 40.85,383.89 40.98,384.71 41.24,385.48 41.62,386.21 42.11,386.87 42.71,387.44 43.38,387.90 44.12,388.26 44.91,388.48 45.73,388.58 ' style='stroke-width: 0.75; stroke: #CFDDE2; fill: #EBF5F1;' />
+<text x='55.33' y='202.75' style='font-size: 14.30px; font-weight: bold;fill: #08746D; font-family: "Arial";' textLength='245.52px' lengthAdjust='spacingAndGlyphs'>Glutathione synthesis and recycling</text>
+<text x='55.33' y='233.89' style='font-size: 12.80px; font-weight: bold;fill: #08746D; font-family: "Arial";' textLength='27.00px' lengthAdjust='spacingAndGlyphs'>GCL</text>
+<text x='171.34' y='233.61' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='88.47px' lengthAdjust='spacingAndGlyphs'>Glu + Cys + ATP</text>
+<polyline points='410.60,229.31 446.85,229.31 ' style='stroke-width: 1.12; stroke: #08746D;' />
+<polygon points='442.68,231.72 446.85,229.31 442.68,226.90 ' style='stroke-width: 1.12; stroke: #08746D; fill: #08746D;' />
+<text x='461.35' y='233.61' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='151.83px' lengthAdjust='spacingAndGlyphs'>Gamma-Glu-Cys + ADP + Pi</text>
+<text x='55.33' y='269.38' style='font-size: 12.80px; font-weight: bold;fill: #08746D; font-family: "Arial";' textLength='27.02px' lengthAdjust='spacingAndGlyphs'>GSS</text>
+<text x='171.34' y='269.10' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='176.50px' lengthAdjust='spacingAndGlyphs'>Gamma-Glu-Cys + glycine + ATP</text>
+<polyline points='410.60,264.80 446.85,264.80 ' style='stroke-width: 1.12; stroke: #08746D;' />
+<polygon points='442.68,267.21 446.85,264.80 442.68,262.39 ' style='stroke-width: 1.12; stroke: #08746D; fill: #08746D;' />
+<text x='461.35' y='269.10' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='87.81px' lengthAdjust='spacingAndGlyphs'>GSH + ADP + Pi</text>
+<text x='55.33' y='304.87' style='font-size: 12.80px; font-weight: bold;fill: #08746D; font-family: "Arial";' textLength='34.12px' lengthAdjust='spacingAndGlyphs'>GPX1</text>
+<text x='171.34' y='304.59' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='81.02px' lengthAdjust='spacingAndGlyphs'>H2O2 + 2 GSH</text>
+<polyline points='410.60,300.29 446.85,300.29 ' style='stroke-width: 1.12; stroke: #08746D;' />
+<polygon points='442.68,302.70 446.85,300.29 442.68,297.88 ' style='stroke-width: 1.12; stroke: #08746D; fill: #08746D;' />
+<text x='461.35' y='304.59' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='83.00px' lengthAdjust='spacingAndGlyphs'>2 H2O + GSSG</text>
+<text x='55.33' y='340.37' style='font-size: 12.80px; font-weight: bold;fill: #08746D; font-family: "Arial";' textLength='34.12px' lengthAdjust='spacingAndGlyphs'>GPX4</text>
+<text x='171.34' y='340.09' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='106.36px' lengthAdjust='spacingAndGlyphs'>Lipid-OOH + 2 GSH</text>
+<polyline points='410.60,335.79 446.85,335.79 ' style='stroke-width: 1.12; stroke: #08746D;' />
+<polygon points='442.68,338.20 446.85,335.79 442.68,333.38 ' style='stroke-width: 1.12; stroke: #08746D; fill: #08746D;' />
+<text x='461.35' y='340.09' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='134.03px' lengthAdjust='spacingAndGlyphs'>Lipid-OH + GSSG + H2O</text>
+<text x='55.33' y='375.86' style='font-size: 12.80px; font-weight: bold;fill: #08746D; font-family: "Arial";' textLength='27.72px' lengthAdjust='spacingAndGlyphs'>GSR</text>
+<text x='171.34' y='375.58' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='119.70px' lengthAdjust='spacingAndGlyphs'>GSSG + NADPH + H+</text>
+<polyline points='410.60,371.28 446.85,371.28 ' style='stroke-width: 1.12; stroke: #08746D;' />
+<polygon points='442.68,373.69 446.85,371.28 442.68,368.87 ' style='stroke-width: 1.12; stroke: #08746D; fill: #08746D;' />
+<text x='461.35' y='375.58' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='90.03px' lengthAdjust='spacingAndGlyphs'>2 GSH + NADP+</text>
+<polygon points='45.93,504.45 717.27,504.45 717.06,504.45 717.88,504.42 718.69,504.25 719.45,503.96 720.16,503.55 720.80,503.03 721.35,502.42 721.78,501.72 722.11,500.97 722.30,500.17 722.37,499.35 722.37,499.35 722.37,406.30 722.37,406.30 722.30,405.48 722.11,404.69 721.78,403.93 721.35,403.24 720.80,402.62 720.16,402.10 719.45,401.69 718.69,401.40 717.88,401.24 717.27,401.20 45.93,401.20 46.55,401.24 45.73,401.20 44.91,401.30 44.12,401.53 43.38,401.88 42.71,402.35 42.11,402.92 41.62,403.58 41.24,404.30 40.98,405.08 40.85,405.89 40.83,406.30 40.83,499.35 40.85,498.94 40.85,499.76 40.98,500.57 41.24,501.35 41.62,502.08 42.11,502.73 42.71,503.30 43.38,503.77 44.12,504.12 44.91,504.35 45.73,504.45 ' style='stroke-width: 0.75; stroke: #CFDDE2; fill: #F3EDF5;' />
+<text x='55.33' y='425.09' style='font-size: 14.30px; font-weight: bold;fill: #74527C; font-family: "Arial";' textLength='281.25px' lengthAdjust='spacingAndGlyphs'>Thioredoxin-dependent peroxide removal</text>
+<text x='55.33' y='456.23' style='font-size: 12.80px; font-weight: bold;fill: #74527C; font-family: "Arial";' textLength='35.53px' lengthAdjust='spacingAndGlyphs'>PRDX</text>
+<text x='171.34' y='455.95' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='108.38px' lengthAdjust='spacingAndGlyphs'>H2O2 + reduced Trx</text>
+<polyline points='410.60,451.65 446.85,451.65 ' style='stroke-width: 1.12; stroke: #74527C;' />
+<polygon points='442.68,454.06 446.85,451.65 442.68,449.24 ' style='stroke-width: 1.12; stroke: #74527C; fill: #74527C;' />
+<text x='461.35' y='455.95' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='112.38px' lengthAdjust='spacingAndGlyphs'>2 H2O + oxidised Trx</text>
+<text x='55.33' y='491.73' style='font-size: 12.80px; font-weight: bold;fill: #74527C; font-family: "Arial";' textLength='44.05px' lengthAdjust='spacingAndGlyphs'>TXNRD</text>
+<text x='171.34' y='491.45' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='151.73px' lengthAdjust='spacingAndGlyphs'>Oxidised Trx + NADPH + H+</text>
+<polyline points='410.60,487.15 446.85,487.15 ' style='stroke-width: 1.12; stroke: #74527C;' />
+<polygon points='442.68,489.56 446.85,487.15 442.68,484.74 ' style='stroke-width: 1.12; stroke: #74527C; fill: #74527C;' />
+<text x='461.35' y='491.45' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='122.06px' lengthAdjust='spacingAndGlyphs'>Reduced Trx + NADP+</text>
+<polygon points='45.93,617.09 717.27,617.09 717.06,617.09 717.88,617.06 718.69,616.89 719.45,616.60 720.16,616.19 720.80,615.67 721.35,615.06 721.78,614.36 722.11,613.61 722.30,612.81 722.37,611.99 722.37,611.99 722.37,518.94 722.37,518.94 722.30,518.12 722.11,517.33 721.78,516.57 721.35,515.88 720.80,515.26 720.16,514.74 719.45,514.33 718.69,514.04 717.88,513.88 717.27,513.84 45.93,513.84 46.55,513.88 45.73,513.84 44.91,513.94 44.12,514.17 43.38,514.52 42.71,514.99 42.11,515.56 41.62,516.22 41.24,516.94 40.98,517.72 40.85,518.53 40.83,518.94 40.83,611.99 40.85,611.58 40.85,612.40 40.98,613.21 41.24,613.99 41.62,614.72 42.11,615.37 42.71,615.94 43.38,616.41 44.12,616.76 44.91,616.99 45.73,617.09 ' style='stroke-width: 0.75; stroke: #CFDDE2; fill: #EDF4FA;' />
+<text x='55.33' y='537.73' style='font-size: 14.30px; font-weight: bold;fill: #315D8A; font-family: "Arial";' textLength='279.66px' lengthAdjust='spacingAndGlyphs'>Ascorbate recycling and ROS production</text>
+<text x='55.33' y='568.87' style='font-size: 12.80px; font-weight: bold;fill: #315D8A; font-family: "Arial";' textLength='22.05px' lengthAdjust='spacingAndGlyphs'>Grx</text>
+<text x='171.34' y='568.59' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='147.72px' lengthAdjust='spacingAndGlyphs'>Dehydroascorbate + 2 GSH</text>
+<polyline points='410.60,564.29 446.85,564.29 ' style='stroke-width: 1.12; stroke: #315D8A;' />
+<polygon points='442.68,566.70 446.85,564.29 442.68,561.88 ' style='stroke-width: 1.12; stroke: #315D8A; fill: #315D8A;' />
+<text x='461.35' y='568.59' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='102.34px' lengthAdjust='spacingAndGlyphs'>Ascorbate + GSSG</text>
+<text x='55.33' y='604.37' style='font-size: 12.80px; font-weight: bold;fill: #315D8A; font-family: "Arial";' textLength='18.48px' lengthAdjust='spacingAndGlyphs'>XO</text>
+<text x='171.34' y='604.09' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='115.38px' lengthAdjust='spacingAndGlyphs'>Xanthine + O2 + H2O</text>
+<polyline points='410.60,599.79 446.85,599.79 ' style='stroke-width: 1.12; stroke: #315D8A;' />
+<polygon points='442.68,602.20 446.85,599.79 442.68,597.38 ' style='stroke-width: 1.12; stroke: #315D8A; fill: #315D8A;' />
+<text x='461.35' y='604.09' style='font-size: 12.00px;fill: #162D3D; font-family: "Arial";' textLength='173.73px' lengthAdjust='spacingAndGlyphs'>Urate + superoxide and/or H2O2</text>
+<text x='48.08' y='642.15' style='font-size: 11.00px;fill: #405D6C; font-family: "Arial";' textLength='221.14px' lengthAdjust='spacingAndGlyphs'>Grx = glutaredoxin. XO reaction is schematic.</text>
+<text x='48.08' y='664.30' style='font-size: 10.60px;fill: #405D6C; font-family: "Arial";' textLength='355.00px' lengthAdjust='spacingAndGlyphs'>GSTO1 (PDB 3VLN): ascorbate occupies the mutant enzyme's product site.</text>
+<text x='48.08' y='686.85' style='font-size: 9.70px;fill: #405D6C; font-family: "Arial";' textLength='369.69px' lengthAdjust='spacingAndGlyphs'>Reactome R-HSA-3299685 / R-HSA-174403  |  UniProt P36969  |  10.1042/bj3150931</text>
+</g>
+</g>
+</svg>

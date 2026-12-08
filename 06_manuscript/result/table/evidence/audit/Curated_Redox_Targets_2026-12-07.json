@@ -1,0 +1,337 @@
+{
+  "compounds": [
+    {"name":"Quercetin","short":"Quercetin","cid":"5280343"},
+    {"name":"Catechin","short":"Catechin","cid":"9064"},
+    {"name":"Hesperetin","short":"Hesperetin","cid":"72281"},
+    {"name":"Genistein","short":"Genistein","cid":"5280961"},
+    {"name":"Hesperidin","short":"Hesperidin","cid":"10621"},
+    {"name":"Myricetin","short":"Myricetin","cid":"5281672"},
+    {"name":"p-Coumaric acid","short":"p-Coumaric","cid":"637542"},
+    {"name":"Chlorogenic acid","short":"Chlorogenic","cid":"1794427"},
+    {"name":"Gallic acid","short":"Gallic acid","cid":"370"},
+    {"name":"Syringic acid","short":"Syringic acid","cid":"10742"},
+    {"name":"L-Ascorbic acid","short":"L-Ascorbic","cid":"54670067"}
+  ],
+  "records": [
+    {
+      "id":"XO-Q-D","compound":"Quercetin","target":"Xanthine oxidase (XDH), bovine",
+      "site":"Molybdopterin catalytic pocket; PDB 3NVY, 2.00 angstrom",
+      "grade":"D","direction":"Bound in co-crystal",
+      "outcome":"Identifies the protein and ligand pose. XO activity and superoxide suppression come from a separate assay.",
+      "model":"Purified bovine XO, X-ray structure","locator":"3NVY ligand QUE; structure and interaction figures",
+      "sources":["https://www.rcsb.org/structure/3NVY","https://doi.org/10.1021/np500320g"]
+    },
+    {
+      "id":"XO-Q-E","compound":"Quercetin","target":"Xanthine oxidase (XDH)",
+      "site":"Isolated enzyme in cell-free assay","grade":"E",
+      "direction":"Reversible activity inhibition",
+      "outcome":"XO-derived urate and superoxide decreased. Reported IC50 2.74 and 2.90 uM, respectively, within that assay.",
+      "model":"Xanthine/XO enzyme assay","locator":"Kinetics and enzyme-generated superoxide results",
+      "sources":["https://doi.org/10.1016/j.ijbiomac.2018.01.190"]
+    },
+    {
+      "id":"XO-HT","compound":"Hesperetin","target":"Xanthine oxidase (XDH), bovine",
+      "site":"Purified bovine milk XO; exact residue contacts inferred from modelling","grade":"B",
+      "direction":"Competitive activity inhibition; spectroscopy supports interaction",
+      "outcome":"XO-mediated urate formation and superoxide generation decreased in the enzyme system. Reported Ki 2.15 +/- 0.05 uM.",
+      "model":"Cell-free bovine milk XO","locator":"Enzyme kinetics and multispectral results",
+      "sources":["https://doi.org/10.1016/j.ijbiomac.2025.141429"]
+    },
+    {
+      "id":"XO-GEN","compound":"Genistein","target":"Xanthine oxidase (XDH), bovine",
+      "site":"Purified bovine milk XO; pocket placement inferred from modelling","grade":"B",
+      "direction":"Competitive inhibition and spectroscopic interaction reported",
+      "outcome":"Urate formation inhibited in one study; a later method comparison found weak inhibition. Potency is protocol dependent.",
+      "model":"Cell-free XO assays","locator":"Original kinetics and spectroscopy; comparison activity table",
+      "sources":["https://doi.org/10.1016/j.jphotobiol.2015.10.022","https://doi.org/10.1002/open.202400127"]
+    },
+    {
+      "id":"XO-MYR","compound":"Myricetin","target":"Xanthine oxidase (XDH), bovine",
+      "site":"Isolated XO in solution; binding geometry unassigned","grade":"B",
+      "direction":"Fluorescence quenching and activity inhibition",
+      "outcome":"Protein interaction and XO activity change in a defined system; biological redox effect remains unassigned.",
+      "model":"Bovine milk XO in vitro","locator":"Figure 1 and XO activity results",
+      "sources":["https://doi.org/10.1039/C8RA09926J"]
+    },
+    {
+      "id":"XO-CGA","compound":"Chlorogenic acid","target":"Xanthine oxidase (XDH)",
+      "site":"Cell-free XO; proposed binding region inferred from kinetics","grade":"E",
+      "direction":"Mixed-type inhibition",
+      "outcome":"XO activity decreased. Binding-domain location and transfer to the mixture assay remain unverified.",
+      "model":"Defined enzyme assay","locator":"Kinetic comparison with caffeic acid and CAPE",
+      "sources":["https://doi.org/10.1055/s-0029-1185521"]
+    },
+    {
+      "id":"XO-GA","compound":"Gallic acid","target":"Xanthine oxidase (XDH), bovine",
+      "site":"Bovine milk XO; no structure-confirmed binding site","grade":"E",
+      "direction":"Activity decreased",
+      "outcome":"HPLC urate production decreased; IC50 0.87 +/- 0.03 mM. Endpoint is enzyme turnover.",
+      "model":"Cell-free enzyme assay","locator":"Methods 2.3–2.4; Figure 1C",
+      "sources":["https://doi.org/10.3390/foods14193404"]
+    },
+    {
+      "id":"XO-PC","compound":"p-Coumaric acid","target":"Xanthine oxidase (XDH), bovine",
+      "site":"Bovine milk XO; no structure-confirmed binding site","grade":"E",
+      "direction":"Activity decreased at millimolar concentrations",
+      "outcome":"HPLC urate production decreased; IC50 7.61 +/- 0.30 mM. Target assay potency remains unassigned.",
+      "model":"Cell-free enzyme assay","locator":"Methods 2.3–2.4; Figure 1B",
+      "sources":["https://doi.org/10.3390/foods14193404"]
+    },
+    {
+      "id":"TRXR-Q","compound":"Quercetin","target":"Thioredoxin reductase 1 (TXNRD1)",
+      "site":"Mammalian thioredoxin reductase; active-site selenocysteine mechanism proposed","grade":"E",
+      "direction":"Enzyme activity decreased",
+      "outcome":"Inhibition can reduce thioredoxin recycling; this direction may weaken the thioredoxin-based antioxidant system.",
+      "model":"Isolated mammalian thioredoxin reductase assays","locator":"Enzyme activity and flavonol inhibition results",
+      "sources":["https://doi.org/10.1158/0008-5472.CAN-05-3310"]
+    },
+    {
+      "id":"TRXR-MYR","compound":"Myricetin","target":"Thioredoxin reductase 1 (TXNRD1)",
+      "site":"Mammalian enzyme; Sec498-to-Cys variant tests active-site involvement","grade":"E",
+      "direction":"Enzyme activity decreased; Sec-dependent mechanism supported",
+      "outcome":"Inhibition can reduce thioredoxin recycling. Covalent adduct identity and extent of cellular transfer remain unresolved.",
+      "model":"Mammalian isolated enzyme and mutant","locator":"Sec498 mutant and thioredoxin reductase inhibition experiments",
+      "sources":["https://doi.org/10.1158/0008-5472.CAN-05-3310"]
+    },
+    {
+      "id":"NRF-Q","compound":"Quercetin","target":"NRF2 (NFE2L2)",
+      "site":"Mouse liver; NRF2 to GCLC/GCLM and glutathione pathway","grade":"F",
+      "direction":"NRF2 and GCL subunit expression restored in wild type",
+      "outcome":"GSH restored and ROS/MDA decreased in wild-type mice. Nrf2 knockout attenuated liver injury protection; GSH/ROS dependence was not measured in the knockout experiment.",
+      "model":"Toosendanin-challenged mice; Nrf2 wild type versus knockout","locator":"Figure 7c–h (redox readouts); Figure 8a–c (genetic dependence of injury endpoints)",
+      "sources":["https://doi.org/10.1038/s41401-018-0024-8"]
+    },
+    {
+      "id":"NRF-CGA","compound":"Chlorogenic acid","target":"NRF2 (NFE2L2)",
+      "site":"Human endothelial cells; CYBA/NCF1/NCF2 are downstream NOX subunit readouts","grade":"F",
+      "direction":"NRF2 increased; NOX subunit abundance and oxidative readouts decreased",
+      "outcome":"NRF2 siRNA blocked the CGA-associated redox effects in high-glucose HUVECs. Nrf2 knockout aortic rings separately support dependence of endothelial relaxation.",
+      "model":"High-glucose HUVECs + Nrf2 knockout mouse aortic rings","locator":"Figures 1–3 and 5",
+      "sources":["https://doi.org/10.1177/0300060520985363"]
+    },
+    {
+      "id":"NRF-GEN","compound":"Genistein","target":"NRF2 (NFE2L2)",
+      "site":"Human endothelial EA.hy926 cells; HMOX1 and PPARG assessed separately","grade":"F",
+      "direction":"Nuclear NRF2/ARE signalling and HMOX1 increased in the model",
+      "outcome":"NRF2 siRNA attenuated viability protection under oxidative challenge. The perturbation supports cytoprotection in this model.",
+      "model":"Human EA.hy926 endothelial hybrid cells, H2O2 challenge","locator":"Figure 7; Nrf2 siRNA perturbation and cell viability assay",
+      "sources":["https://doi.org/10.1017/S0007114512001110"]
+    },
+    {
+      "id":"BACH-PC","compound":"p-Coumaric acid","target":"BACH1; NOX4 downstream",
+      "site":"Neuronal BACH1 nuclear export and degradation; NOX4 promoter regulation","grade":"F",
+      "direction":"Nuclear BACH1 and NOX4 decreased",
+      "outcome":"BACH1 overexpression in primary neurons attenuated the decrease in mitochondrial ROS. HT22 knockdown and Nox4 promoter assays support the BACH1-to-NOX4/ROS route.",
+      "model":"Mouse primary neurons under OGD/R and HT22 cells under glutamate stress; mouse ischemia context","locator":"Figures 2–3 and pathway perturbation results",
+      "sources":["https://doi.org/10.1038/s41401-025-01510-0"]
+    },
+    {
+      "id":"HSPA-HD-B","compound":"Hesperidin","target":"HSPA1L (human P34931)",
+      "site":"eGFP-HSPA1L in transfected HaCaT lysate; physical pocket assignment remains provisional","grade":"B",
+      "direction":"Binding reported by microscale thermophoresis; Kd 32 nM",
+      "outcome":"Binding supported in one study. HSPA1L abundance direction remains uncertain because the reported significance wording and p-value disagree.",
+      "model":"Lysate microscale thermophoresis; LiP-MS nomination","locator":"Methods 2.25; Figure 8A; HSPA1L abundance in Figure 8C",
+      "sources":["https://doi.org/10.3390/antiox15040484"]
+    },
+    {
+      "id":"HSPA-HD-F","compound":"Hesperidin","target":"HSPA1L; GPX4 downstream",
+      "site":"UV-challenged human keratinocytes; protein stability rather than GPX4 direct binding","grade":"F",
+      "direction":"GPX4 protein loss slowed; HSPA1L knockdown reduced protection",
+      "outcome":"Mitochondrial ROS and MDA decreased and GSH/GSSG improved in the model. HSPA1L perturbation and GPX4-pathway interventions support dependence; the rescue reagent catalogue is ambiguous.",
+      "model":"UV-exposed HaCaT cells; skin-organoid context","locator":"Figure 8D–I; Methods reagent listing",
+      "sources":["https://doi.org/10.3390/antiox15040484"]
+    },
+    {
+      "id":"GSTO-VC","compound":"L-Ascorbic acid","target":"Glutathione transferase omega 1 (GSTO1)",
+      "site":"Human GSTO1 C32S recombinant mutant G-site, PDB 3VLN, 1.70 angstrom","grade":"D",
+      "direction":"Ascorbate occupies a product-binding site",
+      "outcome":"Ascorbate recycling reaction context from dehydroascorbate (DHA); the structure does not establish activation of GSTO1 by vitamin C. GSTO2 mutant data belong to a separate enzyme.",
+      "model":"Human recombinant GSTO1 co-crystal","locator":"PDB 3VLN; product complex structure",
+      "sources":["https://www.rcsb.org/structure/3VLN","https://doi.org/10.1016/j.jmb.2012.04.014"]
+    },
+    {
+      "id":"PPO-VC","compound":"L-Ascorbic acid","target":"o-Diphenol oxidase (plant polyphenol oxidase)",
+      "site":"Partially purified tobacco leaf enzyme; residue-level engagement unassigned","grade":"E",
+      "direction":"Inhibits oxidation in this plant enzyme preparation; also separately reduces preformed quinone",
+      "outcome":"Ascorbate can regenerate chlorogenic acid from the quinone. The reduction of a product and modulation of enzyme activity are distinct observations.",
+      "model":"Cell-free tobacco leaf enzyme reaction","locator":"Chlorogenic acid oxidation and preformed quinone experiments",
+      "sources":["https://doi.org/10.1042/bj0980567"]
+    },
+    {
+      "id":"LPO-SA","compound":"Syringic acid","target":"Lactoperoxidase (LPO), bovine",
+      "site":"Purified bovine LPO; binding site unassigned","grade":"E",
+      "direction":"Inhibitory response in the H2O2/ABTS assay; apparent noncompetitive Ki 17.76 +/- 7.52 uM",
+      "outcome":"Probe-coupled activity result. Redox interference and the net effect on antioxidant defence remain unresolved.",
+      "model":"Purified bovine enzyme, H2O2/ABTS, pH 6","locator":"Kinetic table; LPO activity assay",
+      "sources":["https://doi.org/10.3109/14756366.2014.949254"]
+    },
+    {
+      "id":"KEAP1-CAT","compound":"Catechin","target":"KEAP1",
+      "site":"Intracellular KEAP1 in PC12 cells; binding pocket inferred from docking","grade":"C",
+      "direction":"Increased thermal stability; phosphorylated NRF2, HMOX1 and NQO1 increased",
+      "outcome":"ROS and MDA fell in corticosterone-challenged cells. CETSA supports cellular target engagement; direct purified binding and causal KEAP1 requirement were not established.",
+      "model":"Rat PC12 cells; reported (+)-catechin, 200 uM","locator":"Figures 4, 8–10; cellular thermal shift assay",
+      "sources":["https://doi.org/10.3389/fphar.2024.1450211"]
+    },
+    {
+      "id":"GCL-CAT","compound":"Catechin","target":"GCL and HMOX1 functional pathway",
+      "site":"Hepatic sinusoidal endothelial cells; isoform-specific catechin binding unresolved","grade":"F",
+      "direction":"Nuclear NRF2 and downstream GCLC/GCLM, HMOX1 and NQO1 increased",
+      "outcome":"ROS decreased in challenged cells; BSO and ZnPP blocked cytoprotection. Pharmacological dependence is endpoint and inhibitor dependent.",
+      "model":"(+)-Catechin hydrate; monocrotaline rat model and primary human hepatic sinusoidal endothelial cells","locator":"Target/pathway inhibitor and endothelial protection experiments",
+      "sources":["https://doi.org/10.1080/10715762.2018.1437914"]
+    },
+    {
+      "id":"SIRT-HT","compound":"Hesperetin","target":"SIRT7; NRF2/HMOX1/NQO1 downstream",
+      "site":"Primary human aortic valve interstitial cells","grade":"F",
+      "direction":"SIRT7 expression restored; NRF2/ARE, HMOX1 and NQO1 increased",
+      "outcome":"SIRT7 siRNA attenuated the NRF2-pathway response and ROS protection. Docking provides a proposed pose only.",
+      "model":"LPS-challenged human aortic valve interstitial cells","locator":"Figures 6D, 7A and 8A–C",
+      "sources":["https://doi.org/10.3390/antiox11112093"]
+    },
+    {
+      "id":"NRF-GA","compound":"Gallic acid","target":"NRF2 (NFE2L2)",
+      "site":"Mitochondrial ROS response in mouse bone-marrow-derived macrophages","grade":"F",
+      "direction":"NRF2 protein increased; mitochondrial ROS decreased",
+      "outcome":"ML385 reversed the MitoSOX effect. NRF2 siRNA separately removed IL-1beta suppression; the genetic experiment did not measure mitochondrial ROS.",
+      "model":"LPS+nigericin mouse macrophages; gallic acid 80 uM","locator":"Figure 4A–B, 4F and Figure 5",
+      "sources":["https://doi.org/10.3389/fimmu.2020.580593"]
+    },
+    {
+      "id":"TNK-PC","compound":"p-Coumaric acid","target":"ACK1 (TNK2); AKT and BACH1 downstream",
+      "site":"ACK1 Tyr284 activity; BACH1 phosphorylation and localisation downstream","grade":"F",
+      "direction":"ACK1/AKT phosphorylation increased; BACH1 nuclear retention fell",
+      "outcome":"Inactive ACK1 Y284F weakened phosphorylation and redox effects. Assay establishes functional contribution.",
+      "model":"Mouse HT22 and primary neurons","locator":"Figure 6e–k",
+      "sources":["https://doi.org/10.1038/s41401-025-01510-0"]
+    },
+    {
+      "id":"DAF-MYR","compound":"Myricetin","target":"DAF-16 (worm FOXO orthologue)",
+      "site":"In vivo C. elegans; no human isoform assignment","grade":"F",
+      "direction":"DCF oxidative signal decreased; most of the decrease was lost in the daf-16 mutant",
+      "outcome":"Genotype-dependent signal under the specified exposure and time course; early effects persisted. Other models or lifespan endpoints may differ.",
+      "model":"C. elegans wild-type and daf-16(mu86), 100 uM myricetin","locator":"Figures 6–8",
+      "sources":["https://doi.org/10.3390/ijms140611895"]
+    },
+    {
+      "id":"ENO-CGA","compound":"Chlorogenic acid","target":"Alpha-enolase (ENO1)",
+      "site":"Human ENO1 Cys399 supported by LC-MS/MS; C399A reduces affinity","grade":"B",
+      "direction":"Binds ENO1; purified ENO1 activity and glycolysis decrease",
+      "outcome":"NAD+/NADH increased in the UVA model. ROS fell in a separate experiment; direct ENO1 dependence of the ROS endpoint is unresolved.",
+      "model":"UVA-exposed human dermal fibroblasts; isolated ENO1 and mutant","locator":"Figure 1D (ROS), Figures 3E and 3G (site/affinity), Figure 4 (activity/glycolysis)",
+      "sources":["https://doi.org/10.1111/acel.14433"]
+    },
+    {
+      "id":"AKR-CGA","compound":"Chlorogenic acid","target":"Aldose reductase (AKR1B1, human P15121)",
+      "site":"Isolated human AKR1B1 and cellular thermal stability; binding site predicted only","grade":"B",
+      "direction":"5-CQA inhibits enzyme activity; reported IC50 8.029 uM",
+      "outcome":"LPS-stimulated macrophage ROS fell in related experiments; epalrestat was a comparator. Genetic dependency and a direct structural site are unresolved. 3-CQA results are separate.",
+      "model":"Human recombinant enzyme and murine RAW264.7 cells","locator":"BindingDB 51332626; PubChem AID 2215246/2215248; ChEMBL CHEMBL6085211/6085213 (one paper)",
+      "sources":["https://doi.org/10.1016/j.bmc.2024.117942","https://www.bindingdb.org/rwd/jsp/dbsearch/Summary_ki.jsp?entryid=50022841&reactant_set_id=51332626","https://pubchem.ncbi.nlm.nih.gov/bioassay/2215246","https://pubchem.ncbi.nlm.nih.gov/bioassay/2215248"]
+    },
+    {
+      "id":"AMPK-VC","compound":"L-Ascorbic acid","target":"AMPK alpha; PP2A upstream; NOS3 downstream",
+      "site":"Endothelial AMPK phosphorylation at Thr172; eNOS Ser1177 downstream","grade":"F",
+      "direction":"PP2A activity decreased; AMPK and eNOS phosphorylation increased",
+      "outcome":"AMPK alpha siRNA abolished the increase in eNOS phosphorylation. NOS activity increased in a parallel assay. This is a vascular signalling mechanism.",
+      "model":"Primary human HUVECs; 100 uM ascorbate, 1 h for the siRNA comparison","locator":"Figures 4B and 5",
+      "sources":["https://doi.org/10.1016/j.freeradbiomed.2012.03.022"]
+    },
+    {
+      "id":"HMGB-SA","compound":"Syringic acid","target":"HMGB1; NRF2/HMOX1/GPX4/SLC7A11 downstream",
+      "site":"Skeletal muscle ischemia/reperfusion response","grade":"P",
+      "direction":"Abstract reports HMGB1 suppression and reversal of protection with HMGB1 overexpression",
+      "outcome":"Lipid peroxidation and ferroptosis-related markers improved; individual rescue endpoints and exact figure panels await full-text checking.",
+      "model":"Mouse femoral artery I/R and C2C12 hypoxia/reoxygenation","locator":"Publisher and PubMed abstracts; full figure-level verification pending",
+      "sources":["https://doi.org/10.1111/cbdd.14326"]
+    },
+    {
+      "id":"NOX-GA","compound":"Gallic acid","target":"NOX4; NRF2/ATF4 readouts",
+      "site":"Inflammatory macrophage/nerve injury models","grade":"R",
+      "direction":"NOX4 abundance and ROS lower; p-NRF2/ATF4 higher",
+      "outcome":"Parallel changes under treatment. The NOX4 inhibitor arm is a positive comparator; dependence on NOX4 remains unassigned.",
+      "model":"LPS-stimulated RAW264.7 cells and rat sciatica","locator":"NOX4, NRF2/ATF4 readouts and inhibitor comparator",
+      "sources":["https://doi.org/10.3389/fimmu.2026.1748652"]
+    },
+    {
+      "id":"XO-CAT-NEG","compound":"Catechin","target":"XO and CYP2E1 (tested ROS sources)",
+      "site":"Defined enzyme systems; human CYP2E1 expressed in insect microsomes","grade":"N",
+      "direction":"Scavenged enzyme-derived superoxide without reported enzyme activity changes",
+      "outcome":"EPR supports chemical scavenging under the conditions; CYP2E1 and XO are ROS sources in this experiment. No positive inhibition edge is assigned from this report.",
+      "model":"(+)-Catechin; isolated enzyme and microsomes","locator":"Figure 1; enzyme activity discussed without numerical data",
+      "sources":["https://doi.org/10.1016/j.tiv.2018.09.001"]
+    },
+    {
+      "id":"ESR-GEN-CONTEXT","compound":"Genistein","target":"Estrogen receptors ESR1 and ESR2",
+      "site":"Human receptor ligand-binding domains","grade":"X",
+      "direction":"Structures contain genistein",
+      "outcome":"Physical ligand evidence; a redox endpoint is outside these structural experiments.",
+      "model":"Recombinant human receptor structures","locator":"PDB 1X7R, 1X7J",
+      "sources":["https://doi.org/10.1016/j.str.2004.09.015","https://www.rcsb.org/structure/1X7R","https://www.rcsb.org/structure/1X7J"]
+    },
+    {
+      "id":"COTA-SA-CONTEXT","compound":"Syringic acid","target":"CotA laccase",
+      "site":"Bacterial spore-coat enzyme, PDB 7Y8B, ligand IJP","grade":"X",
+      "direction":"Structural substrate in Bacillus subtilis enzyme study",
+      "outcome":"Relevant to bacterial ligand oxidation; human or mixture redox transfer remains unassigned.",
+      "model":"Bacillus subtilis strain 168 laccase structure","locator":"7Y8B and the ligand entity",
+      "sources":["https://www.rcsb.org/structure/7Y8B","https://doi.org/10.1016/j.ijbiomac.2023.128487"]
+    },
+    {
+      "id":"G6PT-CGA-CONTEXT","compound":"Chlorogenic acid","target":"Glucose-6-phosphate transporter (SLC37A4/G6PT)",
+      "site":"Human endoplasmic reticulum glucose-6-phosphate transporter; exact PDB component A1EG7","grade":"X",
+      "direction":"Cryo-EM supports ligand binding; transport inhibited",
+      "outcome":"G6P transport was measured. A protective or adverse redox endpoint remains unassigned.",
+      "model":"Human G6PT structural and transport assays","locator":"Figures 1 and 3; PDB 9KV0, 9LL1 and 21NP",
+      "sources":["https://doi.org/10.1038/s41467-025-64464-1","https://www.rcsb.org/structure/9KV0","https://www.rcsb.org/structure/21NP"]
+    },
+    {
+      "id":"NRF-HT","compound":"Hesperetin","target":"NRF2 (NFE2L2)",
+      "site":"Airway epithelium; PM2.5-associated ferroptosis","grade":"F",
+      "direction":"NRF2-associated protective response increased",
+      "outcome":"NRF2 siRNA compromised protection from ferroptosis in bronchial cells; Nrf2 knockout compromised lung protection in mice. This is a separate pathway model from the SIRT7 experiment.",
+      "model":"Human BEAS-2B and Nrf2 knockout mouse lungs","locator":"NRF2 siRNA and knockout arms",
+      "sources":["https://doi.org/10.1016/j.intimp.2025.114123"]
+    },
+    {
+      "id":"PRDX-Q","compound":"Quercetin","target":"NRF2–NRF1–PRDX3/PRDX5",
+      "site":"Human trabecular meshwork cells; NRF1 denotes nuclear respiratory factor 1","grade":"F",
+      "direction":"Nuclear NRF2, NRF1 and PRDX3/5 increased",
+      "outcome":"NRF2 siRNA prevented the NRF1 induction. Independent NRF1/PRDX3/PRDX5 knockdown sensitised cells to H2O2.",
+      "model":"Primary and NTM5 human trabecular meshwork cells","locator":"Figures 1–5 and 6A/B; separate sensitisation arm",
+      "sources":["https://doi.org/10.1167/iovs.10-5777"]
+    },
+    {
+      "id":"SIRT3-Q-ENDO","compound":"Quercetin","target":"SIRT3; AMPK alpha 1 phosphorylation downstream",
+      "site":"Human endothelial cells challenged with ox-LDL","grade":"F",
+      "direction":"SIRT3 and AMPK alpha 1 Thr172 phosphorylation increased; downstream GPX4 and SLC7A11 increased and ACSL4 decreased",
+      "outcome":"SIRT3 siRNA attenuated the changes in ROS probe signal, MDA, Fe2+, GSH and the ferroptosis-related markers. An AMPK inhibitor provided separate pharmacological support. No binding measurement was performed.",
+      "model":"HUVECs; 25 uM quercetin and ox-LDL challenge","locator":"Figures 4C and 5A–F; AMPK pharmacology in Figures 6–7",
+      "sources":["https://doi.org/10.1080/15376516.2026.2627917"]
+    },
+    {
+      "id":"SIRT3-Q-SCC15","compound":"Quercetin","target":"SIRT3–AMPK–mTOR",
+      "site":"Human oral squamous cell carcinoma line SCC15","grade":"F",
+      "direction":"SIRT3, p-AMPK and ATG16L1 increased; p-mTOR decreased",
+      "outcome":"SIRT3 disruption or AMPK/autophagy inhibitors attenuated quercetin-associated ferroptosis. This tumour-cell result supports an adverse redox direction for the cell under its stated conditions.",
+      "model":"Human SCC15 tumour cells; SIRT3 genetic interference and AMPK/autophagy inhibition",
+      "locator":"Quercetin challenge and pathway intervention experiments",
+      "sources":["https://doi.org/10.1177/09603271251323753"]
+    }
+  ],
+  "map_rows": [
+    {"protein":"XO (XDH)","records":["XO-Q-D","XO-HT","XO-GEN","XO-MYR","XO-PC","XO-CGA","XO-GA"],"effect":"XO turnover falls in defined enzyme assays","model":"Bovine XO structure/kinetics; genistein results vary"},
+    {"protein":"TXNRD1","records":["TRXR-Q","TRXR-MYR"],"effect":"Thioredoxin recycling may fall with inhibition","model":"Mammalian enzyme assays; a potentially adverse direction"},
+    {"protein":"NRF2 (NFE2L2)","records":["NRF-Q","NRF-GEN","NRF-HT","NRF-CGA","NRF-GA"],"effect":"NRF2 response rises; redox endpoints vary","model":"Examples: GSH restored, NOX subunits or mtROS reduced"},
+    {"protein":"NRF1 / PRDX3/5","records":["PRDX-Q"],"effect":"NRF2 knockdown blocks NRF1 induction","model":"Human eye cells; PRDX knockdown raises peroxide sensitivity"},
+    {"protein":"SIRT3 / AMPK","records":["SIRT3-Q-ENDO"],"effect":"GPX4 rises; ROS readout falls in HUVECs","model":"SIRT3 siRNA attenuates response; SCC15 result differs (table)"},
+    {"protein":"KEAP1","records":["KEAP1-CAT"],"effect":"KEAP1 thermal stability rises; ROS/MDA fall","model":"Rat PC12; cellular engagement and parallel redox readouts"},
+    {"protein":"SIRT7 / NRF2","records":["SIRT-HT"],"effect":"SIRT7-dependent NRF2 response; ROS falls","model":"Primary human aortic valve interstitial cells"},
+    {"protein":"ACK1 / BACH1 / NOX4","records":["BACH-PC"],"effect":"ACK1/AKT activation; nuclear BACH1/ROS fall","model":"Mouse neurons; separate ACK1 mutant and BACH1 tests"},
+    {"protein":"HSPA1L / GPX4","records":["HSPA-HD-F"],"effect":"GPX4 stabilised; mitochondrial ROS falls","model":"UV-exposed human keratinocytes; HSPA1L lysate MST [B]"},
+    {"protein":"GSTO1","records":["GSTO-VC"],"effect":"Ascorbate localises to the G-site as product","model":"Human co-crystal; vitamin C recycling context"},
+    {"protein":"ENO1","records":["ENO-CGA"],"effect":"Enzyme activity and glycolysis fall","model":"Human fibroblast model; ENO1 Cys399 site evidence"},
+    {"protein":"AKR1B1","records":["AKR-CGA"],"effect":"5-CQA inhibits aldose reductase","model":"Human isolated enzyme; murine cellular engagement"},
+    {"protein":"AMPK / NOS3","records":["AMPK-VC"],"effect":"AMPK-dependent eNOS phosphorylation rises","model":"Human endothelial cells; Ser1177 endpoint"}
+  ]
+}

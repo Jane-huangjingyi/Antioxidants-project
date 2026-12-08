@@ -1,0 +1,190 @@
+{
+  "search_date": "2026-12-08",
+  "publication_window": "2025–2026, up to the search date",
+  "search_terms": {
+    "Quercetin": "TCF3, ALOX15, EGFR, ferroptosis, endothelial hypoxia/reoxygenation and preeclampsia",
+    "Catechin": "(+)-catechin, NRF2, GPX4, atherosclerosis, ferroptosis",
+    "Hesperetin": "doxorubicin, AMPK, NLRP3, oxidative stress",
+    "Genistein": "oxidative stress, GSK3B, FYN, NRF2, hypertension",
+    "Hesperidin": "mitochondrial oxidative stress, AMPK, PGC-1α, CETSA, SPR",
+    "Myricetin": "PINK1, PRKN, mitophagy, oxidative stress, SPR",
+    "p-Coumaric acid": "CTSB, WWP1, NLRP3, hyperuricemic nephropathy",
+    "Chlorogenic acid": "ferroptosis, STAT3, NRF2, CETSA, diabetic retinopathy, heat stress, ML385",
+    "Gallic acid": "oxidative stress, AMPK, FOXO, NRF2, kidney injury",
+    "Syringic acid": "oxidative stress, NRF2, HMOX1, CAT, doxorubicin",
+    "L-Ascorbic acid": "vitamin C, G6PD, AKT, NRF2, oxidative stress, SCLC"
+  },
+  "records": [
+    {
+      "id":"EGFR-Q-2025","compound":"Quercetin","target":"EGFR / AKT / ERK / GPX4","grade":"F","year":2025,
+      "site":"Endothelial EGFR; protein-level and siRNA evidence. Residue placement derives from docking.",
+      "direction":"EGFR-pathway phosphorylation decreased in the quercetin-treated endothelial model; EGFR depletion attenuated selected endothelial rescue endpoints",
+      "model":"Erastin-challenged human umbilical vein endothelial cells; separate reduced uterine perfusion pressure rat model",
+      "outcome":"EGFR perturbation tested ROS, redox-associated proteins and endothelial function. Some protection against cell death remained after knockdown. The paper also reported EGFR thermal shift; assay-specific evidence and pathway dependence are distinct.",
+      "locator":"Figure 5G–H and Figure S4 (CETSA); Figure 6A–G5 (EGFR siRNA); Figures 7–8 (rat outcomes)",
+      "sources":["https://doi.org/10.1038/s42003-025-07547-5","https://www.nature.com/articles/s42003-025-07547-5"]
+    },
+    {
+      "id":"TCF3-Q-2026","compound":"Quercetin","target":"TCF3 → ALOX15","grade":"P","year":2026,
+      "site":"TCF3 transcriptional regulation of the ALOX15 promoter; quercetin–protein binding site unassigned",
+      "direction":"The report describes suppression of the TCF3/ALOX15 axis and reduced lipid peroxidation",
+      "model":"Human hCMEC/D3 hypoxia/reoxygenation; bilateral carotid occlusion in rats",
+      "outcome":"The authors report TCF3 knockdown, ALOX15 overexpression rescue, reporter and ChIP experiments. This supports a candidate transcriptional dependency pending panel-level review. GPX4 and ACSL4 are downstream readouts.",
+      "locator":"Publisher abstract and article preview; Methods/Results summary for ChIP, reporter and rescue; exact panels pending",
+      "sources":["https://doi.org/10.1016/j.prp.2026.156696","https://pubmed.ncbi.nlm.nih.gov/42762583/"]
+    },
+    {
+      "id":"GPX4-CAT-2025","compound":"Catechin","target":"NFE2L2 / SLC7A11 / GPX4","grade":"P","year":2025,
+      "site":"Vascular smooth muscle and artery tissue; reagent catalog number and stereochemistry unreported in the materials section",
+      "direction":"Protein readouts increased and lipid peroxidation decreased relative to ox-LDL challenge",
+      "model":"Mouse MOVAS cells and partial carotid ligation in ApoE knockout mice",
+      "outcome":"Original figures support expression and redox responses for the reported catechin material. Exact correspondence to project (+)-catechin (CID 9064) is pending. Treat the protein changes as parallel responses.",
+      "locator":"Methods 2.1; Figures 3–4 and 7–8; chemical form pending",
+      "sources":["https://doi.org/10.3389/fnut.2025.1594708","https://pmc.ncbi.nlm.nih.gov/articles/PMC12171153/"]
+    },
+    {
+      "id":"AMPK-HT-2025","compound":"Hesperetin","target":"AMPK / NLRP3","grade":"F","year":2025,
+      "site":"AMPK phosphorylation and NLRP3 inflammasome protein readouts in rat H9c2 cardiomyoblasts",
+      "direction":"p-AMPK increased; NLRP3, ASC, caspase-1 and inflammatory responses decreased",
+      "model":"Doxorubicin-treated rat H9c2 cells and C57BL/6 mice; Compound C intervention",
+      "outcome":"Compound C attenuated the observed pathway and injury responses. The pharmacology supports a role for AMPK-associated signalling in cardiotoxicity and inflammation. Target binding, AMPK isoform and causal redox readouts remain unassigned.",
+      "locator":"Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)",
+      "sources":["https://doi.org/10.12122/j.issn.1673-4254.2025.09.05","https://www.j-smu.com/EN/10.12122/j.issn.1673-4254.2025.09.05"]
+    },
+    {
+      "id":"GSK3B-GEN-2026","compound":"Genistein","target":"GSK3B Ser9 / FYN / NFE2L2","grade":"R","year":2026,
+      "site":"Rat aorta and vascular smooth muscle; antibody 67558-1-Ig labels the Ser9 phosphosite",
+      "direction":"ROS probe signal fell, with increased nuclear NRF2 and lower GSK3B/FYN readouts in separate assays",
+      "model":"Spontaneously hypertensive rats and SHR/WKY vascular smooth muscle cells",
+      "outcome":"Figures 6–7 test proliferation, migration and protein readouts under SNP or ML385, with the ROS probe measured in a separate genistein dose-response. Figure 7 does not show reversal of the antiproliferative effect by ML385. The SNP citation has been retracted. Ser9 signal and docking leave GSK3B activity or direct binding unassigned.",
+      "locator":"Methods 2.1, Fig. 4A/C (ROS), Fig. 5D/E, Figs. 6–7 (interventions), and Ref. 23",
+      "sources":["https://doi.org/10.1016/S1875-5364(26)61195-8","https://journal.hep.com.cn/cjnm/EN/10.1016/S1875-5364(26)61195-8","https://www.ptglab.com/products/GSK3B-phospho-S9-Antibody-67558-1-Ig.htm","https://doi.org/10.1016/j.redox.2026.104363"]
+    },
+    {
+      "id":"AMPK-HD-2025","compound":"Hesperidin","target":"AMPK / PPARGC1A (PGC-1α)","grade":"P","year":2025,
+      "site":"AMPK engagement reported; protein construct, subunit and binding region pending",
+      "direction":"The report describes increased AMPK/PGC-1α signalling and decreased cellular ROS",
+      "model":"LPS-challenged human endometrial endothelial cells and an in vivo endometritis model",
+      "outcome":"SPR and CETSA are reported alongside docking and simulation. Verify assay controls, AMPK construct and whether the ROS endpoint was tested under AMPK perturbation before upgrading the record.",
+      "locator":"Primary article abstract (methods/results); assay panels and full methods pending",
+      "sources":["https://doi.org/10.1016/j.ejphar.2025.178100","https://pubmed.ncbi.nlm.nih.gov/40886876/"]
+    },
+    {
+      "id":"PINK1-MYR-2026","compound":"Myricetin","target":"PINK1 / PRKN (Parkin)","grade":"P","year":2026,
+      "site":"PINK1 stabilisation at mitochondria; construct identity and binding region pending",
+      "direction":"The report describes PINK1 stabilisation and increased PINK1/PRKN mitophagy",
+      "model":"Metabolic dysfunction-associated steatotic liver disease models; in vitro shPINK1 arm",
+      "outcome":"The authors report SPR and loss-of-function evidence. Verify the binding experiment and the endpoint under shPINK1 before upgrading. Mitophagy and antioxidant capacity are distinct endpoints.",
+      "locator":"Publisher abstract and article preview; SPR and shPINK1 panels pending",
+      "sources":["https://doi.org/10.1016/j.phymed.2026.158009","https://pubmed.ncbi.nlm.nih.gov/41935459/"]
+    },
+    {
+      "id":"CTSB-PC-B-2026","compound":"p-Coumaric acid","target":"Cathepsin B (CTSB), human","grade":"B","year":2026,
+      "site":"Recombinant human CTSB; active-site/occluding-loop region supported separately by mutant CETSA",
+      "direction":"SPR binding and reduced CTSB enzymatic activity",
+      "model":"Purified human CTSB; p-coumaric acid T2863 (≥98%); HK-2 cells and hyperuricaemic nephropathy in rats",
+      "outcome":"SPR equilibrium Kd 28.8 µM. In the fluorometric assay, CTSB IC50 was 32.44 µM and both tested paralogs (CTSL and CTSS) had IC50 above 500 µM. The downstream study endpoint was renal inflammation/pyroptosis and fibrosis.",
+      "locator":"Materials, Figure 6A/D/E/M–N; purified cathepsin assays in Methods and Figure S6F callout",
+      "sources":["https://doi.org/10.1186/s10020-026-01544-y","https://link.springer.com/article/10.1186/s10020-026-01544-y"]
+    },
+    {
+      "id":"CTSB-PC-C-2026","compound":"p-Coumaric acid","target":"Cathepsin B (CTSB), human","grade":"C","year":2026,
+      "site":"CTSB active-site/occluding-loop region, Cys26 and His110 in the paper’s 8B4T numbering",
+      "direction":"CETSA thermal stabilisation (ΔTm +3.2 °C); reduced response for Cys26A and His110A",
+      "model":"Human HK-2 cells; wild-type and CTSB mutant CETSA",
+      "outcome":"Site-directed substitutions support region involvement in cellular engagement. Atomic contacts and mutant folding remain unresolved. This and the SPR observation derive from the same DOI.",
+      "locator":"Figure 6C/O, supplementary Figure S6G and Table S4 callouts in the full text",
+      "sources":["https://doi.org/10.1186/s10020-026-01544-y"]
+    },
+    {
+      "id":"WWP1-PC-2026","compound":"p-Coumaric acid","target":"CTSB → WWP1 → NLRP3","grade":"F","year":2026,
+      "site":"Post-lysosomal CTSB activity, WWP1-dependent K48 ubiquitination, proteasomal NLRP3 clearance",
+      "direction":"CTSB inhibition preserved WWP1, increased NLRP3 clearance and reduced pyroptosis",
+      "model":"Urate-challenged human HK-2 cells; CTSB knockdown, proteasome inhibition and biochemical follow-up; rat renal model",
+      "outcome":"This is pathway-dependency evidence for inflammatory outcomes. The molecular mechanism of CTSB-associated WWP1 loss remains unresolved. WWP1 and NLRP3 are downstream mediators.",
+      "locator":"Figures 7–9 and Results on WWP1-dependent NLRP3 proteasomal clearance",
+      "sources":["https://doi.org/10.1186/s10020-026-01544-y"]
+    },
+    {
+      "id":"NRF2-CGA-RABBIT-2026","compound":"Chlorogenic acid","target":"NFE2L2 / HMOX1, rabbit","grade":"F","year":2026,
+      "site":"Rabbit intestinal epithelial cells; NRF2 signalling tested pharmacologically",
+      "direction":"NRF2 phosphorylation and HO-1 increased; ROS and MDA decreased after chlorogenic acid, with reversal under ML385",
+      "model":"Heat-stressed rabbit intestinal epithelial cells; 200 µM Sigma C3878 (≥95%), CAS 327-97-9 / CID 1794427",
+      "outcome":"ML385 attenuated the antioxidant response in cells. NQO1 did not differ between groups in the separate expression panel. The animal feed used a lower-purity preparation and is distinct from the cell experiment. Binding and an upstream receptor remain unassigned.",
+      "locator":"Methods 2.2 and cell-treatment sections; Figures 7–9. Online 2025-12-19; issue year 2026.",
+      "sources":["https://doi.org/10.3390/antiox15010002","https://www.mdpi.com/2076-3921/15/1/2","https://www.sigmaaldrich.com/US/en/product/aldrich/c3878"]
+    },
+    {
+      "id":"STAT3-CGA-2026","compound":"Chlorogenic acid","target":"STAT3 binding / Asn485 assignment","grade":"P","year":2026,
+      "site":"Asn485 mutant thermal shift in lysate; docking and relative mutation energy in Fig. 9C–D",
+      "direction":"The source reports binding fits and thermal stabilisation of wild-type STAT3",
+      "model":"SPR listed recombinant human STAT3; MST describes recombinant STAT3; thermal-shift Methods describe human retinal endothelial lysates",
+      "outcome":"Quoted SPR Kd 24.3 µM and MST Kd 11.12 µM are held. The SPR catalog number ab76315 identifies an anti-pSTAT3(Y705) antibody, leaving the immobilised construct unresolved. The source gives limited MST construct details. Loss of lysate thermal stabilisation with N485A supports residue involvement within that assay. Atomic contact and residue-specific functional rescue remain unassigned.",
+      "locator":"SPR, MST and CETSA Methods (pp. 11729, 11731); Fig. 9A–H and caption (pp. 11738–11739)",
+      "sources":["https://doi.org/10.1007/s00210-026-05106-1","https://www.abcam.com/en-us/products/primary-antibodies/stat3-phospho-y705-antibody-ep2147y-ab76315"]
+    },
+    {
+      "id":"STAT3-CGA-FUNC-2026","compound":"Chlorogenic acid","target":"STAT3 signalling under Colivelin challenge","grade":"F","year":2026,
+      "site":"High-glucose human retinal microvascular endothelial cells; pharmacological challenge",
+      "direction":"Chlorogenic acid lowered p-STAT3 and MDA. With Colivelin co-treatment, p-STAT3 and MDA increased relative to chlorogenic acid alone.",
+      "model":"Human HRMECs (30 mM glucose); chlorogenic acid HY-N0055 (CAS 327-97-9), Colivelin HY-P1061",
+      "outcome":"Colivelin attenuated the redox response, with reported shifts in MDA, GSH and antioxidant enzyme activities. The study lacks a high-glucose plus Colivelin arm without chlorogenic acid and a target-specific rescue of this phenotype. BODIPY 493/503 reports neutral lipids, so lipid peroxidation is interpreted using the MDA readout. This functional comparison stays outside the strict dependency cohort.",
+      "locator":"Methods (pp. 11722, 11727); Fig. 8A, D–E, H (p. 11736); correction to original Fig. 4F, which had shared blot images with Fig. 8H",
+      "sources":["https://doi.org/10.1007/s00210-026-05106-1","https://doi.org/10.1007/s00210-026-05252-6","https://www.medchemexpress.com/Chlorogenic-acid.html","https://www.thermofisher.com/order/catalog/product/D3922"]
+    },
+    {
+      "id":"NRF2-CGA-RETINA-2026","compound":"Chlorogenic acid","target":"NFE2L2 (NRF2), retinal model","grade":"F","year":2026,
+      "site":"Human retinal endothelial cells under ML385; separate AAV-sh-NRF2 mouse arm",
+      "direction":"ML385 attenuated chlorogenic acid-associated reduction in DHE and MDA readouts; mouse NRF2 knockdown increased MDA and reduced GSH during chlorogenic acid treatment",
+      "model":"High-glucose human HRMECs; separate HFD/STZ mouse comparison of CGA-treated sh-NRF2 and sh-control",
+      "outcome":"Cell and mouse experiments support a role for NRF2 in the reported redox response. Human cell results rely on single-dose pharmacology. Mouse Methods and Results differ on the CGA route and duration, so this record retains the phenotype contrast and omits an exposure regimen.",
+      "locator":"Corrected Fig. 4F (p. 11728; correction p. 11743), Figs. 4G/5A–B, and mouse Fig. 7A/H; Methods p. 11725 and Results p. 11731 for exposure conflict",
+      "sources":["https://doi.org/10.1007/s00210-026-05106-1","https://doi.org/10.1007/s00210-026-05252-6"]
+    },
+    {
+      "id":"AMPK-GA-2026","compound":"Gallic acid","target":"AMPK / FOXO3 signalling; GPX4 transcript","grade":"P","year":2026,
+      "site":"Kidney tissue; abstract describes transcript-level assays. AMPK subunit identity requires verification.",
+      "direction":"The report describes treatment-associated changes in redox and inflammatory signalling",
+      "model":"LPS-associated acute kidney injury",
+      "outcome":"Keep these as pathway biomarker leads pending comparison and intervention-panel verification.",
+      "locator":"PubMed primary article report; full methods and quantified marker panels pending",
+      "sources":["https://doi.org/10.1007/s11033-026-12056-7","https://pubmed.ncbi.nlm.nih.gov/42247065/"]
+    },
+    {
+      "id":"NRF2-SA-2025","compound":"Syringic acid","target":"NFE2L2 / HMOX1; p-PI3K and p-AKT readouts","grade":"R","year":2025,
+      "site":"Rat liver tissue; PI3K/AKT isoform-specific engagement unassigned",
+      "direction":"p-PI3K, p-AKT, NRF2 and HO-1 protein readouts increased; hepatic MDA decreased relative to doxorubicin",
+      "model":"Male rat doxorubicin liver injury model; syringic acid 25, 50 or 75 mg/kg",
+      "outcome":"Tissue measurements show parallel redox and signalling responses. The docking poses and tissue markers leave the direct target and pathway dependency open.",
+      "locator":"Results 2.5 and 2.7, Table 5 and Figures 5–6; docking in Figure 3",
+      "sources":["https://doi.org/10.3390/ijms26167779","https://www.mdpi.com/1422-0067/26/16/7779"]
+    },
+    {
+      "id":"CAT-SA-2026","compound":"Syringic acid","target":"CAT and SOD activities; TNF and IL6 readouts","grade":"R","year":2026,
+      "site":"Rat liver and kidney homogenates; SOD isoenzymes unresolved",
+      "direction":"SOD/CAT activity and GSH improved; lipid peroxidation and inflammatory markers decreased after pretreatment",
+      "model":"Doxorubicin-associated hepatorenal injury in rats",
+      "outcome":"Tissue activity and redox measurements support a protective phenotype under this exposure. Specific protein binding and enzyme-specific necessity remain open.",
+      "locator":"Methods, biochemical analyses; Figures 1–2 and 8–9",
+      "sources":["https://doi.org/10.1038/s41598-026-59075-9","https://www.nature.com/articles/s41598-026-59075-9"]
+    },
+    {
+      "id":"G6PD-VC-2026","compound":"L-Ascorbic acid","target":"AKT / GSK3B / NFE2L2 → G6PD","grade":"P","year":2026,
+      "site":"Tumour-cell oxidative stress adaptation; AKT isoform and administered vitamin-C form to verify in Methods",
+      "direction":"High-dose vitamin C associated with increased NRF2-dependent G6PD transcription in resistant cells",
+      "model":"Small cell lung cancer models under pharmacological vitamin C challenge",
+      "outcome":"This is a tumour resistance lead, including a reported G6PD inhibitor intervention. It has no assigned direction in the aqueous binary mixture assay.",
+      "locator":"PubMed primary article abstract, online publication 2026-11-05; treatment and perturbation panels pending",
+      "sources":["https://doi.org/10.1016/j.jbc.2026.113734","https://pubmed.ncbi.nlm.nih.gov/42988119/"]
+    }
+  ],
+  "redox_map_rows": [
+    {"protein":"EGFR / GPX4","records":["EGFR-Q-2025"],"effect":"EGFR-linked endothelial protection","model":"Human HUVECs; EGFR siRNA tested response to erastin"},
+    {"protein":"NRF2 / HO-1","records":["NRF2-CGA-RABBIT-2026"],"effect":"ML385 blunts the fall in ROS and MDA","model":"Rabbit intestinal epithelial cells; heat stress"},
+    {"protein":"STAT3 signalling","records":["STAT3-CGA-FUNC-2026"],"detail_records":["STAT3-CGA-2026"],"effect":"Colivelin attenuates the fall in MDA","model":"Human retinal endothelial cells; binding assay under review"}
+  ],
+  "context_map_rows": [
+    {"protein":"CTSB / WWP1 / NLRP3","records":["CTSB-PC-B-2026"],"detail_records":["CTSB-PC-C-2026","WWP1-PC-2026"],"effect":"CTSB inhibited; NLRP3 clearance rises","model":"Human HK-2 and rat kidney; renal inflammation"},
+    {"protein":"AMPK / NLRP3","records":["AMPK-HT-2025"],"detail_records":[],"effect":"p-AMPK rises; inflammasome readouts fall","model":"Doxorubicin-treated H9c2; Compound C intervention"}
+  ]
+}
