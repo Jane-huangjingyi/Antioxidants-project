@@ -13,7 +13,7 @@ NRF-Q	10090	Nfe2l2	endpoint_context	Knockout tested liver injury; redox endpoint
 NRF-Q	10090	Gclc;Gclm	readout	Expression readouts in the glutathione pathway.
 NRF-CGA	9606	NFE2L2	redox_dependency	Human HUVEC knockdown tested redox response.
 NRF-CGA	9606	CYBA;NCF1;NCF2	readout	Downstream NOX subunit expression.
-NRF-CGA	10090	Nfe2l2	endpoint_context	Mouse knockout tested aortic relaxation.
+NRF-CGA	10090	Nfe2l2	redox_dependency	Wild-type and knockout aorta, Fig. 4 ROS and NO. Fig. 5 separately tests relaxation.
 NRF-GEN	9606	NFE2L2	endpoint_context	Knockdown tested viability under H2O2 challenge.
 BACH-PC	10090	Bach1	redox_dependency	Gain-of-function arm tested mitochondrial ROS.
 BACH-PC	10090	Nox4	pathway_mediator	Downstream promoter and ROS-generating pathway evidence.
@@ -25,7 +25,7 @@ PPO-VC		PPO	reference_reaction	Tobacco leaf enzyme preparation; ascorbate reduce
 LPO-SA	9913	LPO	assay_limited	Bovine enzyme; coupled ABTS readout can be influenced by redox interference.
 KEAP1-CAT	10116	Keap1	cell_engagement	Rat PC12 CETSA and parallel redox readouts.
 GCL-CAT		GCL	unresolved	BSO inhibits the GCL reaction; catalytic and modifier subunits remain unresolved.
-GCL-CAT	9606	HMOX1	endpoint_context	ZnPP-sensitive cytoprotection; inhibitor selectivity and ROS dependence are unresolved.
+GCL-CAT	9606	HMOX1	endpoint_context	Human cells showed HO-1 restoration. ZnPP-sensitive viability was tested separately from ROS.
 SIRT-HT	9606	SIRT7	redox_dependency	Human SIRT7 siRNA attenuated ROS protection.
 SIRT-HT	9606	NFE2L2;HMOX1;NQO1	readout	Downstream pathway readouts.
 NRF-GA	10090	Nfe2l2	redox_dependency	ML385 tested mitochondrial ROS; siRNA separately tested IL-1β suppression.
@@ -64,7 +64,7 @@ AMPK-HT-2025	10090	Nlrp3;Pycard;Casp1	inflammation_context	Mouse myocardium expr
 AMPK-HT-2025	10116	AMPK	unresolved	Rat kinase subunit unknown.
 AMPK-HT-2025	10090	AMPK	unresolved	Mouse kinase subunit unknown.
 GSK3B-GEN-2026	10116	Gsk3b;Fyn;Nfe2l2	readout	Full text resolved the contrast. ROS is in Fig. 4; interventions in Figs. 6–7 measure proliferation, migration and immunoblots. GSK3B Ser9 phosphosite is not an activity assay.
-AMPK-HD-2025	9606	PPARGC1A	pending	Human cell result; SPR/CETSA and downstream endpoints await panel verification.
+AMPK-HD-2025	9606	PPARGC1A	readout	PGC-1α protein is a downstream response in Fig. 5E.
 AMPK-HD-2025	9606	AMPK	unresolved	Protomer composition and alpha subunit unknown.
 PINK1-MYR-2026		PINK1;PRKN	pending	SPR construct species and intervention model require full methods.
 CTSB-PC-B-2026	9606	CTSB	inflammation_context	Recombinant binding confirmed; study downstream outcomes are inflammation and pyroptosis.
@@ -78,9 +78,61 @@ STAT3-CGA-FUNC-2026	9606	SLC7A11;GPX4	readout	Downstream xCT and GPX4 abundance 
 NRF2-CGA-RETINA-2026	9606	NFE2L2	redox_dependency	Single-dose ML385 attenuated the redox response in human retinal endothelial cells.
 NRF2-CGA-RETINA-2026	10090	Nfe2l2	redox_dependency	AAV knockdown comparison measured MDA and GSH among CGA-treated animals; mouse CGA regimen has a route and duration conflict.
 NRF2-CGA-RETINA-2026	9606	SLC7A11;GPX4	readout	Downstream protein readouts; use corrected Fig. 4F.
-AMPK-GA-2026		FOXO3;GPX4;AMPK	pending	Abstract-level marker evidence; target necessity remains unassigned.
+AMPK-GA-2026	10116	Foxo3;Gpx4;Akt1;Gsk3b;Sirt1;Aqp4;Prkaa2;Pik3cg	readout	Kidney qPCR, Figs. 5–6; Supplementary Table S1 identifies Prkaa2 and Pik3cg by RefSeq. Kinase activity and functional dependence remain unassigned.
 NRF2-SA-2025	10116	Nfe2l2;Hmox1	readout	Parallel tissue protein and transcript biomarkers.
 NRF2-SA-2025	10116	PI3K;AKT	unresolved	Phosphorylation assays with unresolved isoforms.
 CAT-SA-2026	10116	Cat;Tnf;Il6	readout	Tissue activities and inflammatory readouts.
 CAT-SA-2026	10116	SOD	unresolved	Total activity assay; isoenzyme unknown.
-G6PD-VC-2026		AKT;GSK3B;NFE2L2;G6PD	pending	Tumour adaptation, vitamin-C formulation and intervention panels pending.
+G6PD-VC-2026	9606	G6PD;NFE2L2	endpoint_context	Genetic perturbation affected sensitivity to pharmacological vitamin C; ROS in a separate experiment.
+G6PD-VC-2026	9606	GSK3B	pathway_mediator	Ser9 and pharmacology annotate tumour signalling; no isolated vitamin C binding.
+G6PD-VC-2026	9606	AKT	unresolved	AKT label retained at kinase family level.
+AR-SA-2012-E		aldose reductase	unresolved	Commercial AR preparation lacks species and catalog ID.
+AR-SA-2012-E	10116	Akr1b1	readout	Rat lens transcript in Fig. 4; commercial enzyme provenance remains separate.
+LOX-SA-2021-E	3847	lipoxygenase type 1-B	assay_limited	Soybean preparation with exact gene locus unassigned; human ALOX5 is docking only.
+NRF2-MYR-TMAO-2026-F	9606	NFE2L2	redox_dependency	Single inhibitor reduced the GSH and MDA responses in human HUVECs.
+NRF2-MYR-TMAO-2026-F	9606	PINK1;PRKN;HMOX1;NQO1	readout	Separate expression changes. These panels do not resolve direct PINK1 engagement.
+PIK3CA-MYR-2026-B	9606	PIK3CA	lysate_engagement	Two lysate assays. Reagent catalog discrepancies prevent downstream inhibitor interpretation.
+FOXO3-Q-2025-B	9606	FOXO3	direct_interaction	Quercetin-only recombinant biophysical comparisons; affinity withheld.
+GPX4-CAT-MLE12-2026-R	10090	Gpx4;Ppara;Cpt1a;Mtor	readout	Exact (+)-catechin single-compound arm; no evidence from the multi-ingredient decoction is assigned to this material.
+DUSP1-GA-2026-F	9606	DUSP1	redox_dependency	Human siRNA and overexpression arms measured ROS and glutathione responses.
+DUSP1-GA-2026-F	9606	GPX4;SLC7A11;TFRC;FTH1	readout	Downstream protein and transcript measurements.
+DUSP1-GA-2026-F	9606	p38 MAPK	unresolved	Phosphorylation readout is retained without assigning a gene isoform.
+TSPO-FTMT-GA-2025-F	10116	Tspo;Ftmt	redox_dependency	Rat H9c2 gene perturbations tested the redox and phenotypic response to gallic acid.
+TSPO-FTMT-GA-2025-F	10116	Gpx4;Ptgs2	readout	Downstream protein readouts in the rat cell experiment.
+PTPN11-HD-2026-F	10116	Ptpn11	redox_dependency	PHPS1 intervention tested MDA and enzyme activity; one pharmacological intervention and no HFD plus inhibitor-only arm.
+PTPN11-HD-2026-F	10116	Nox4;Brd4	readout	Rat tissue protein readouts; distinct mouse-cell perturbation experiments.
+GEN-ACSL4-F	9606	ACSL4	redox_dependency	MDA, GSH and FerroOrange in treated overexpression cells support dependency. AQP5 rose and SSB fell in the treatment series. The XIST results text reverses some marker directions in Fig. 5, so keep that arm separate.
+GEN-ACSL4-F	9606	AQP5;SSB	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+GEN-ACSL4-F	9606	SPEN	pathway_mediator	MDA, GSH and FerroOrange in treated overexpression cells support dependency. AQP5 rose and SSB fell in the treatment series. The XIST results text reverses some marker directions in Fig. 5, so keep that arm separate.
+GEN-ACSL4-F	9606	XIST	rna_context	Noncoding RNA. Retain outside the protein-coding enrichment background.
+GEN-ER-SPR		ESR1	unresolved	No new residue or affinity assignment. Modelled contacts and the human A253 functional experiment are distinct. Same DOI as the ACSL4 arm.
+Q-HSPB1-F	9606	HSPB1	redox_dependency	Pro-oxidant response in cancer cells. Exclude the separate tangeretin arm from single-compound interpretation. No binding assay assigned.
+Q-HSPB1-F	9606	GPX4;NOTCH1	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+Q-HMOX1-F	10090	Hmox1	redox_dependency	C11-BODIPY signal increased under overexpression. GPX4 and SLC7A11 are downstream readouts. Restrict to the in vivo comparison because the prose also refers to an erastin cell model.
+Q-HMOX1-F	10090	Gpx4;Slc7a11	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+Q-DPP4-C	10116	Dpp4;Hmox1	lysate_engagement	Thermal protection supports engagement in this assay only. Exclude the separate decoction response from single-compound inference. No pure-protein affinity or redox dependency assigned.
+Q-NRF2-MMP-F	10116	Nfe2l2	endpoint_context	The knockdown panels concern mitochondrial potential, nuclear localization and proteins. Keep the separate ROS assays outside the dependency set.
+Q-NRF2-MMP-F	10116	Slc7a11;Gpx4	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+Q-SIRT3-RESIDUAL	10116	Sirt3	endpoint_context	Incomplete knockdown or other mechanisms remain possible. This comparison does not demonstrate loss of protection. Keep separate from human SIRT3 experiments.
+Q-SIRT3-RESIDUAL	10116	Sod2	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+MY-SIRT6-E	9606	SIRT6	assay	Enzyme activity at high concentration. ChEMBL activities 24986110 and 24986147 point to a review. Do not double-count. Quercetin in this table cites an earlier paper.
+Q-ALOX5-E	9606	ALOX5	assay	No direct binding assignment. The epicatechin data cannot be assigned to (+)-catechin. Rabbit identity kept outside human analysis.
+Q-ALOX5-E	9986	ALOX15	assay	No direct binding assignment. The epicatechin data cannot be assigned to (+)-catechin. Rabbit identity kept outside human analysis.
+SA-PPO-E		PPO	assay_limited	Substrate oxidation readout cannot establish a binding site or joint response with vitamin C. Plant enzyme, unresolved isoform.
+VC-PPO-E		PPO	assay_limited	Product reduction can affect this readout. No isoform or stereospecific potency assignment. Exclude from human and pair effects.
+CGA-INFLAM-F	9606	NFE2L2	inflammation_context	The knockdown arm measures HO-1 and inflammatory proteins. Separate from ROS dependency studies.
+CGA-INFLAM-F	9606	HMOX1;NLRP3;CASP1;IL1B;IL18	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+GA-MIR709-R	10090	Nfe2l2	readout	Downstream measurement only. See the source-specific intervention and endpoint.
+GA-MIR709-R	10090	miR-709	rna_context	Noncoding RNA. Retain outside the protein-coding enrichment background.
+HT-CISD2-HOLD	9606	CISD2	pending	Cell reagent stereochemistry unresolved. The H4125 identifier in mouse methods is non-stereospecific. Mouse UVB regimen differs between Methods and Fig. 3. Keep outside the strict input.
+GCL-CAT	9606	NFE2L2;GCLC;GCLM	readout	Human hepatic sinusoidal endothelial cells, Figs. 5–6. Nuclear NRF2 and GCL subunits increased versus injury.
+GCL-CAT	9606	NQO1	endpoint_context	Fig. 6. NQO1 increased. Diminutol blocked cytoprotection, with no matching ROS rescue test.
+GCL-CAT	10116	Nfe2l2;Gclc;Gclm;Nqo1	readout	Rat liver, Fig. 4. Nuclear NRF2 and GCL subunits and NQO1 rose versus injury.
+GCL-CAT	10116	Hmox1	readout	Rat liver, Fig. 4F–G. HO-1 fell relative to monocrotaline, opposite to the human cell comparison.
+KEAP1-CAT	10116	Nfe2l2;Hmox1;Nqo1	readout	PC12 cells, Figs. 8–9. Phospho-NRF2, HO-1 and NQO1 increased. Total NRF2 did not change.
+KEAP1-CAT	10116	Rela	readout	PC12 cells, Fig. 9. Phospho-p65 decreased. Total p65 did not change.
+NRF-GEN	9606	PPARG;HMOX1	endpoint_context	Figs. 5–7. GW9662 and ZnPP compromised viability protection. These are pathway probes.
+NRF-GEN	9606	BCL2;CASP3;CAT	readout	Human EA.hy926 cells. BCL2 loss and caspase-3 activation were attenuated. Catalase increased.
+PRDX-Q	9606	ETS1;ETS2;FOXO3	negative	No induction in this expression experiment. This does not address ligand binding to FOXO3 in another model.
+CGA-G6PT-9LL1	9606	SLC37A4	physical_context	Transport protein in PDB 9LL1, adjacent to the deposited chlorogenic acid ligand. Redox endpoint untested.
+CGA-G6PT-21NP	9606	SLC37A4	physical_context	PDB 21NP. The article links the deposition to SLC37A4 and chlorogenic acid. Redox endpoint untested.

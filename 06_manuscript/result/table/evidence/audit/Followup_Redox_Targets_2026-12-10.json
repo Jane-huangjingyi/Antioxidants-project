@@ -1,0 +1,141 @@
+{
+  "review_date": "2026-12-10",
+  "revisions": {
+    "AMPK-GA-2026": {
+      "target": "FOXO3 / AKT1 / GSK3B / SIRT1 / GPX4 / AQP4 / PRKAA2 / PIK3CG renal transcripts",
+      "grade": "R",
+      "site": "Rat kidney; GAPDH-normalized RT-qPCR for individual transcripts",
+      "direction": "LPS plus gallic acid reversed several LPS-associated transcript shifts, including increased FOXO3 and GPX4 and decreased GSK3B",
+      "model": "Adult male Wistar rats; LPS-associated acute kidney injury; Sigma G7384 gallic acid; eight animals per group",
+      "outcome": "The full paper supports parallel transcript and kidney injury findings. It does not test kinase activity or phosphorylation, perturb any of these genes, or use a ferroptosis-specific functional test. Supplementary primer accessions support assigning the AMPK and PI3K amplicons to Prkaa2 and Pik3cg.",
+      "locator": "Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+    },
+    "G6PD-VC-2026": {
+      "target": "G6PD and NFE2L2 in pharmacological vitamin C resistance",
+      "grade": "F",
+      "site": "NFE2L2-dependent G6PD promoter regulation in human small cell lung cancer lines",
+      "direction": "G6PD knockdown and NFE2L2 knockout increased vitamin C sensitivity under the tumour-cell exposure; increased G6PD expression reduced sensitivity",
+      "model": "Human SCLC lines including DMS273 and SHP77; L-ascorbic acid Sigma 255564; pharmacological challenge",
+      "outcome": "Genetic arms assess viability or IC50. Intracellular ROS was measured in a separate experiment. This assigns functional dependency for tumour-cell response, with no direct vitamin C binding or aqueous antioxidant synergy inferred.",
+      "locator": "Section 4.1; Figures 3A–F (G6PD), 5G–H (NFE2L2 knockout), 6K–L (ChIP and reporter); separate ROS in Figure 1D; publisher proof retained locally"
+    },
+    "PINK1-MYR-2026": {
+      "model": "High-fat-diet MASLD and GAN-diet MASH mouse models, with a separate in vitro shPINK1 arm; publisher reagent preview lists MCE HY-15097 myricetin",
+      "outcome": "The publisher preview identifies the material and describes SPR and shPINK1 effects on mitophagy and mitochondrial function. Sensorgrams, protein construct species, exact intervention panels and redox readout under perturbation remain unverified.",
+      "locator": "Publisher Chemicals and reagents preview; abstract for SPR and shPINK1; complete methods and figures pending",
+      "sources": ["https://doi.org/10.1016/j.phymed.2026.158009", "https://www.sciencedirect.com/science/article/abs/pii/S0944711326002461", "https://www.medchemexpress.com/search.html?fa=&fp=&ft=&q=HY-15097"]
+    },
+    "GPX4-CAT-2025": {
+      "locator": "Methods 2.1; Fig. 2A–E redox biomarkers; Fig. 3A–C cell immunoblot; Fig. 5A–F arterial immunofluorescence; material catalog and stereochemistry pending",
+      "outcome": "The source describes Solarbio catechin, and the supplier lists more than one catechin product. The experimental lot and exact correspondence to project (+)-catechin (CID 9064) remain unresolved. NRF2, SLC7A11 and GPX4 are measured responses; none is selectively perturbed."
+    }
+  },
+  "new_records": [
+    {
+      "id": "AR-SA-2012-E", "compound": "Syringic acid", "target": "Aldose reductase (AR), commercial preparation", "grade": "E", "year": 2012,
+      "site": "Commercial AR enzyme assay. Supplier is named; species and product identifier are not specified.",
+      "direction": "Syringic acid reduced NADPH consumption in a glyceraldehyde-turnover assay",
+      "model": "Cell-free enzyme assay with PBS and epalrestat comparators. Separate rat lens observations.",
+      "outcome": "The paper reports an activity IC50 of 213.17 µg/mL. CSI-MS reports a mass shift for mixtures with the enzyme preparation; exact construct, site, and interpretation of the MS stoichiometry remain limited. The reported enzyme response is outside the strict cellular redox-dependency input.",
+      "locator": "Methods 2.6 and 2.8; Table 4 (activity); Table 5 and Fig. 7 (CSI-MS); Fig. 4 (rat lens transcript)",
+      "sources": ["https://doi.org/10.1155/2012/426537", "https://pmc.ncbi.nlm.nih.gov/articles/PMC3545393/"]
+    },
+    {
+      "id": "LOX-SA-2021-E", "compound": "Syringic acid", "target": "Soybean lipoxygenase type 1-B", "grade": "E", "year": 2021,
+      "site": "Commercial Glycine max preparation in a linoleic acid turnover assay.",
+      "direction": "Syringic acid reduced the formation rate of conjugated dienes at 234 nm",
+      "model": "Cell-free soybean lipoxygenase; human 5-LOX appears only in the docking analysis",
+      "outcome": "The paper reports an apparent IC50 of 0.009 ± 0.0004 mM and uncompetitive kinetics. Assay interference and human isoform transfer remain unresolved.",
+      "locator": "Methods 3.2 and 3.4; Figure 3B and Table 2; human docking in Figure 4",
+      "sources": ["https://doi.org/10.3390/ijms22105108", "https://www.mdpi.com/1422-0067/22/10/5108"]
+    },
+    {
+      "id": "NRF2-MYR-TMAO-2026-F", "compound": "Myricetin", "target": "NFE2L2 (NRF2) in endothelial cells", "grade": "F", "year": 2026,
+      "site": "NRF2 pathway pharmacology in human umbilical vein endothelial cells",
+      "direction": "ML385 blunted the myricetin-associated increase in GSH and decrease in MDA",
+      "model": "TMAO-challenged human HUVECs; Yuanye B21458 myricetin (≥99.6%); single NRF2 inhibitor",
+      "outcome": "The GSH and MDA comparison supports NRF2 involvement. TMAO plus ML385 without myricetin was not reported. PINK1 and PRKN readouts in a separate figure leave PINK1 engagement and dependence unresolved.",
+      "locator": "Materials; Figure 5F–G (GSH and MDA); Figure 5H (DCF images); Figure 1 for separate PINK1/PRKN expression",
+      "sources": ["https://doi.org/10.31083/IJP52185", "https://journal.hep.com.cn/IJP/EN/10.31083/IJP52185"]
+    },
+    {
+      "id": "PIK3CA-MYR-2026-B", "compound": "Myricetin", "target": "PIK3CA in human HK-2 lysate", "grade": "B", "year": 2026,
+      "site": "Myricetin incubation with total kidney-cell protein for thermal and protease protection assays",
+      "direction": "PIK3CA thermal and protease stability increased in lysate",
+      "model": "Human HK-2 lysate, 200 µM reported myricetin versus DMSO; exact reagent lot and purity unreported",
+      "outcome": "CETSA-WB and DARTS-WB support PIK3CA interaction in lysate. The listed inhibitor catalog numbers conflict with the compound names, so the downstream pharmacological dependency is held. Purified-protein binding and intact-cell engagement remain unassigned.",
+      "locator": "Final published PDF, Methods 2.19–2.20; Fig. 6A–D p. 14 (lysate assays); Fig. 7A–D p. 15 (separate PI3K inhibitor comparison). The article-in-press version uses different numbering.",
+      "sources": ["https://doi.org/10.26599/FSHW.2025.9250508", "https://www.sciopen.com/local/article_pdf/10.26599/FSHW.2025.9250508.pdf", "https://www.medchemexpress.com/LY294002.html", "https://www.medchemexpress.com/ml358.html"]
+    },
+    {
+      "id": "FOXO3-Q-2025-B", "compound": "Quercetin", "target": "FOXO3 protein", "grade": "B", "year": 2025,
+      "site": "Recombinant human FOXO3 and mutant fluorescence; lysate thermal shift; predicted contacts remain model-dependent",
+      "direction": "Quercetin-alone spectroscopy and thermal-shift arms support FOXO3 interaction",
+      "model": "Sigma quercetin >98%; recombinant FOXO3 biophysics and separate cellular lysate experiments",
+      "outcome": "Biophysical evidence supports an interaction under the tested conditions. Optical response does not assign a reliable affinity here. Exact catechin stereochemistry is unreported for the combination arm, and its biological results do not establish an aqueous mixture effect.",
+      "locator": "Methods for reagents and protein; Fig. 7A (lysate thermal shift); Fig. 8A/D/G and J–L (spectroscopy and mutant comparison); Fig. 9A–B (CD)",
+      "sources": ["https://doi.org/10.1016/j.jare.2024.01.030", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11725110/"]
+    },
+    {
+      "id": "GPX4-CAT-MLE12-2026-R", "compound": "Catechin", "target": "GPX4 / PPARA / CPT1A / MTOR readouts", "grade": "R", "year": 2026,
+      "site": "Mouse lung epithelial cell experiment with the identified (+)-catechin monomer",
+      "direction": "(+)-Catechin lowered DCF fluorescence and improved GPX4, PPARα and CPT1A abundance under the reported cellular challenge",
+      "model": "Mouse MLE-12 cell line; (+)-catechin MeilunBio MB6626-1 (supplier CAS 154-23-4)",
+      "outcome": "The single-compound arm reports redox and protein readouts without target-selective perturbation. Tissue and NRF2-localization results from the multi-ingredient decoction are separate and carry no assignment to the monomer.",
+      "locator": "Methods 2.14; Results 3.8–3.10; Figure 7D/F/J–M for the single-compound arm",
+      "sources": ["https://doi.org/10.3389/fimmu.2026.1767881", "https://www.meilunbio.com/product/mb6626/"]
+    },
+    {
+      "id": "DUSP1-GA-2026-F", "compound": "Gallic acid", "target": "DUSP1 in human renal mesangial cells", "grade": "F", "year": 2026,
+      "site": "DUSP1 loss and gain of function in a p-IgA1-challenged human cell model",
+      "direction": "DUSP1 knockdown attenuated the gallic acid-associated decrease in ROS and restoration of GSH/GSSG; overexpression partly phenocopied protection",
+      "model": "Human renal mesangial cells; p-IgA1 injury; Sigma G7384 gallic acid; non-targeting siRNA and DUSP1 overexpression arms",
+      "outcome": "Perturbation supports DUSP1 involvement in this redox response. GPX4, SLC7A11 and p38 phosphorylation are downstream readouts. Gallic acid binding and a full inhibitor-without-compound factorial comparison remain unassigned.",
+      "locator": "Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)",
+      "sources": ["https://doi.org/10.32604/biocell.2026.075633", "https://www.techscience.com/biocell/v50n4/67040/html"]
+    },
+    {
+      "id": "TSPO-FTMT-GA-2025-F", "compound": "Gallic acid", "target": "TSPO and FTMT in rat H9c2 cells", "grade": "F", "year": 2025,
+      "site": "Separate TSPO overexpression and FTMT silencing in rat cardiomyoblasts",
+      "direction": "TSPO overexpression or FTMT knockdown blunted the gallic acid-associated protection, including changes in redox and iron readouts",
+      "model": "Rat H9c2 cells under high glucose plus palmitate; MCE gallic acid",
+      "outcome": "Genetic perturbations support model-specific pathway dependence. The study does not establish direct binding or transfer the cell findings to human protein. GPX4 and PTGS2 are downstream readouts.",
+      "locator": "Methods 2.3–2.5; Fig. 6C–D; Fig. 7A–E and L–S; supplementary Figs. S4 and S6",
+      "sources": ["https://doi.org/10.3389/fphar.2025.1661144", "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1661144/full"]
+    },
+    {
+      "id": "PTPN11-HD-2026-F", "compound": "Hesperidin", "target": "PTPN11 (SHP2) signalling, rat", "grade": "F", "year": 2026,
+      "site": "SHP2 inhibitor comparison in a high-fat diet rat model",
+      "direction": "PHPS1 attenuated the hesperidin-associated changes in MDA and antioxidant enzyme activity",
+      "model": "Male Sprague-Dawley rats; HFD; hesperidin ≥98% by HPLC; PHPS1 inhibitor arm",
+      "outcome": "Serum and adipose redox data support model-specific pharmacological involvement. The assay lacks an HFD plus PHPS1-only comparison and direct hesperidin binding. BRD4 perturbation in mouse cells measured separate endpoints.",
+      "locator": "Materials and animal design; Fig. 4E–F (serum/markers) and Fig. 5E (adipose); Fig. 9 shows separate mouse-cell experiments",
+      "sources": ["https://doi.org/10.1038/s41598-026-58984-z", "https://www.nature.com/articles/s41598-026-58984-z"]
+    }
+  ],
+  "map_updates": {
+    "NRF2 (NFE2L2)": {
+      "records": ["NRF-Q", "NRF-GEN", "NRF-HT", "NRF-CGA", "NRF-GA", "NRF2-MYR-TMAO-2026-F"],
+      "effect": "NRF2-associated redox responses differ by model",
+      "model": "GSH, MDA, NOX components or mitochondrial ROS"
+    },
+    "AKR1B1": {
+      "protein": "Aldose reductase",
+      "records": ["AKR-CGA", "AR-SA-2012-E"],
+      "effect": "Aldose reductase activity falls in vitro",
+      "model": "5-CQA: human enzyme; syringic acid: commercial enzyme"
+    }
+  },
+  "redox_map_rows": [
+    {"protein":"FOXO3", "records":["FOXO3-Q-2025-B"], "effect":"Spectroscopy supports FOXO3 interaction", "model":"Recombinant protein; additional thermal shift in lysate"},
+    {"protein":"PIK3CA", "records":["PIK3CA-MYR-2026-B"], "effect":"Thermal and protease stability rise in lysate", "model":"Human HK-2 lysate; inhibitor identity unresolved"},
+    {"protein":"DUSP1", "records":["DUSP1-GA-2026-F"], "effect":"DUSP1 knockdown blunts the redox response", "model":"Human mesangial cells; ROS and GSH/GSSG"},
+    {"protein":"TSPO / FTMT", "records":["TSPO-FTMT-GA-2025-F"], "effect":"Genetic perturbation blunts cell protection", "model":"Rat H9c2 cells; redox and mitochondrial readouts"},
+    {"protein":"SHP2 (PTPN11)", "records":["PTPN11-HD-2026-F"], "effect":"PHPS1 blunts measured redox responses", "model":"High-fat diet rat model; single inhibitor arm"}
+  ],
+  "database_review_notes": {
+    "Syringic acid": {"CHEMBL1900": {"document_id":"CHEMBL1151698", "status":"SOURCE_AND_NUMERIC_DATABASE_MATCH; ORIGINAL_PANEL_PENDING", "doi":"10.1016/j.bmc.2008.10.003", "note":"Finger millet isolate and cataracted human lens activity assay identify the source. The quantitative extraction awaits original table access. The independently reviewed 2012 enzyme record is a separate publication."}},
+    "Gallic acid": {"CHEMBL1900": {"document_id":"CHEMBL1151698", "status":"SOURCE_AND_NUMERIC_DATABASE_MATCH; ORIGINAL_PANEL_PENDING", "doi":"10.1016/j.bmc.2008.10.003", "note":"Finger millet isolate and cataracted human lens assay identify the source. Quantitative extraction awaits the original table."}},
+    "p-Coumaric acid": {"CHEMBL1900": {"document_id":"CHEMBL1151698", "status":"ONE_SOURCE_IDENTIFIED; ORIGINAL_PANEL_PENDING", "doi":"10.1016/j.bmc.2008.10.003", "note":"Finger millet isolate and cataracted human lens assay identify one source. Other listed document records are separate and retain their own assay-specific review needs."}}
+  }
+}

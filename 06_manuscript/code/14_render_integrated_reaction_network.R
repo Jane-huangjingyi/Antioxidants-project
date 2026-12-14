@@ -22,4 +22,4 @@ integrated_panel <- function() {
 }
 
 export_network(file.path(dirname(network_dir), "antioxidant_reaction_network_combined"),
-               18.5, 23.5, integrated_panel)
+               18.5, 23.5 + .83 * extra_rows, integrated_panel)

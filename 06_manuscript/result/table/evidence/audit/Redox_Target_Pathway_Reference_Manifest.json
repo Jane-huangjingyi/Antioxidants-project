@@ -3,13 +3,14 @@
   "go_ontology_version": "releases/2026-07-26",
   "kegg_release_info": "kegg\tKEGG (Kyoto Encyclopedia of Genes and Genomes)\n\tpathway        588  2026/12/04\n\tbrite          205  2026/12/07\n\tmodule         583  2026/11/09\n\tko          28,621  2026/12/07\n\tgenes   68,264,007  2026/12/07\n\t  ag         4,517  2026/12/07\n\t  vg       709,037  2026/12/04\n\t  vp           377  2023/08/31\n\tgenome      11,952  2026/12/07\n\tvtax        14,664  2026/11/16\n\tvgenome        359  2024/09/25\n\tcompound    19,710  2026/12/03\n\tglycan      11,286  2026/11/10\n\treaction    12,575  2026/12/04\n\trclass       3,238  2026/11/20\n\trmodule         48  2025/08/14\n\tenzyme       6,972  2026/11/30\n\tnetwork      1,633  2026/12/02\n\tntmap          155  2026/11/10\n\tvariant      2,014  2026/12/03\n\tdisease      3,137  2026/12/07\n\tdrug        12,913  2026/12/07\n\tdgroup       2,549  2026/11/25\n\tKanehisa Laboratories\n",
   "mapping_status": {
-    "EXACT_NCBI_GENE_SYMBOL": 98,
-    "GENE_ASSIGNMENT_HELD": 19,
-    "TAXON_UNRESOLVED": 11,
+    "EXACT_NCBI_GENE_SYMBOL": 183,
+    "GENE_ASSIGNMENT_HELD": 23,
+    "TAXON_UNRESOLVED": 6,
     "EXACT_NCBI_GENE_RECORD": 2,
-    "REFERENCE_NOT_IN_PILOT": 1
+    "REFERENCE_NOT_IN_PILOT": 3,
+    "NO_UNIQUE_EXACT_SYMBOL": 2
   },
-  "source_records": 56,
+  "source_records": 81,
   "go_coverage": {
     "9606": {
       "gaf_header": [
@@ -95,6 +96,12 @@
       "source_url": "https://rest.kegg.jp/info/kegg",
       "sha256": "cff0296edede374d23077d9e68c1d865f6dba7dd67faecbe6cfdefd78629c731",
       "bytes": 811
+    },
+    {
+      "file": "NCBI2Reactome_All_Levels.txt",
+      "source_url": "https://reactome.org/download/current/NCBI2Reactome_All_Levels.txt",
+      "sha256": "272ca73c16eb285be1698e07c81912335a1d3804e125f789f5160dff150be243",
+      "bytes": 97248132
     },
     {
       "file": "HUMAN-uniprot.gaf.gz",

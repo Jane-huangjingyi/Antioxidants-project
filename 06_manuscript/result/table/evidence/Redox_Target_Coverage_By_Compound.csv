@@ -1,0 +1,12 @@
+﻿compound,pubchem_cid,curated_evidence_records,distinct_primary_doi,structure_records,biophysical_records,cellular_engagement_records,enzyme_assay_records,functional_perturbation_records,readout_records,pending_records,negative_or_other_context_records,gene_role_rows,rows_with_exact_gene_id,distinct_mapped_species_gene_pairs,human_redox_dependency_genes,human_physical_engagement_pilot_genes,chembl_retrieval_status,chembl_activity_rows,chembl_target_ids,chembl_redox_name_queue_ids,rcsb_retrieval_status,rcsb_experimental_entry_hits
+Quercetin,5280343,16,16,1,1,1,3,8,0,1,1,44,38,34,EGFR;HSPB1;SIRT3,FOXO3,MATCH,2592,666,41,MATCH,37
+Catechin,9064,5,5,0,0,1,0,1,1,1,1,25,22,18,,,MATCH,463,250,8,MATCH,3
+Hesperetin,72281,5,5,0,1,0,0,3,0,1,0,16,14,13,NFE2L2;SIRT7,,MATCH,248,147,3,MATCH,3
+Genistein,5280961,6,5,0,2,0,0,2,1,0,1,18,16,16,ACSL4,,MATCH,1497,474,22,MATCH,13
+Hesperidin,10621,4,3,0,1,0,0,3,0,0,0,8,7,6,HSPA1L,,MATCH,90,51,2,NO_EXACT_MATCH,0
+Myricetin,5281672,7,7,0,2,0,2,2,0,1,0,12,9,9,NFE2L2,,MATCH,797,285,15,MATCH,15
+p-Coumaric acid,637542,6,3,0,1,1,1,3,0,0,0,11,10,7,,,MATCH,257,101,7,MATCH,105
+Chlorogenic acid,1794427,12,10,0,2,0,1,5,0,1,3,28,25,17,NFE2L2,AKR1B1;ENO1,MATCH,254,84,5,MATCH,3
+Gallic acid,370,7,7,0,0,0,1,3,3,0,0,28,26,23,DUSP1,,MATCH,581,176,3,MATCH,13
+Syringic acid,10742,8,8,0,0,0,4,0,2,1,1,19,13,13,,,MATCH,71,37,1,MATCH,1
+L-Ascorbic acid,54670067,5,5,1,0,0,2,2,0,0,0,10,5,5,,,MATCH,1342,221,14,MATCH,52

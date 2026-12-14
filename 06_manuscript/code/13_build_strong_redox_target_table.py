@@ -11,6 +11,7 @@ AUDIT = MANUSCRIPT / "result/table/evidence/audit"
 OUTPUT = MANUSCRIPT / "result/document/evidence/Strong_Redox_Target_Evidence_Table.md"
 FIGURE_SOURCES = OUTPUT.with_name("Reaction_Network_Figure_Evidence.md")
 CSV_OUTPUT = AUDIT.parent / "Redox_Target_Evidence.csv"
+FOLLOWUP = AUDIT / "Followup_Redox_Targets_2026-12-10.json"
 GRADES = {
     "D": "Experimental structure with matched chemical identity; ligand role is explicit",
     "B": "Biophysical binding or interaction, with assay material specified",
@@ -201,7 +202,7 @@ def discovery_rows():
         )
 
 
-def export_evidence_csv(data, records, recent_records):
+def export_evidence_csv(data, records, recent_records, followup):
     """Export filterable evidence, with the primary DOI in its own column."""
     cids = {c["name"]: c["cid"] for c in data["compounds"]}
     figure = {}
@@ -210,6 +211,10 @@ def export_evidence_csv(data, records, recent_records):
             figure[rid] = f"A{i:02}"
     with CSV_OUTPUT.open("w", encoding="utf-8-sig", newline="") as handle:
         writer = csv.writer(handle)
+        batch = {row["id"]: f'{followup["review_date"]} update' for row in followup["new_records"]}
+        batch.update({rid: f'{followup["review_date"]} reviewed' for rid in followup["revisions"]})
+        batch.update({r["id"]: "2026-12-12 update" for r in data["latest"]["new_records"]})
+        batch.update({rid:"2026-12-12 reviewed" for rid in data["latest"]["revisions"]})
         writer.writerow(("Evidence ID", "Compound", "PubChem CID", "Protein or pathway", "Protein location",
                          "Grade", "Evidence type", "Direction", "Experiment or model", "Endpoint and limit",
                          "Original source location", "Publication year", "Primary DOI", "DOI URL", "Additional sources",
@@ -219,24 +224,33 @@ def export_evidence_csv(data, records, recent_records):
             primary = next(iter(doi_urls), "")
             writer.writerow((r["id"], r["compound"], cids[r["compound"]], r["target"], r["site"],
                              r["grade"], GRADES[r["grade"]], r["direction"], r["model"], r["outcome"],
-                             r["locator"], r.get("year", ""), primary.removeprefix("https://doi.org/"), primary,
+                             r["locator"], r.get("year", data["latest"]["publication_years"].get(r["id"], "")), primary.removeprefix("https://doi.org/"), primary,
                              " | ".join(s for s in r["sources"] if s != primary), figure.get(r["id"], ""),
-                             "2026-12-08 update" if r["id"] in recent_records else "Prior curation"))
+                             batch.get(r["id"], "2026-12-08 update" if r["id"] in recent_records else "Prior curation")))
 
 
 def main():
     data = json.loads((AUDIT / "Curated_Redox_Targets_2026-12-07.json").read_text(encoding="utf-8"))
     recent = json.loads((AUDIT / "Recent_Redox_Targets_2026-12-08.json").read_text(encoding="utf-8"))
-    data["records"] = data["records"] + recent["records"]
-    data["map_rows"] = data["map_rows"] + recent["redox_map_rows"]
+    followup = json.loads(FOLLOWUP.read_text(encoding="utf-8"))
+    original_records = data["records"] + recent["records"]
+    assert set(followup["revisions"]).issubset({r["id"] for r in original_records})
+    data["records"] = [r | followup["revisions"].get(r["id"], {}) for r in original_records] + followup["new_records"]
+    original_rows = data["map_rows"] + recent["redox_map_rows"]
+    assert set(followup["map_updates"]).issubset({r["protein"] for r in original_rows})
+    data["map_rows"] = [r | followup["map_updates"].get(r["protein"], {}) for r in original_rows] + followup["redox_map_rows"]
     data["context_map_rows"] = recent["context_map_rows"]
+    data["latest"] = json.loads((AUDIT / "Target_Review_2026-12-12.json").read_text(encoding="utf8"))
+    data["records"].extend(data["latest"]["new_records"])
+    data["records"] = [r | data["latest"]["revisions"].get(r["id"],{}) for r in data["records"]]
+    data["map_rows"].extend(data["latest"]["redox_map_rows"])
     records = {r["id"]: r for r in data["records"]}
     recent_records = {r["id"]: r for r in recent["records"]}
     compounds = {c["name"] for c in data["compounds"]}
     map_ids = {rid for row in data["map_rows"] for rid in row["records"]}
     context_ids = {rid for row in data["context_map_rows"] for rid in row["records"] + row["detail_records"]}
     recent_dois = {r["sources"][0].lower() for r in recent["records"]}
-    prior_dois = {s.lower() for r in data["records"] if r["id"] not in recent_records
+    prior_dois = {s.lower() for r in original_records if r["id"] not in recent_records
                   for s in r["sources"] if s.startswith("https://doi.org/")}
     assert len(compounds) == 11 and len(records) == len(data["records"])
     assert {r["compound"] for r in records.values()} == compounds
@@ -249,7 +263,7 @@ def main():
     lines = [
         "# Redox target evidence for 11 dietary compounds",
         "",
-        f"Version 2026-12-08. The table contains **{len(records)} curated experimental/context records**. "
+        f"Version 2026-12-12. The table contains **{len(records)} curated experimental/context records**. "
         f"The figure places **{len(map_ids)} connecting records** into **{len(data['map_rows'])} redox target rows** "
         f"and includes **{len(data['context_map_rows'])} labelled inflammation rows**.",
         "",
@@ -257,6 +271,7 @@ def main():
         "",
         "[Filterable evidence table for Excel](../../table/evidence/Redox_Target_Evidence.csv). "
         "Start with the Review batch, Grade, Primary DOI and Figure A row columns.",
+        "[Updated audit](QC_Report.md) covers source matching and open decisions.",
         "",
         "## Recent primary studies",
         "",
@@ -280,7 +295,7 @@ def main():
         "cell lines, organisms, nominal assay annotations or proteins outside the redox question. "
         "RCSB PDB component searches also use the full InChIKey. An exact PDB component match can represent a substrate, reaction product, additive or inhibitor. "
         "Individual records were then traced to candidate material, protein identity, organism and primary assays. "
-        "Focused PubChem BioAssay and BindingDB cross-checks support the AKR1B1 example; their entries were not harvested for every candidate.",
+        "The December 12 audit separately reports PubChem and BindingDB results for all eleven parent structures.",
         "",
         "[ChEMBL web services](https://chembl.gitbook.io/chembl-interface-documentation/web-services/chembl-data-web-services) · "
         "[RCSB chemical search](https://search.rcsb.org/chemical-search-attributes.html)",
@@ -328,8 +343,8 @@ def main():
         "- Hesperidin and hesperetin have separate identities. In the HSPA1L study, the thermophoresis assay used lysate. "
         "GPX4 stability and redox readouts were interpreted in the keratinocyte perturbation experiment. "
         "[HSPA1L study](https://doi.org/10.3390/antiox15040484)",
-        "- Syringic acid has newly reviewed liver NRF2/HMOX1 and liver/kidney CAT/SOD readouts. Its HMGB1 result has abstract-level verification, "
-        "and the isolated bovine LPO result uses a redox-sensitive coupled readout. These evidence types leave the main figure link open. "
+        "- Syringic acid has liver NRF2/HMOX1 and liver/kidney CAT/SOD readouts. HMGB1 source status and the limitations of its isolated enzyme assays "
+        "are documented in the coverage follow-up. The bovine LPO assay uses a redox-sensitive coupled readout. "
         "[HMGB1](https://doi.org/10.1111/cbdd.14326) · [LPO](https://doi.org/10.3109/14756366.2014.949254)",
         "- The earlier syringic acid SIRT3/AMPK/FOXO3 audit lead was removed from the derived index. Its "
         "identifier resolves to a knee anatomy article; the original audit row is retained as provenance. "
@@ -345,7 +360,7 @@ def main():
         "with jsonlite and svglite installed to render the map. The map and table share the curated JSON and record IDs.",
         "Run `Rscript 06_manuscript/code/14_render_integrated_reaction_network.R` to assemble the target, reference reaction and pair panels.",
     ))
-    export_evidence_csv(data, records, recent_records)
+    export_evidence_csv(data, records, recent_records, followup)
     OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     figure_lines = figure_evidence(data, records) + reference_reactions() + pair_experiments()
     FIGURE_SOURCES.write_text("\n".join(figure_lines) + "\n", encoding="utf-8")

@@ -28,11 +28,26 @@ SPECIES = {
 OTHER_SPECIES = {
     "9913": "Bos taurus", "9986": "Oryctolagus cuniculus", "6239": "Caenorhabditis elegans",
     "224308": "Bacillus subtilis strain 168",
+    "3847": "Glycine max",
+}
+# These three human redox dependencies were rechecked at abstract level in this
+# update. Script 23 checks that the list still matches the study audit.
+ABSTRACT_HUMAN = {"NRF-HT", "SIRT3-Q-ENDO", "SIRT3-Q-SCC15"}
+PRO_OXIDANT_HUMAN = {"Q-HSPB1-F", "SIRT3-Q-SCC15"}
+OMIT = {
+    "protective_human_sensitivity": PRO_OXIDANT_HUMAN,
+    "human_result_text": ABSTRACT_HUMAN,
+    "human_protective_result_text": ABSTRACT_HUMAN | PRO_OXIDANT_HUMAN,
 }
 COHORTS = {
+    "human_result_text": {"redox_dependency"},
+    "human_protective_result_text": {"redox_dependency"},
     "redox_dependency": {"redox_dependency"},
+    "protective_human_sensitivity": {"redox_dependency"},
     "redox_dependency_plus_interaction": {"redox_dependency", "direct_interaction", "cell_engagement"},
     "physical_engagement_only": {"direct_interaction", "cell_engagement"},
+    "downstream_readouts": {"readout"},
+    "experimental_union": {"redox_dependency","direct_interaction","cell_engagement","readout","assay","lysate_engagement","pathway_mediator"},
 }
 BRANCHES = {"biological_process": "GO_BP", "molecular_function": "GO_MF", "cellular_component": "GO_CC"}
 MIN_QUERY = 3
@@ -259,7 +274,7 @@ def main():
     ref = parser.parse_args().reference_dir
     symbols, gene_names, files = {}, {}, []
     for tax, name in ({tax: x[0] for tax, x in SPECIES.items()} | OTHER_SPECIES).items():
-        if tax == "224308":
+        if tax in {"224308", "3847"}:
             continue
         file = name.replace(" ", "_") + ".gene_info.gz"
         division = "Invertebrates" if tax == "6239" else "Mammalia"
@@ -275,7 +290,9 @@ def main():
                 "kegg_release_info": (ref / "kegg_info.txt").read_text(),
                 "mapping_status": mapping_status, "source_records": len({r["evidence_id"] for r in curated}),
                 "go_coverage": {}, "minimum_annotated_query": MIN_QUERY, "term_size_range": [MIN_TERM, MAX_TERM]}
-    summary, results, leave_one_out = [], [], []
+    summary, results, leave_one_out, sensitivity = [], [], [], []
+    react_file = ROOT / "download_raw/12_target_update_2026-12-12/NCBI2Reactome_All_Levels.txt"
+    files.append(record_file(react_file, "https://reactome.org/download/current/"+react_file.name))
     for tax, (_, prefix, gaf) in SPECIES.items():
         go, gaf_metadata = go_memberships(ref / gaf, tax, symbols[tax], ontology)
         metadata["go_coverage"][tax] = gaf_metadata
@@ -283,19 +300,36 @@ def main():
         files.extend((record_file(ref / gaf, GO_RELEASE + "annotations/gaf/" + gaf),
                       record_file(ref / f"kegg_{prefix}_links.tsv", KEGG + "link/pathway/" + prefix),
                       record_file(ref / f"kegg_{prefix}_names.tsv", KEGG + "list/pathway/" + prefix)))
+        react, labels = defaultdict(set), {}
+        with react_file.open(encoding="utf8") as fh:
+            for gene,term,_,label,code,organism in csv.reader(fh, delimiter="\t"):
+                if organism == SPECIES[tax][0] and gene in gene_names[tax]:
+                    react[term].add(gene)
+                    labels[term]=(label,"Reactome")
+        assert react
         for cohort, roles in COHORTS.items():
+            if cohort in OMIT and tax != "9606":
+                continue
             query = {r["entrez_gene_id"] for r in curated if r["tax_id"] == tax and r["role"] in roles
-                     and r["entrez_gene_id"] and r["grade"] in {"B", "C", "D", "E", "F"}}
+                     and r["evidence_id"] not in OMIT.get(cohort, set())
+                     and r["entrez_gene_id"] and r["grade"] in {"B", "C", "D", "E", "F", "R"}}
             channels = [(key, go, ontology[0]) for key in BRANCHES.values()] + [("KEGG", kegg, kegg_names)]
-            for channel, members, names in channels:
+            for channel, members, names in channels + [("Reactome",react,labels)]:
                 coverage, hits = analyze(tax, channel, query, members, names, gene_names[tax])
                 summary.append({"cohort": cohort, **coverage})
                 results.extend({"cohort": cohort, "tax_id": tax, "source": channel, **row} for row in hits)
                 if tax == "9606" and cohort == "redox_dependency":
                     leave_one_out.extend(test_gene_deletion(tax, channel, query, members, names, gene_names[tax], hits))
+                    sources = [(r["doi"], r["entrez_gene_id"]) for r in curated if r["tax_id"]==tax and r["role"] in roles and r["entrez_gene_id"] and r["grade"]=="F"]
+                    assert query=={gene for _,gene in sources}
+                    for doi in sorted({d for d,_ in sources}):
+                        reduced={gene for d,gene in sources if d!=doi}
+                        cov, sub=analyze(tax,channel,reduced,members,names,gene_names[tax])
+                        sensitivity.append(dict(removed_doi=doi,**cov,significant_terms=";".join(x["term_id"] for x in sub if x["hit_n"]>=2 and x["bh_fdr"]!="" and x["bh_fdr"]<=.05)))
     metadata["files"] = files
     write_csv(TABLES / "Redox_Target_Gene_Evidence.csv", curated)
     write_csv(TABLES / "Redox_Target_Pathway_Coverage.csv", summary)
+    write_csv(TABLES / "Redox_Target_Pathway_Leave_One_DOI_Out.csv", sensitivity)
     write_csv(TABLES / "Redox_Target_Pathway_Pilot.csv", results)
     write_csv(TABLES / "Redox_Target_Pathway_Leave_One_Gene_Out.csv", leave_one_out, (
         "source", "term_id", "term_name", "removed_gene", "full_bh_fdr", "retained_hit_n",

@@ -1,0 +1,12 @@
+﻿compound,cid,records,doi_count,holds,human_dependency,chembl_activities,priority_targets,pubchem_rows,active,inactive,inconclusive,unspecified,bindingdb_hits,pubmed_ids,europepmc_hits,merged,geo_uids,geo_cap_reached,arrayexpress,pride
+Quercetin,5280343,16,16,1,EGFR;HSPB1;SIRT3,2592,41,6027,1033,2032,679,2283,2,303,104,311,1099,0,39,14
+Catechin,9064,5,5,1,,463,8,1063,52,552,65,394,0,123,15,124,213,0,3,9
+Hesperetin,72281,5,5,1,NFE2L2;SIRT7,248,3,1039,28,700,67,244,0,17,11,17,67,0,0,1
+Genistein,5280961,6,5,0,ACSL4,1497,22,6082,922,3095,720,1345,3,14,8,14,9195,0,68,6
+Hesperidin,10621,4,3,0,HSPA1L,90,2,935,11,779,47,98,0,23,14,25,11,0,1,0
+Myricetin,5281672,7,7,1,NFE2L2,797,15,2224,413,1126,232,453,1,8,7,9,150,0,1,0
+p-Coumaric acid,637542,6,3,0,,257,7,828,36,543,6,243,0,11,6,14,2,0,5,1
+Chlorogenic acid,1794427,12,10,1,NFE2L2,254,5,1207,30,850,30,297,0,50,30,53,98,0,4,5
+Gallic acid,370,7,7,0,DUSP1,581,3,2396,170,1430,270,526,0,42,19,43,92,0,9,2
+Syringic acid,10742,8,8,1,,71,1,115,12,39,2,62,0,3,2,3,0,0,0,1
+L-Ascorbic acid,54670067,5,5,0,,1342,14,4507,85,2563,404,1455,0,300,183,324,10000,1,67,21

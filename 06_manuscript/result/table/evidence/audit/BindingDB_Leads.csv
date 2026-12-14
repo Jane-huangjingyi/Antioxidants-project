@@ -1,0 +1,7 @@
+﻿compound,bdb.monomerid,bdb.smiles,bdb.inhibitor,bdb.target,bdb.species,bdb.affinity_type,bdb.affinity
+Quercetin,7460,c1cc(c(cc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O)O,Cobweb_bdb,5-hydroxytryptamine receptor 6,Human,Ki,>10000
+Quercetin,7460,c1cc(c(cc1C2=C(C(=O)c3c(cc(cc3O2)O)O)O)O)O,Cobweb_bdb,NAD-dependent protein deacylase sirtuin-6,Human,EC50, 990000
+Genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,Cobweb_bdb,ATP-dependent translocase ABCB1,Human,Kd, 26303
+Genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,Cobweb_bdb,Maltase-glucoamylase,Human,IC50, 2610
+Genistein,19459,c1cc(ccc1C2=COc3cc(cc(c3C2=O)O)O)O,Cobweb_bdb,RAC-alpha serine/threonine-protein kinase,Human,IC50,>70000
+Myricetin,15236,c1c(cc(c(c1O)O)O)C2=C(C(=O)c3c(cc(cc3O2)O)O)O,Cobweb_bdb,Acid phosphatase,Francisella tularensis subsp. tularensis (strain SCHU S4 / Schu 4),Ki, 1.54e+5

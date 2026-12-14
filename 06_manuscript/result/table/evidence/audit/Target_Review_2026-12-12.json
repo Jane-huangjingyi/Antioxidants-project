@@ -1,0 +1,411 @@
+{
+  "revisions": {
+    "NRF-CGA": {
+      "locator": "Figs. 1–3 (human cells), 4a–f (aortic ROS and NO), 5a–d (relaxation)",
+      "outcome": "NRF2 siRNA blocked the response in human endothelial cells. In isolated aorta, 10 µM CGA reversed high-glucose ROS and NO changes in wild type but not Nrf2 knockout mice. The knockout panel is separate from dietary supplementation."
+    },
+    "AMPK-HD-2025": {
+      "grade": "F",
+      "site": "Human endometrial endothelial cells. AMPK subunit and immobilized protein construct unresolved.",
+      "direction": "Hesperidin lowered the DCF signal and increased ATP, p-AMPK/AMPK and PGC-1α. Compound C attenuated the responses.",
+      "model": "LPS-challenged HEECs, 50 µM hesperidin and 10 µM Compound C, including an LPS plus inhibitor arm. Fig. 5 reports three independent experiments, mean ± SD.",
+      "outcome": "Pharmacological support at pathway level. Fig. 6F reports stabilization and 6G shows an SPR KD of 9.19 µM. The construct is unspecified, the inhibitor identifier is malformed and the SPR timing in Methods differs from the plotted trace. Withhold subunit, binding site and quantitative pooling. PDB 6B1U is a modelling template.",
+      "locator": "Methods 2.1–2.2 and 2.8–2.11, pp. 7–8, Figs. 5B–E and 6F–G"
+    },
+    "GCL-CAT": {
+      "target": "GCL, HMOX1 and NQO1 pathway",
+      "locator": "Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling.",
+      "direction": "Catechin increased nuclear NRF2, GCLC, GCLM and NQO1 relative to the monocrotaline arm. HO-1 rose in the human cell model but reversed an injury-related elevation in rat liver.",
+      "outcome": "BSO, zinc protoporphyrin and diminutol-sensitive cytoprotection must be evaluated separately from ROS. No isoform-specific binding or ROS rescue was shown."
+    },
+    "KEAP1-CAT": {
+      "locator": "Figs. 4, 8–9 and 10B–C. Fig. 10A is docking only.",
+      "direction": "Cellular KEAP1 thermal stability increased. Phospho-NRF2, HO-1 and NQO1 rose, while phospho-p65 fell. Total NRF2 and p65 were reported unchanged."
+    },
+    "NRF-GEN": {
+      "direction": "Genistein increased NRF2 and PPARγ nuclear signals and HO-1 expression in challenged endothelial cells.",
+      "locator": "Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection.",
+      "outcome": "The intervention endpoint was cell viability. NRF2, PPARγ and HO-1 cannot be assigned direct binding or dependence of a particular ROS readout from these comparisons."
+    },
+    "NOX-GA": {
+      "locator": "Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+    },
+    "COTA-SA-CONTEXT": {
+      "outcome": "The bacterial structure contains the deposited IJP component. Its name specifies a 4-oxidanyl group. Treat as an oxidation context and leave the ligand redox state and parent transfer unresolved."
+    },
+    "G6PT-CGA-CONTEXT": {
+      "locator": "Figs. 1 and 3a–i and data availability, PDB 9KV0. Other structures have separate records.",
+      "sources": [
+        "https://doi.org/10.1038/s41467-025-64464-1",
+        "https://www.rcsb.org/structure/9KV0"
+      ]
+    }
+  },
+  "new_records": [
+    {
+      "id": "GEN-ACSL4-F",
+      "compound": "Genistein",
+      "target": "ACSL4",
+      "grade": "F",
+      "year": 2024,
+      "site": "Human A253 salivary epithelial cells",
+      "direction": "ACSL4 protein fell with genistein. Overexpression prevented the reduction of ferroptosis markers.",
+      "model": "IFNγ challenge with ACSL4 gain and loss of function. Fig. 6 reports n = 3.",
+      "outcome": "MDA, GSH and FerroOrange in treated overexpression cells support dependency. AQP5 rose and SSB fell in the treatment series. The XIST results text reverses some marker directions in Fig. 5, so keep that arm separate.",
+      "locator": "Figs. 4A, 5A–P and 6A–M, particularly 6J–M",
+      "sources": [
+        "https://doi.org/10.1186/s11658-024-00667-6",
+        "https://pmc.ncbi.nlm.nih.gov/articles/11613825/"
+      ]
+    },
+    {
+      "id": "GEN-ER-SPR",
+      "compound": "Genistein",
+      "target": "Estrogen receptor alpha",
+      "grade": "B",
+      "year": 2024,
+      "site": "Recombinant ERα immobilized on CM5. Species and construct not assigned from SPR methods.",
+      "direction": "Concentration-dependent SPR response",
+      "model": "Biacore 8K, 12.5–200 µM, 25 °C, 60 s association and 90 s dissociation.",
+      "outcome": "No new residue or affinity assignment. Modelled contacts and the human A253 functional experiment are distinct. Same DOI as the ACSL4 arm.",
+      "locator": "SPR methods and Fig. 2H versus modelling in 2I–J",
+      "sources": [
+        "https://doi.org/10.1186/s11658-024-00667-6",
+        "https://pmc.ncbi.nlm.nih.gov/articles/11613825/"
+      ]
+    },
+    {
+      "id": "Q-HSPB1-F",
+      "compound": "Quercetin",
+      "target": "HSPB1",
+      "grade": "F",
+      "year": 2026,
+      "site": "Human A2780 and SKOV3 ovarian cancer cells",
+      "direction": "HSPB1 decreased. Overexpression attenuated the rise in MDA and partially restored GPX4. Silencing enhanced the MDA response.",
+      "model": "MDA protocol used 200 and 80 µM respectively for 48 h. Fig. 4 reports n = 3.",
+      "outcome": "Pro-oxidant response in cancer cells. Exclude the separate tangeretin arm from single-compound interpretation. No binding assay assigned.",
+      "locator": "MDA methods and Figs. 3, 4A–H and 5",
+      "sources": [
+        "https://doi.org/10.1186/s13048-026-01986-2",
+        "https://pmc.ncbi.nlm.nih.gov/articles/12924438/"
+      ]
+    },
+    {
+      "id": "Q-HMOX1-F",
+      "compound": "Quercetin",
+      "target": "HMOX1",
+      "grade": "F",
+      "year": 2026,
+      "site": "Mouse kidney in unilateral ureteral obstruction",
+      "direction": "Quercetin lowered lipid oxidation. HMOX1 overexpression reversed this response.",
+      "model": "UUO plus quercetin with and without HMOX1 overexpression.",
+      "outcome": "C11-BODIPY signal increased under overexpression. GPX4 and SLC7A11 are downstream readouts. Restrict to the in vivo comparison because the prose also refers to an erastin cell model.",
+      "locator": "Fig. 4A–G, especially 4G and associated Results",
+      "sources": [
+        "https://doi.org/10.1021/acsomega.6c05732",
+        "https://pmc.ncbi.nlm.nih.gov/articles/13629372/"
+      ]
+    },
+    {
+      "id": "Q-DPP4-C",
+      "compound": "Quercetin",
+      "target": "DPP4 and HMOX1",
+      "grade": "C",
+      "year": 2025,
+      "site": "Rat H9c2 cells exposed before lysis. Heat applied to lysates.",
+      "direction": "Both proteins retained greater soluble signal at 56 °C after exposure.",
+      "model": "Quercetin hydrate, reported 849061-97-8, 10 µM for 3 h versus DMEM. Aliquots heated at 44–60 °C.",
+      "outcome": "Thermal protection supports engagement in this assay only. Exclude the separate decoction response from single-compound inference. No pure-protein affinity or redox dependency assigned.",
+      "locator": "Methods 2.15, Fig. 9D versus Fig. 8",
+      "sources": [
+        "https://doi.org/10.3389/fphar.2025.1583509",
+        "https://pmc.ncbi.nlm.nih.gov/articles/12069271/"
+      ]
+    },
+    {
+      "id": "Q-NRF2-MMP-F",
+      "compound": "Quercetin",
+      "target": "NRF2 pathway",
+      "grade": "F",
+      "year": 2026,
+      "site": "Rat H9c2 cells",
+      "direction": "NRF2 silencing attenuated recovery of membrane potential and induction of SLC7A11 and GPX4.",
+      "model": "Doxorubicin challenge with siRNA and TBHQ reference.",
+      "outcome": "The knockdown panels concern mitochondrial potential, nuclear localization and proteins. Keep the separate ROS assays outside the dependency set.",
+      "locator": "Figs. 7 and 9A–P, especially 9G–N",
+      "sources": [
+        "https://doi.org/10.3390/biom16081135",
+        "https://pmc.ncbi.nlm.nih.gov/articles/13510337/"
+      ]
+    },
+    {
+      "id": "Q-SIRT3-RESIDUAL",
+      "compound": "Quercetin",
+      "target": "SIRT3 and SOD2",
+      "grade": "N",
+      "year": 2024,
+      "site": "Rat H9c2 cells",
+      "direction": "Mitochondrial ROS still decreased after quercetin in Sirt3 knockdown cells.",
+      "model": "Hypoxia and reoxygenation, 50 µM selected after viability screening.",
+      "outcome": "Incomplete knockdown or other mechanisms remain possible. This comparison does not demonstrate loss of protection. Keep separate from human SIRT3 experiments.",
+      "locator": "Fig. 1A–B and Fig. 5A–E",
+      "sources": [
+        "https://doi.org/10.1016/j.heliyon.2024.e39031",
+        "https://pmc.ncbi.nlm.nih.gov/articles/11577236/"
+      ]
+    },
+    {
+      "id": "MY-SIRT6-E",
+      "compound": "Myricetin",
+      "target": "SIRT6",
+      "grade": "E",
+      "year": 2018,
+      "site": "Recombinant human GST-SIRT6",
+      "direction": "H3K9 peptide deacetylation increased. EC50 404 ± 20 µM with 7.7-fold maximal activation.",
+      "model": "HPLC, 40 µM H3K9Ac for activation, 500 µM NAD+, 37 °C for 30 min, DMSO control. Table reports SD and n = 3.",
+      "outcome": "Enzyme activity at high concentration. ChEMBL activities 24986110 and 24986147 point to a review. Do not double-count. Quercetin in this table cites an earlier paper.",
+      "locator": "Table 1 compound 16 and in vitro assay methods",
+      "sources": [
+        "https://doi.org/10.1038/s41598-018-22388-5",
+        "https://pmc.ncbi.nlm.nih.gov/articles/5841289/"
+      ]
+    },
+    {
+      "id": "Q-ALOX5-E",
+      "compound": "Quercetin",
+      "target": "5-lipoxygenase and rabbit 15-lipoxygenase",
+      "grade": "E",
+      "year": 2002,
+      "site": "Recombinant human 5-LOX and rabbit reticulocyte 15-LOX-1",
+      "direction": "Activity inhibition with IC50 values of 0.6 and 4 µM, respectively.",
+      "model": "Separate enzyme preparations. Table 2 quercetin arm.",
+      "outcome": "No direct binding assignment. The epicatechin data cannot be assigned to (+)-catechin. Rabbit identity kept outside human analysis.",
+      "locator": "Table 2, p. 1828",
+      "sources": [
+        "https://doi.org/10.1093/jn/132.7.1825",
+        "https://academic.oup.com/jn/article-pdf/132/7/1825/24014228/4w0702001825.pdf#page=4"
+      ]
+    },
+    {
+      "id": "SA-PPO-E",
+      "compound": "Syringic acid",
+      "target": "Tea flower polyphenol oxidase",
+      "grade": "E",
+      "year": 2026,
+      "site": "Purified tea flower preparation",
+      "direction": "Apparent inhibition, IC50 6.3804 ± 0.0379 mM.",
+      "model": "Catechin substrate. Separate inhibitors in the same report.",
+      "outcome": "Substrate oxidation readout cannot establish a binding site or joint response with vitamin C. Plant enzyme, unresolved isoform.",
+      "locator": "Fig. 8C and Table 4",
+      "sources": [
+        "https://doi.org/10.3390/foods15091511",
+        "https://pmc.ncbi.nlm.nih.gov/articles/13163912/"
+      ]
+    },
+    {
+      "id": "VC-PPO-E",
+      "compound": "L-Ascorbic acid",
+      "target": "Tea flower polyphenol oxidase",
+      "grade": "E",
+      "year": 2026,
+      "site": "Tea flower preparation. Paper labels reagent as ascorbic acid.",
+      "direction": "Apparent inhibition, IC50 0.0149 ± 0.0001 mM.",
+      "model": "Catechin substrate. Separate from syringic acid treatment.",
+      "outcome": "Product reduction can affect this readout. No isoform or stereospecific potency assignment. Exclude from human and pair effects.",
+      "locator": "Fig. 8B and Table 4",
+      "sources": [
+        "https://doi.org/10.3390/foods15091511",
+        "https://pmc.ncbi.nlm.nih.gov/articles/13163912/"
+      ]
+    },
+    {
+      "id": "CGA-INFLAM-F",
+      "compound": "Chlorogenic acid",
+      "target": "NRF2 and NLRP3",
+      "grade": "F",
+      "year": 2025,
+      "site": "Human HK-2 cells",
+      "direction": "Nrf2 silencing abolished suppression of the NLRP3 inflammasome response.",
+      "model": "Control or Nrf2 siRNA 50 nM, 100 µM CGA under high glucose for 48 h.",
+      "outcome": "The knockdown arm measures HO-1 and inflammatory proteins. Separate from ROS dependency studies.",
+      "locator": "siRNA methods and Figs. 4–5",
+      "sources": [
+        "https://doi.org/10.1371/journal.pone.0316615",
+        "https://pmc.ncbi.nlm.nih.gov/articles/11703029/"
+      ]
+    },
+    {
+      "id": "GA-MIR709-R",
+      "compound": "Gallic acid",
+      "target": "miR-709 and NFE2L2",
+      "grade": "R",
+      "year": 2024,
+      "site": "Mouse MES-13 cells",
+      "direction": "miR-709 decreased and NFE2L2 protein increased.",
+      "model": "High glucose and palmitate, 10 µM for 24 h.",
+      "outcome": "Reporter and miRNA manipulation arms inform regulation. Direct gallic acid binding and human miRNA identity unassigned. Caption also uses MES-113.",
+      "locator": "Figs. 8–12, particularly 12a–e",
+      "sources": [
+        "https://doi.org/10.1021/acs.jafc.4c05898",
+        "https://pmc.ncbi.nlm.nih.gov/articles/11487656/"
+      ]
+    },
+    {
+      "id": "HT-CISD2-HOLD",
+      "compound": "Hesperetin",
+      "target": "CISD2",
+      "grade": "P",
+      "year": 2024,
+      "site": "Human HEK001 keratinocytes",
+      "direction": "CISD2 knockdown removed the reduction in the peroxide signal.",
+      "model": "shLuc versus shCISD2. Expression arm 10 µM for 48 h. Fig. 2F uses a 5 µM H2O2 challenge for 5 min.",
+      "outcome": "Cell reagent stereochemistry unresolved. The H4125 identifier in mouse methods is non-stereospecific. Mouse UVB regimen differs between Methods and Fig. 3. Keep outside the strict input.",
+      "locator": "Fig. 2B and 2D–G, mouse methods and Fig. 3",
+      "sources": [
+        "https://doi.org/10.1186/s12929-024-01005-w",
+        "https://pmc.ncbi.nlm.nih.gov/articles/10807130/",
+        "https://www.sigmaaldrich.com/TC/en/product/sial/h4125"
+      ]
+    },
+    {
+      "id": "CGA-G6PT-9LL1",
+      "compound": "Chlorogenic acid",
+      "target": "Glucose-6-phosphate transporter (SLC37A4/G6PT)",
+      "grade": "X",
+      "year": 2026,
+      "site": "Human SLC37A4, PDB 9LL1 component A1EG7",
+      "direction": "Cryo-EM localizes bound chlorogenic acid within the transporter.",
+      "model": "Human transporter in a structural study, 2.82 Å.",
+      "outcome": "Structural context for transport inhibition. No direct redox response follows from the structure. Count SLC37A4 once per species.",
+      "locator": "Fig. 4 and data availability statement, PDB 9LL1",
+      "sources": [
+        "https://doi.org/10.1126/sciadv.adz8234",
+        "https://www.rcsb.org/structure/9LL1",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12857678/"
+      ]
+    },
+    {
+      "id": "CGA-G6PT-21NP",
+      "compound": "Chlorogenic acid",
+      "target": "Glucose-6-phosphate transporter (SLC37A4/G6PT)",
+      "grade": "X",
+      "year": 2026,
+      "site": "Human SLC37A4, PDB 21NP component A1EG7",
+      "direction": "Cryo-EM localizes bound chlorogenic acid within the transporter.",
+      "model": "Human transporter in a structural study, 3.3 Å.",
+      "outcome": "Structural context for transport inhibition. No direct redox response follows from the structure. Count SLC37A4 once per species. The PDB citation was pending. The published article names 21NP explicitly.",
+      "locator": "Fig. 3 and data availability statement, PDB 21NP",
+      "sources": [
+        "https://doi.org/10.1371/journal.pbio.3003833",
+        "https://www.rcsb.org/structure/21NP",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13411879/"
+      ]
+    }
+  ],
+  "redox_map_rows": [
+    {
+      "protein": "AMPK / PGC-1α",
+      "effect": "Compound C blunts the ROS response",
+      "model": "Human endometrial cells, AMPK subunit unresolved",
+      "records": [
+        "AMPK-HD-2025"
+      ]
+    },
+    {
+      "protein": "ACSL4",
+      "effect": "Overexpression blunts protection",
+      "model": "Human A253 cells, MDA, GSH and iron",
+      "records": [
+        "GEN-ACSL4-F"
+      ]
+    },
+    {
+      "protein": "ER alpha",
+      "effect": "Concentration-dependent SPR signal",
+      "model": "Recombinant protein, construct unresolved",
+      "records": [
+        "GEN-ER-SPR"
+      ]
+    },
+    {
+      "protein": "HSPB1",
+      "effect": "Overexpression limits the MDA rise",
+      "model": "Human ovarian cancer cells, pro-oxidant effect",
+      "records": [
+        "Q-HSPB1-F"
+      ]
+    },
+    {
+      "protein": "HMOX1",
+      "effect": "Overexpression reverses lipid protection",
+      "model": "Mouse obstructed kidney, lipid oxidation",
+      "records": [
+        "Q-HMOX1-F"
+      ]
+    },
+    {
+      "protein": "DPP4 / HMOX1",
+      "effect": "Thermal stability rises at 56 °C",
+      "model": "Rat cells exposed before lysate heating",
+      "records": [
+        "Q-DPP4-C"
+      ]
+    },
+    {
+      "protein": "SIRT6",
+      "effect": "H3K9 deacetylation increases",
+      "model": "Human enzyme, EC50 404 µM",
+      "records": [
+        "MY-SIRT6-E"
+      ]
+    },
+    {
+      "protein": "5-LOX / 15-LOX",
+      "effect": "Activity falls in two enzyme assays",
+      "model": "Human 5-LOX and rabbit 15-LOX",
+      "records": [
+        "Q-ALOX5-E"
+      ]
+    }
+  ],
+  "publication_years": {
+    "GCL-CAT": 2018,
+    "KEAP1-CAT": 2024,
+    "XO-CAT-NEG": 2019,
+    "AKR-CGA": 2024,
+    "ENO-CGA": 2025,
+    "G6PT-CGA-CONTEXT": 2025,
+    "NRF-CGA": 2021,
+    "XO-CGA": 2009,
+    "NOX-GA": 2026,
+    "NRF-GA": 2020,
+    "XO-GA": 2025,
+    "ESR-GEN-CONTEXT": 2004,
+    "NRF-GEN": 2013,
+    "XO-GEN": 2015,
+    "NRF-HT": 2025,
+    "SIRT-HT": 2022,
+    "XO-HT": 2025,
+    "HSPA-HD-B": 2026,
+    "HSPA-HD-F": 2026,
+    "AMPK-VC": 2012,
+    "GSTO-VC": 2012,
+    "PPO-VC": 1966,
+    "DAF-MYR": 2013,
+    "TRXR-MYR": 2006,
+    "XO-MYR": 2019,
+    "NRF-Q": 2019,
+    "PRDX-Q": 2011,
+    "SIRT3-Q-ENDO": 2026,
+    "SIRT3-Q-SCC15": 2025,
+    "TRXR-Q": 2006,
+    "XO-Q-D": 2014,
+    "XO-Q-E": 2018,
+    "COTA-SA-CONTEXT": 2024,
+    "HMGB-SA": 2023,
+    "LPO-SA": 2015,
+    "BACH-PC": 2025,
+    "TNK-PC": 2025,
+    "XO-PC": 2025
+  }
+}

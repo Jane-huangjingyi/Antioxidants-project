@@ -1,32 +1,33 @@
-# GO and KEGG pilot for dietary antioxidant targets
+# GO, KEGG and Reactome pilot for dietary antioxidant targets
 
-## Results
+**12 December 2026** · [Workbook](../../table/evidence/GO_KEGG_Enrichment.xlsx) · [Methods and references](Methods_and_References.md) · [QC](QC_Report.md)
 
-The pilot links 56 curated evidence records for 11 compounds to 131 gene-role rows. Of these rows, 100 map to an exact NCBI Gene identifier, representing 65 distinct species–gene pairs. The gene table retains uncertain identities, biomarkers, pathways, and source-level leads with their DOI and scope. An exact identifier resolves nomenclature. Experimental role determines eligibility for pathway analysis.
+The updated survey contains 81 records and 219 role assignments. Of these, 185 map to 117 distinct species–gene combinations across all roles. The strict human analysis uses eight genes from 12 DOI reports on seven compounds. Each gene had a measured redox response under perturbation. The three human physical interaction assignments in the defined direct-interaction subset are AKR1B1 and ENO1 with chlorogenic acid, and FOXO3 with quercetin. These sets answer separate questions.
 
-| Species | Experimental redox-dependency input | GO result | KEGG result |
-|---|---|---|---|
-| Human | 5 genes (EGFR, HSPA1L, NFE2L2, SIRT3 and SIRT7) | 2 BP and 11 MF terms with BH FDR ≤ 0.05 and at least 2 hits. No CC term met both conditions. | 0 of 365 tested pathways met both conditions. Nicotinate and nicotinamide metabolism had the lowest FDR among pathways with at least 2 hits (hsa00760, SIRT3 and SIRT7, FDR 0.0678). |
-| Mouse | 3 genes (Bach1, Nfe2l2 and Tnk2) | No term met both conditions. | Only Nfe2l2 mapped to the KEGG background. Report overlap only. |
-| Rat | 0 eligible genes in the dependency subset. Keap1 maps in the cellular-engagement subset. | Coverage and overlap only. | Coverage and overlap only. |
+| Species | Dependency inputs | Results at two or more hits and BH FDR ≤ 0.05 |
+|---|---|---|
+| Human | ACSL4, DUSP1, EGFR, HSPA1L, HSPB1, NFE2L2, SIRT3, SIRT7 | Six GO BP and seven GO MF terms, no GO CC terms. One of 365 KEGG pathways, MAPK signalling. No Reactome term met both conditions. |
+| Mouse | Bach1, Hmox1, Nfe2l2, Tnk2 | Reactome cellular response to chemical stress (R-MMU-9711123, q = 0.02244) included Bach1, Hmox1 and Nfe2l2. No GO term met both conditions. Only two genes were annotated in KEGG, so only overlap was recorded. |
+| Rat | Ftmt, Ptpn11, Tspo | Nine GO BP terms shared the same two genes, Ptpn11 and Tspo. No MF, CC, KEGG or Reactome term met both conditions. |
 
-In the human strict set, protein deacetylation (GO:0006476, FDR 0.0299) and related NAD-dependent functions share the SIRT3 and SIRT7 hits. Ubiquitin protein ligase binding (GO:0031625, FDR 0.0108) has EGFR, HSPA1L and NFE2L2 as hits. Deleting either SIRT3 or SIRT7 removes 11 of the 13 GO terms from the two-hit, FDR ≤ 0.05 set. Adding AKR1B1 and ENO1 to the human dependency set still yields no KEGG pathway that meets both reporting conditions. The human physical-engagement subset contains only AKR1B1 and ENO1. The leave-one-gene-out table shows which annotation patterns depend on individual genes.
+**Human MAPK signalling depends on the evidence definition.** DUSP1, EGFR, HSPA1L and HSPB1 map to hsa04010 (q = 0.03264). The prior six-gene set gained ACSL4 and HSPB1. The latter came from a pro-oxidant cancer model. Removing both prespecified pro-oxidant cancer observations for the protection-focused analysis leaves seven genes because SIRT3 also has an endothelial study. MAPK then has q = 0.16467. Adding physical interaction evidence to the full dependency set gives q = 0.14162. The broader experimental union adds CASP3 and IL1B among the hits and gives q = 0.02051. The result for this broad set includes downstream changes.
 
-These results describe annotation overlap among targets selected from mechanistic articles. The genes were collected from experiments already focused on redox mechanisms. There is no common set of proteins that every included experiment screened, so the reference background is an exploratory database background. Results cannot assign a novel molecular target, infer activation direction, or predict synergy among the 55 compound pairs. SIRT3 also has model-dependent effects in the primary evidence table.
+We tested two additional restrictions based on this review's access to result text. Excluding the three human dependency studies rechecked only at abstract level removes SIRT3 from the input. The seven remaining genes yield MAPK q = 0.01678. Further excluding the pro-oxidant ovarian cancer observation leaves six genes from eight reports, with MAPK q = 0.28014. No GO, KEGG or Reactome term meets both criteria in this last analysis. This post hoc comparison separates source access from the direction of the response.
+
+The KEGG signal persisted in eight of 12 leave-one-report-out runs. Removing any one of the [EGFR](https://doi.org/10.1038/s42003-025-07547-5), [HSPB1](https://doi.org/10.1186/s13048-026-01986-2), [DUSP1](https://doi.org/10.32604/biocell.2026.075633) or [HSPA1L](https://doi.org/10.3390/antiox15040484) reports removed significance. This is an exploratory convergence in the selected experiments. The analysis cannot establish a shared direction of MAPK regulation or synergy between compounds.
 
 ## Recent source follow-up
 
-Seven recent leads remain in the evidence table with grade `P`. The full texts of the chlorogenic acid and genistein reports were recovered and checked against their plotted contrasts. The chlorogenic acid paper now contributes two functional records. Its direct binding claim remains on hold. Genistein moved to verified parallel readouts (`R`). These changes leave the species-specific GO and KEGG input gene sets unchanged. The [full-text audit](Redox_Target_Fulltext_Followup.md) records the exact panels, reagents and source hashes.
+Six leads remain on hold. The [December 10 review](Redox_Target_Coverage_Followup.md) and [December 8 follow-up](Redox_Target_Fulltext_Followup.md) document earlier decisions. Hesperidin now has an AMPK pathway perturbation with redox measurements. The AMPK subunit remains unassigned.
 
 | Compound / lead | Verified scope and decision | Original source |
 |---|---|---|
 | Myricetin / PINK1 | The abstract reports SPR and shPINK1. Obtain the sensorgrams, protein construct, and phenotype rescue before upgrading. | [10.1016/j.phymed.2026.158009](https://doi.org/10.1016/j.phymed.2026.158009) |
-| Hesperidin / AMPK | The abstract reports SPR and CETSA. Obtain the AMPK subunit or complex, engagement controls and ROS-under-perturbation panel. | [10.1016/j.ejphar.2025.178100](https://doi.org/10.1016/j.ejphar.2025.178100) |
+| Hesperetin / CISD2 | Cell reagent stereochemistry and the mouse exposure regimen need clarification. | [Original article](https://doi.org/10.1186/s12929-024-01005-w) |
 | Chlorogenic acid / STAT3 binding | The correction replaces Fig. 4F after duplicated GPX4 and xCT blots were used in Figs. 4F and 8H. The replacement matches the current original PDF. The SPR catalog number identifies an antibody. Confirm the protein lot and construct, the MST reagent, and a residue-specific functional test before upgrading direct binding. | [Original article](https://doi.org/10.1007/s00210-026-05106-1) · [Correction](https://doi.org/10.1007/s00210-026-05252-6) |
 | Quercetin / TCF3–ALOX15 | Publisher preview and abstract report genetic and transcriptional experiments. Obtain the exact reporter, ChIP, and rescue panels. | [10.1016/j.prp.2026.156696](https://doi.org/10.1016/j.prp.2026.156696) |
 | Catechin / NFE2L2–SLC7A11–GPX4 | Methods identify Solarbio as supplier. The supplier lists multiple catechin stereoisomers. Request the reagent catalog or lot-linked identity before assigning the project (+)-catechin. | [10.3389/fnut.2025.1594708](https://doi.org/10.3389/fnut.2025.1594708) |
-| Gallic acid / AMPK–FOXO3 | The abstract lists transcript-level outcomes. Verify which comparisons and assays support each readout. | [10.1007/s11033-026-12056-7](https://doi.org/10.1007/s11033-026-12056-7) |
-| Vitamin C / AKT–NFE2L2–G6PD | The abstract describes high-dose tumour stress adaptation and a G6PD inhibitor. Obtain the formulation, intervention panels, and model-specific direction. | [10.1016/j.jbc.2026.113734](https://doi.org/10.1016/j.jbc.2026.113734) |
+| Syringic acid / HMGB1 | The article abstract describes a rescue arm. Original panels remain unavailable from the checked publisher route. | [10.1111/cbdd.14326](https://doi.org/10.1111/cbdd.14326) |
 
 ## Methods and reproduction
 
@@ -34,14 +35,6 @@ Each experimental role was curated from its evidence record. The main input acce
 
 The background for each species and resource is the set of protein-coding NCBI Gene records annotated to that source. GO annotations are matched to unique exact symbols, using the primary taxon and excluding `NOT` and `ND`. Positive annotations propagate through within-branch `is_a` and `part_of` relations. The archive packages individual GAF files with the dates recorded in their headers. The ontology’s internal release and the GAF header versions are included in the reference manifest. KEGG memberships come from the corresponding organism endpoint. For each source, terms with 5–500 annotated genes are tested using the upper-tail hypergeometric probability. Benjamini–Hochberg correction includes all tested terms, including zero-hit terms, separately for each cohort, species and source. Cohorts with fewer than three annotated input genes show overlap without a p value. A reporting threshold of two input hits and BH FDR ≤ 0.05 is used to summarise the pilot. These thresholds were selected for this analysis and are not experimental validation thresholds. [GO enrichment guidance](https://geneontology.org/docs/go-enrichment-analysis/) · [GO archive](https://release.geneontology.org/2026-08-05/) · [KEGG API](https://www.genome.jp/kegg/rest/)
 
-Run the following from the repository root. The [reference manifest](../../table/evidence/audit/Redox_Target_Pathway_Reference_Manifest.json) records filenames, original data URLs, SHA-256 checksums and annotation coverage. The reference downloads reside in the ignored directory `download_raw/09_GO_KEGG_reference_2026-12-08/` and can also be supplied via `--reference-dir`. The R figure uses grid and svglite.
+Reactome uses the [NCBI Gene all-level mappings](https://reactome.org/download/current/NCBI2Reactome_All_Levels.txt) by species. Expanded analyses also examine downstream readouts and the union of specified experimental roles. The human protective sensitivity removes Q-HSPB1-F and SIRT3-Q-SCC15. The result-text sensitivity removes NRF-HT, SIRT3-Q-ENDO and SIRT3-Q-SCC15. The combined sensitivity takes the union of the exclusions. Annotation universes represent database coverage. The assembled studies did not screen all background genes uniformly. BH correction is within source, species and cohort. Overlapping terms and sensitivity runs are correlated.
 
-```shell
-python 06_manuscript/code/13_build_strong_redox_target_table.py
-python 06_manuscript/code/15_profile_redox_target_pathways.py
-Rscript 06_manuscript/code/16_render_target_pathway_pilot.R
-```
-
-QC checked all reference SHA-256 values, reproduced the five analysis files byte for byte, and independently reproduced the 1,507 reported p values and BH adjustments in R. The figure text remains editable in the SVG.
-
-[Gene evidence with NCBI identifiers and DOIs](../../table/evidence/Redox_Target_Gene_Evidence.csv) · [Inputs and coverage](../../table/evidence/Redox_Target_Pathway_Coverage.csv) · [GO/KEGG results](../../table/evidence/Redox_Target_Pathway_Pilot.csv) · [Leave-one-gene-out checks](../../table/evidence/Redox_Target_Pathway_Leave_One_Gene_Out.csv) · [PNG](../../figure/previews/antioxidant_go_kegg_target_pilot.png) · [Editable SVG](../../figure/previews/antioxidant_go_kegg_target_pilot.svg)
+[Gene evidence and DOIs](../../table/evidence/Redox_Target_Gene_Evidence.csv) · [Backgrounds](../../table/evidence/Redox_Target_Pathway_Coverage.csv) · [All overlapping terms](../../table/evidence/Redox_Target_Pathway_Pilot.csv) · [Gene deletion](../../table/evidence/Redox_Target_Pathway_Leave_One_Gene_Out.csv) · [DOI deletion](../../table/evidence/Redox_Target_Pathway_Leave_One_DOI_Out.csv) · [PNG](../../figure/previews/antioxidant_go_kegg_target_pilot.png) · [Editable SVG](../../figure/previews/antioxidant_go_kegg_target_pilot.svg)

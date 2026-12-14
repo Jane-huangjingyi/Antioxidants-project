@@ -1,0 +1,56 @@
+﻿compound_1,compound_2,experiment_ids,pair_dois,shared_dependency,shared_physical,shared_experimental,assay_decision,observations
+Quercetin,Catechin,C04;C05;C10;C11,10.1016/j.jare.2024.01.030;10.1021/jf500860s;10.1093/ajcn/72.5.1150;10.1096/fj.05-5269com,,,10090/Gpx4;10116/Hmox1;9606/NFE2L2,UNTESTED,"Quercetin partially suppresses 6,8-dinitrosocatechin formation. / Platelet PKC/NOX activation and superoxide fall; NO rises. / 25 uM catechin plus 5 uM quercetin lowered the DCF oxidation signal. / HepG2 ROS fell with the combination and each single treatment. FOXO3 interaction and IKK-alpha regulation were studied. Catechin configuration unresolved."
+Quercetin,Hesperetin,,,,,9606/NFE2L2;9913/XDH,UNTESTED,No matched experiment in this inventory
+Quercetin,Genistein,,,,,9606/ACSL4;9913/XDH,UNTESTED,No matched experiment in this inventory
+Quercetin,Hesperidin,,,,,9606/GPX4,UNTESTED,No matched experiment in this inventory
+Quercetin,Myricetin,,,,,9606/NFE2L2;9913/XDH,UNTESTED,No matched experiment in this inventory
+Quercetin,p-Coumaric acid,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Quercetin,Chlorogenic acid,,,,,9606/GPX4;9606/NFE2L2;9606/SLC7A11,UNTESTED,No matched experiment in this inventory
+Quercetin,Gallic acid,,,,,10116/Gpx4;9606/GPX4;9606/SLC7A11;9913/XDH,UNTESTED,No matched experiment in this inventory
+Quercetin,Syringic acid,,,,,10116/Hmox1,UNTESTED,No matched experiment in this inventory
+Quercetin,L-Ascorbic acid,C01;C02,10.1002/chem.202001956;10.1002/elps.200410086,,,,UNTESTED,"H2O2 oxidation kinetics. Quercetin oxidises slower, ascorbate faster. / Laser-generated quercetin radicals are repaired in aqueous solution."
+Catechin,Hesperetin,,,,,9606/NFE2L2,UNTESTED,No matched experiment in this inventory
+Catechin,Genistein,,,,,10116/Nfe2l2,UNTESTED,No matched experiment in this inventory
+Catechin,Hesperidin,,,,,,UNTESTED,No matched experiment in this inventory
+Catechin,Myricetin,,,,,9606/NFE2L2,UNTESTED,No matched experiment in this inventory
+Catechin,p-Coumaric acid,,,,,,UNTESTED,No matched experiment in this inventory
+Catechin,Chlorogenic acid,,,,,9606/NFE2L2,UNTESTED,No matched experiment in this inventory
+Catechin,Gallic acid,,,,,10116/Nfe2l2,UNTESTED,No matched experiment in this inventory
+Catechin,Syringic acid,,,,,10116/Hmox1;10116/Nfe2l2,UNTESTED,No matched experiment in this inventory
+Catechin,L-Ascorbic acid,C09,10.3136/fstr.16.111,,,,UNTESTED,"At 10 mM, ascorbate reduced catechin stability; citrate modified the rate."
+Hesperetin,Genistein,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Hesperetin,Hesperidin,,,,,,UNTESTED,No matched experiment in this inventory
+Hesperetin,Myricetin,,,9606/NFE2L2,,9606/HMOX1;9606/NFE2L2;9606/NQO1;9913/XDH,UNTESTED,No matched experiment in this inventory
+Hesperetin,p-Coumaric acid,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Hesperetin,Chlorogenic acid,,,9606/NFE2L2,,9606/HMOX1;9606/NFE2L2,UNTESTED,No matched experiment in this inventory
+Hesperetin,Gallic acid,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Hesperetin,Syringic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Hesperetin,L-Ascorbic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Genistein,Hesperidin,,,,,,UNTESTED,No matched experiment in this inventory
+Genistein,Myricetin,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Genistein,p-Coumaric acid,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Genistein,Chlorogenic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Genistein,Gallic acid,,,,,10116/Gsk3b;10116/Nfe2l2;9913/XDH,UNTESTED,No matched experiment in this inventory
+Genistein,Syringic acid,,,,,10116/Nfe2l2,UNTESTED,No matched experiment in this inventory
+Genistein,L-Ascorbic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Hesperidin,Myricetin,,,,,,UNTESTED,No matched experiment in this inventory
+Hesperidin,p-Coumaric acid,,,,,,UNTESTED,No matched experiment in this inventory
+Hesperidin,Chlorogenic acid,,,,,9606/GPX4,UNTESTED,No matched experiment in this inventory
+Hesperidin,Gallic acid,,,,,10116/Nox4;9606/GPX4,UNTESTED,No matched experiment in this inventory
+Hesperidin,Syringic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Hesperidin,L-Ascorbic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Myricetin,p-Coumaric acid,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Myricetin,Chlorogenic acid,,,9606/NFE2L2,,9606/HMOX1;9606/NFE2L2,UNTESTED,No matched experiment in this inventory
+Myricetin,Gallic acid,,,,,9913/XDH,UNTESTED,No matched experiment in this inventory
+Myricetin,Syringic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Myricetin,L-Ascorbic acid,C08,10.1208/s12249-015-0329-6,,,,UNTESTED,Ascorbate slowed myricetin degradation in the peroxide stability model.
+p-Coumaric acid,Chlorogenic acid,,,,,,UNTESTED,No matched experiment in this inventory
+p-Coumaric acid,Gallic acid,,,,,10090/Nox4;9913/XDH,UNTESTED,No matched experiment in this inventory
+p-Coumaric acid,Syringic acid,,,,,,UNTESTED,No matched experiment in this inventory
+p-Coumaric acid,L-Ascorbic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Chlorogenic acid,Gallic acid,C07,10.3390/molecules171112657,10090/Nfe2l2,,10090/Nfe2l2;9606/GPX4;9606/SLC7A11,UNTESTED,"DPPH: 44.96% vs 44.03% radical scavenging, +0.93 percentage points."
+Chlorogenic acid,Syringic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Chlorogenic acid,L-Ascorbic acid,C03,10.1042/bj0980567,,,,UNTESTED,Ascorbate reduces the preformed chlorogenic acid quinone.
+Gallic acid,Syringic acid,C06,10.3390/antiox11091784,,,10116/Nfe2l2,UNTESTED,"Equimolar ORAC: 26 +/- 6 vs 34 uM Trolox equivalents, about 24% below the calculation."
+Gallic acid,L-Ascorbic acid,,,,,,UNTESTED,No matched experiment in this inventory
+Syringic acid,L-Ascorbic acid,,,,,,UNTESTED,No matched experiment in this inventory
