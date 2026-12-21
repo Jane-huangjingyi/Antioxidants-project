@@ -1,0 +1,290 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='1320.00pt' height='1152.00pt' viewBox='0 0 1320.00 1152.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwxMzIwLjAwfDAuMDB8MTE1Mi4wMA=='>
+    <rect x='0.00' y='0.00' width='1320.00' height='1152.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwxMzIwLjAwfDAuMDB8MTE1Mi4wMA==)'>
+<rect x='0.00' y='0.00' width='1320.00' height='1152.00' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='0.00' y='-0.000000000000014' width='1320.00' height='107.00' style='stroke-width: 0.75; stroke: none; fill: #102F44;' />
+<text x='31.00' y='47.74' style='font-size: 30.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='516.84px' lengthAdjust='spacingAndGlyphs'>Chemical capacity and rank stability</text>
+<text x='32.00' y='84.73' style='font-size: 16.00px;fill: #C4E4E4; font-family: "Arial";' textLength='812.67px' lengthAdjust='spacingAndGlyphs'>74 observations from 14 DOI reports cover 20 of 24 compounds. Positions refer to the full model of 51 compounds.</text>
+<text x='1290.00' y='41.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #C4E4E4; font-family: "Arial";' textLength='108.39px' lengthAdjust='spacingAndGlyphs'>02    /    MODEL</text>
+<text x='1290.00' y='83.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='196.73px' lengthAdjust='spacingAndGlyphs'>ORIGINAL 12   /   ADDED 12</text>
+<rect x='26.00' y='126.00' width='1268.00' height='55.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='42.00' y='158.73' style='font-size: 16.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='206.12px' lengthAdjust='spacingAndGlyphs'>Comparable ORAC-FL data</text>
+<polyline points='284.00,153.00 302.00,153.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='296.82,155.99 302.00,153.00 296.82,150.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<polyline points='614.00,153.00 632.00,153.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='626.82,155.99 632.00,153.00 626.82,150.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<polyline points='949.00,153.00 967.00,153.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='961.82,155.99 967.00,153.00 961.82,150.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='313.00' y='158.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='245.59px' lengthAdjust='spacingAndGlyphs'>log capacity with protocol terms</text>
+<text x='643.00' y='158.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='247.42px' lengthAdjust='spacingAndGlyphs'>reliability weights and shrinkage</text>
+<text x='978.00' y='158.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='178.88px' lengthAdjust='spacingAndGlyphs'>fitted capacity and rank</text>
+<text x='34.00' y='217.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='79.11px' lengthAdjust='spacingAndGlyphs'>Compound</text>
+<text x='232.00' y='217.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='18.33px' lengthAdjust='spacingAndGlyphs'>Fit</text>
+<text x='313.00' y='217.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='35.02px' lengthAdjust='spacingAndGlyphs'>DOIs</text>
+<text x='878.00' y='217.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='58.36px' lengthAdjust='spacingAndGlyphs'>Stability</text>
+<text x='1048.00' y='217.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='92.02px' lengthAdjust='spacingAndGlyphs'>Water review</text>
+<text x='1202.00' y='217.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='44.98px' lengthAdjust='spacingAndGlyphs'>Group</text>
+<polyline points='384.00,232.00 384.00,1072.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<text x='384.00' y='217.01' text-anchor='middle' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.78px' lengthAdjust='spacingAndGlyphs'>1</text>
+<polyline points='466.80,232.00 466.80,1072.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<text x='466.80' y='217.01' text-anchor='middle' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='15.56px' lengthAdjust='spacingAndGlyphs'>10</text>
+<polyline points='558.80,232.00 558.80,1072.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<text x='558.80' y='217.01' text-anchor='middle' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='15.56px' lengthAdjust='spacingAndGlyphs'>20</text>
+<polyline points='650.80,232.00 650.80,1072.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<text x='650.80' y='217.01' text-anchor='middle' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='15.56px' lengthAdjust='spacingAndGlyphs'>30</text>
+<polyline points='742.80,232.00 742.80,1072.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<text x='742.80' y='217.01' text-anchor='middle' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='15.56px' lengthAdjust='spacingAndGlyphs'>40</text>
+<polyline points='844.00,232.00 844.00,1072.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<text x='844.00' y='217.01' text-anchor='middle' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='15.56px' lengthAdjust='spacingAndGlyphs'>51</text>
+<text x='34.00' y='254.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='72.38px' lengthAdjust='spacingAndGlyphs'>Quercetin</text>
+<text x='234.00' y='254.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>9.94</text>
+<text x='330.00' y='254.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>7</text>
+<polyline points='384.00,249.00 457.60,249.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='393.20' cy='249.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='393.20' y='253.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='878.00' y='254.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='254.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='254.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,266.00 1290.00,266.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='289.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='65.47px' lengthAdjust='spacingAndGlyphs'>Catechin</text>
+<text x='234.00' y='289.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>9.49</text>
+<text x='330.00' y='289.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>5</text>
+<polyline points='384.00,284.00 466.80,284.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='402.40' cy='284.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='402.40' y='288.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='878.00' y='289.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='289.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='289.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,301.00 1290.00,301.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='324.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='80.12px' lengthAdjust='spacingAndGlyphs'>Hesperetin</text>
+<text x='234.00' y='324.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>8.25</text>
+<text x='330.00' y='324.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>2</text>
+<polyline points='402.40,319.00 494.40,319.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='420.80' cy='319.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='420.80' y='323.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>5</text>
+<text x='878.00' y='324.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='324.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='324.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,336.00 1290.00,336.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='359.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='149.33px' lengthAdjust='spacingAndGlyphs'>Protocatechuic Acid</text>
+<text x='234.00' y='359.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>7.34</text>
+<text x='330.00' y='359.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>2</text>
+<polyline points='393.20,354.00 540.40,354.00 ' style='stroke-width: 2.47; stroke: #9B5914;' />
+<circle cx='430.00' cy='354.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #9B5914;' />
+<text x='430.00' y='358.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>6</text>
+<text x='878.00' y='359.37' style='font-size: 15.00px; font-weight: bold;fill: #9B5914; font-family: "Arial";' textLength='62.95px' lengthAdjust='spacingAndGlyphs'>Shift &gt;10</text>
+<text x='1048.00' y='359.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='359.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,371.00 1290.00,371.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='394.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='63.75px' lengthAdjust='spacingAndGlyphs'>Daidzein</text>
+<text x='234.00' y='394.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>7.06</text>
+<text x='330.00' y='394.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>1</text>
+<circle cx='448.40' cy='389.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #A13C31;' />
+<text x='448.40' y='393.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>8</text>
+<text x='878.00' y='394.37' style='font-size: 15.00px; font-weight: bold;fill: #A13C31; font-family: "Arial";' textLength='67.52px' lengthAdjust='spacingAndGlyphs'>Rank lost</text>
+<text x='1048.00' y='394.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='394.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,406.00 1290.00,406.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='429.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='87.03px' lengthAdjust='spacingAndGlyphs'>Epicatechin</text>
+<text x='234.00' y='429.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>7.00</text>
+<text x='330.00' y='429.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>3</text>
+<polyline points='457.60,424.00 632.40,424.00 ' style='stroke-width: 2.47; stroke: #9B5914;' />
+<circle cx='457.60' cy='424.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #9B5914;' />
+<text x='457.60' y='428.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>9</text>
+<text x='878.00' y='429.37' style='font-size: 15.00px; font-weight: bold;fill: #9B5914; font-family: "Arial";' textLength='62.95px' lengthAdjust='spacingAndGlyphs'>Shift &gt;10</text>
+<text x='1048.00' y='429.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='429.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,441.00 1290.00,441.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='464.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='89.02px' lengthAdjust='spacingAndGlyphs'>Caffeic Acid</text>
+<text x='234.00' y='464.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>6.78</text>
+<text x='330.00' y='464.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>4</text>
+<polyline points='430.00,459.00 577.20,459.00 ' style='stroke-width: 2.47; stroke: #9B5914;' />
+<circle cx='466.80' cy='459.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #9B5914;' />
+<text x='466.80' y='463.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>10</text>
+<text x='878.00' y='464.37' style='font-size: 15.00px; font-weight: bold;fill: #9B5914; font-family: "Arial";' textLength='62.95px' lengthAdjust='spacingAndGlyphs'>Shift &gt;10</text>
+<text x='1048.00' y='464.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='464.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,476.00 1290.00,476.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='499.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='70.66px' lengthAdjust='spacingAndGlyphs'>Genistein</text>
+<text x='234.00' y='499.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>6.46</text>
+<text x='330.00' y='499.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>2</text>
+<polyline points='457.60,494.00 595.60,494.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='503.60' cy='494.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='503.60' y='498.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>14</text>
+<text x='878.00' y='499.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='499.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='499.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,511.00 1290.00,511.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='534.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='85.28px' lengthAdjust='spacingAndGlyphs'>Kaempferol</text>
+<text x='234.00' y='534.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>6.32</text>
+<text x='330.00' y='534.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>3</text>
+<polyline points='522.00,529.00 788.80,529.00 ' style='stroke-width: 2.47; stroke: #9B5914;' />
+<circle cx='522.00' cy='529.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #9B5914;' />
+<text x='522.00' y='533.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>16</text>
+<text x='878.00' y='534.37' style='font-size: 15.00px; font-weight: bold;fill: #9B5914; font-family: "Arial";' textLength='62.95px' lengthAdjust='spacingAndGlyphs'>Shift &gt;10</text>
+<text x='1048.00' y='534.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='534.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,546.00 1290.00,546.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='569.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='80.12px' lengthAdjust='spacingAndGlyphs'>Hesperidin</text>
+<text x='234.00' y='569.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>5.98</text>
+<text x='330.00' y='569.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>3</text>
+<polyline points='494.40,564.00 650.80,564.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='577.20' cy='564.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='577.20' y='568.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>22</text>
+<text x='878.00' y='569.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='569.37' style='font-size: 15.00px;fill: #A13C31; font-family: "Arial";' textLength='55.86px' lengthAdjust='spacingAndGlyphs'>Reserve</text>
+<text x='1202.00' y='569.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,581.00 1290.00,581.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='604.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='80.97px' lengthAdjust='spacingAndGlyphs'>Naringenin</text>
+<text x='234.00' y='604.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>5.60</text>
+<text x='330.00' y='604.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>4</text>
+<polyline points='512.80,599.00 669.20,599.00 ' style='stroke-width: 2.47; stroke: #9B5914;' />
+<circle cx='614.00' cy='599.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #9B5914;' />
+<text x='614.00' y='603.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>26</text>
+<text x='878.00' y='604.37' style='font-size: 15.00px; font-weight: bold;fill: #9B5914; font-family: "Arial";' textLength='62.95px' lengthAdjust='spacingAndGlyphs'>Shift &gt;10</text>
+<text x='1048.00' y='604.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='604.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,616.00 1290.00,616.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='639.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='68.06px' lengthAdjust='spacingAndGlyphs'>Myricetin</text>
+<text x='234.00' y='639.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>4.82</text>
+<text x='330.00' y='639.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>3</text>
+<polyline points='614.00,634.00 715.20,634.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='678.40' cy='634.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='678.40' y='638.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>33</text>
+<text x='878.00' y='639.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='639.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='639.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,651.00 1290.00,651.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='674.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='121.47px' lengthAdjust='spacingAndGlyphs'>p-Coumaric acid</text>
+<text x='234.00' y='674.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>4.78</text>
+<text x='330.00' y='674.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>2</text>
+<polyline points='614.00,669.00 706.00,669.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='706.00' cy='669.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='706.00' y='673.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>36</text>
+<text x='878.00' y='674.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='674.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='674.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,686.00 1290.00,686.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='709.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='127.77px' lengthAdjust='spacingAndGlyphs'>Chlorogenic Acid</text>
+<text x='234.00' y='709.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>4.56</text>
+<text x='330.00' y='709.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>3</text>
+<polyline points='678.40,704.00 770.40,704.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='715.20' cy='704.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='715.20' y='708.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>37</text>
+<text x='878.00' y='709.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='709.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='709.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,721.00 1290.00,721.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='744.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='88.17px' lengthAdjust='spacingAndGlyphs'>Ferulic Acid</text>
+<text x='234.00' y='744.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>3.74</text>
+<text x='330.00' y='744.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>4</text>
+<polyline points='623.20,739.00 770.40,739.00 ' style='stroke-width: 2.47; stroke: #9B5914;' />
+<circle cx='761.20' cy='739.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #9B5914;' />
+<text x='761.20' y='743.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>42</text>
+<text x='878.00' y='744.37' style='font-size: 15.00px; font-weight: bold;fill: #9B5914; font-family: "Arial";' textLength='62.95px' lengthAdjust='spacingAndGlyphs'>Shift &gt;10</text>
+<text x='1048.00' y='744.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='744.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,756.00 1290.00,756.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='779.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='123.22px' lengthAdjust='spacingAndGlyphs'>Epigallocatechin</text>
+<text x='234.00' y='779.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>3.38</text>
+<text x='330.00' y='779.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>1</text>
+<circle cx='779.60' cy='774.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #A13C31;' />
+<text x='779.60' y='778.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>44</text>
+<text x='878.00' y='779.37' style='font-size: 15.00px; font-weight: bold;fill: #A13C31; font-family: "Arial";' textLength='67.52px' lengthAdjust='spacingAndGlyphs'>Rank lost</text>
+<text x='1048.00' y='779.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='779.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,791.00 1290.00,791.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='814.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='79.58px' lengthAdjust='spacingAndGlyphs'>Gallic Acid</text>
+<text x='234.00' y='814.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>1.49</text>
+<text x='330.00' y='814.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>5</text>
+<polyline points='742.80,809.00 825.60,809.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='816.40' cy='809.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='816.40' y='813.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>48</text>
+<text x='878.00' y='814.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='814.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='814.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,826.00 1290.00,826.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='849.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='98.52px' lengthAdjust='spacingAndGlyphs'>Syringic Acid</text>
+<text x='234.00' y='849.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>1.24</text>
+<text x='330.00' y='849.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>3</text>
+<polyline points='752.00,844.00 834.80,844.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='825.60' cy='844.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='825.60' y='848.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>49</text>
+<text x='878.00' y='849.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='849.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='72.83px' lengthAdjust='spacingAndGlyphs'>Water data</text>
+<text x='1202.00' y='849.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,861.00 1290.00,861.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='884.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='116.31px' lengthAdjust='spacingAndGlyphs'>L-Ascorbic acid</text>
+<text x='234.00' y='884.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>0.79</text>
+<text x='330.00' y='884.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>7</text>
+<polyline points='761.20,879.00 834.80,879.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='834.80' cy='879.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='834.80' y='883.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text x='878.00' y='884.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='884.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='69.22px' lengthAdjust='spacingAndGlyphs'>Reference</text>
+<text x='1202.00' y='884.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,896.00 1290.00,896.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='919.55' style='font-size: 15.50px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='86.12px' lengthAdjust='spacingAndGlyphs'>Glutathione</text>
+<text x='234.00' y='919.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='29.20px' lengthAdjust='spacingAndGlyphs'>0.53</text>
+<text x='330.00' y='919.37' text-anchor='middle' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>4</text>
+<polyline points='770.40,914.00 844.00,914.00 ' style='stroke-width: 2.47; stroke: #006F65;' />
+<circle cx='844.00' cy='914.00' r='11.76' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='844.00' y='918.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>51</text>
+<text x='878.00' y='919.37' style='font-size: 15.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='45.02px' lengthAdjust='spacingAndGlyphs'>Stable</text>
+<text x='1048.00' y='919.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='98.39px' lengthAdjust='spacingAndGlyphs'>Peptide review</text>
+<text x='1202.00' y='919.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='52.89px' lengthAdjust='spacingAndGlyphs'>Original</text>
+<polyline points='30.00,931.00 1290.00,931.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='954.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='66.34px' lengthAdjust='spacingAndGlyphs'>Anserine</text>
+<text x='384.00' y='954.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='193.67px' lengthAdjust='spacingAndGlyphs'>No comparable model estimate</text>
+<text x='878.00' y='954.37' style='font-size: 15.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='104.19px' lengthAdjust='spacingAndGlyphs'>Outside model</text>
+<text x='1048.00' y='954.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='98.39px' lengthAdjust='spacingAndGlyphs'>Peptide review</text>
+<text x='1202.00' y='954.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,966.00 1290.00,966.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='989.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='75.81px' lengthAdjust='spacingAndGlyphs'>Carnosine</text>
+<text x='384.00' y='989.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='193.67px' lengthAdjust='spacingAndGlyphs'>No comparable model estimate</text>
+<text x='878.00' y='989.37' style='font-size: 15.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='104.19px' lengthAdjust='spacingAndGlyphs'>Outside model</text>
+<text x='1048.00' y='989.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='98.39px' lengthAdjust='spacingAndGlyphs'>Peptide review</text>
+<text x='1202.00' y='989.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,1001.00 1290.00,1001.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='1024.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='55.12px' lengthAdjust='spacingAndGlyphs'>Daidzin</text>
+<text x='384.00' y='1024.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='193.67px' lengthAdjust='spacingAndGlyphs'>No comparable model estimate</text>
+<text x='878.00' y='1024.37' style='font-size: 15.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='104.19px' lengthAdjust='spacingAndGlyphs'>Outside model</text>
+<text x='1048.00' y='1024.37' style='font-size: 15.00px;fill: #A13C31; font-family: "Arial";' textLength='55.86px' lengthAdjust='spacingAndGlyphs'>Reserve</text>
+<text x='1202.00' y='1024.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,1036.00 1290.00,1036.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='34.00' y='1059.55' style='font-size: 15.50px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='65.50px' lengthAdjust='spacingAndGlyphs'>Glycitein</text>
+<text x='384.00' y='1059.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='193.67px' lengthAdjust='spacingAndGlyphs'>No comparable model estimate</text>
+<text x='878.00' y='1059.37' style='font-size: 15.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='104.19px' lengthAdjust='spacingAndGlyphs'>Outside model</text>
+<text x='1048.00' y='1059.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='83.38px' lengthAdjust='spacingAndGlyphs'>Check water</text>
+<text x='1202.00' y='1059.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='43.53px' lengthAdjust='spacingAndGlyphs'>Added</text>
+<polyline points='30.00,1071.00 1290.00,1071.00 ' style='stroke-width: 0.60; stroke: #E2EBEE;' />
+<text x='32.00' y='1099.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='891.22px' lengthAdjust='spacingAndGlyphs'>Fit in mol Trolox equivalents per mol. Lines span tested model and deletion scenarios. Rank lost indicates at least one failed estimate.</text>
+<text x='32.00' y='1128.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='873.81px' lengthAdjust='spacingAndGlyphs'>The original rule permits a maximum shift of 10 places. Additions extend chemical coverage. Water review identifies the next feasibility check.</text>
+</g>
+</g>
+</svg>

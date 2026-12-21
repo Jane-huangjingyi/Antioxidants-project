@@ -1,0 +1,23 @@
+compound,target,model,role,finding,doi,ref_match
+Kaempferol,NFE2L2,"Human HepG2, palmitate",Redox dependency lead,Nrf2 siRNA abolished reductions in ROS and MDA.,10.1177/09603271221146780,Prior lead only
+Kaempferol,NFE2L2,NSCLC cells,Opposing direction,Nrf2 inhibition accompanied ROS accumulation. Separate cancer context.,10.1016/j.abb.2020.108700,Prior lead only
+Kaempferol,Sirt3,Aged mice and T cells,Functional lead,SIRT3 knockout abolished mitophagy and cytokine effects.,10.1186/s12979-026-00560-0,V01
+Epicatechin,Nfe2l2,Mouse brain hemorrhage,Mixed mechanism,Nuclear Nrf2 increased. Authors also report an independent pathway.,10.1002/acn3.54,V02
+Epigallocatechin,Unresolved,C. elegans,Null endpoint,No lifespan extension. Do not borrow EGCG targets.,10.3390/foods10061404,V03
+Naringenin,NFE2L2,"Human BEAS-2B, paraquat",Protection dependency,Knockdown removed viability protection. Direct ROS dependence requires the figure.,10.4014/jmb.1402.02001,Prior lead only
+Naringenin,SIRT1,"Endothelial cells, species to verify",Functional lead,SIRT1 siRNA weakened redox and senescence protection.,10.1093/jpp/rgad053,Prior lead only
+Genistein,SIRT1 and p66Shc,"Human HUVEC, ox-LDL",Perturbation lead,Mitochondrial ROS and SA-beta-gal decreased. Check silencing effects per endpoint.,10.1002/jbt.22939,Prior lead only
+Daidzein,NOS2 and PTGS2,"Human HUVEC, high glucose",Readout,iNOS and COX-2 expression and ROS declined.,10.1515/znc-2015-0141,Prior lead only
+Glycitein,daf-16,Aged C. elegans,Function dependency,Knockdown abolished locomotor improvement. Do not map to human FOXO3.,10.1007/s10522-026-10490-5,V06
+Glycitein,PI3K and AKT,Keratinocytes,Opposing direction,ROS increased in the antiproliferative context.,10.1515/biol-2025-1162,Prior lead only
+Glycitein,Unresolved,Transgenic worms,Phenotype,Oxidative stress protection in an amyloid model. Check dose and material.,10.1186/1471-2202-6-54,Prior lead only
+Daidzin,Unresolved,Copper-mediated protein oxidation,Chemical endpoint,Protection against protein modification does not identify a protein target.,10.1385/BTER:79:1:83,Prior lead only
+Caffeic Acid,daf-16 and sod-3,C. elegans,RNA readout,Gene expression associated with stress response and lifespan.,10.3390/molecules26061517,Prior lead only
+Ferulic Acid,NFE2L2,Irradiated human HUVEC,Localization,"Nuclear redistribution accompanied increased GCLC, GCLM and NQO1 transcripts.",10.1248/bpb.33.29,Prior lead only
+Protocatechuic Acid,Csad,D-galactose-treated mice,Protein readout,CSAD changes with improved renal markers. No direct binding test established.,10.1002/fsn3.71826,V10
+Glutathione,skn-1,C. elegans,Adverse response,Chronic thiol supplementation suppressed transcription and accelerated aging.,10.1038/s41467-021-24634-3,M18
+Carnosine,Nrf2 and HO-1,"Oral epithelial cells, tBHP",Readout,Reduced oxidative damage with lower stress signalling.,10.3389/fphar.2025.1559584,Prior lead only
+Carnosine,Hsp70 family,Human HK-2,Null response,No Hsp70 increase comparable to anserine under challenge.,10.3390/ijms19092751,Prior lead only
+Anserine,Hsp70 family and HO-1,Human HK-2,Protein readout,Increased Hsp70 and HO-1 under glucose stress with less carbonylation. SIRT1 unchanged.,10.3390/ijms19092751,V12; M16
+Daidzein,"p53, p21 and SOD activity","Rat H9c2 cells, peroxide",Readout,Daidzein reduced p53 and p21 and increased SOD activity with lower ROS. Direct binding untested.,10.11861/j.issn.1000-9841.2022.04.0472,Prior lead only
+Daidzin,ALDH2,"Human endothelial cells, low passage",Adverse context,Daidzin as an ALDH2 inhibitor increased senescence markers. Separate pharmacological inhibition and gene silencing results.,10.1155/2018/9765027,M10

@@ -1,0 +1,15 @@
+pathway_code,pathway_name,pathway_class,n_compounds_all_recorded,compounds_all_recorded,n_compounds_solid,compounds_solid
+P1,NRF2-KEAP1/ARE antioxidant response,SIGNALING,14,Quercetin; Catechin; Hesperetin; Genistein; Hesperidin; Myricetin; p-Coumaric acid; Chlorogenic Acid; Gallic Acid; Syringic Acid; Epicatechin; Naringenin; Daidzein; Caffeic Acid,10,Quercetin; Genistein; Hesperidin; Myricetin; Chlorogenic Acid; Gallic Acid; Syringic Acid; Epicatechin; Daidzein; Caffeic Acid
+P2,NF-kB / TLR4 inflammatory signaling,SIGNALING,1,Myricetin,1,Myricetin
+P3,PI3K/AKT signaling,SIGNALING,2,Syringic Acid; Daidzein,2,Syringic Acid; Daidzein
+P4,MAPK stress signaling,SIGNALING,1,Myricetin,1,Myricetin
+P5,Ferroptosis regulation,SIGNALING,1,Hesperetin,1,Hesperetin
+P6,HIF1A hypoxia response,SIGNALING,1,Hesperetin,1,Hesperetin
+P7,PGC-1alpha mitochondrial biogenesis,SIGNALING,0,,0,
+P8,CFTR-dependent GSH transport/disposition,SIGNALING,1,Glutathione,1,Glutathione
+R1,Glutathione redox (GSH/GSSG/GCL/GPx),REDOX_PROCESS,13,Quercetin; Catechin; Genistein; Hesperidin; Myricetin; p-Coumaric acid; Syringic Acid; Glutathione; Hesperetin; Protocatechuic Acid; Glycitein; Anserine; Daidzin,10,Quercetin; Catechin; Genistein; Hesperidin; Myricetin; Syringic Acid; Glutathione; Hesperetin; p-Coumaric acid; Protocatechuic Acid
+R2,Lipid peroxidation defense,REDOX_PROCESS,17,Quercetin; Catechin; Hesperetin; Genistein; Hesperidin; Myricetin; Gallic Acid; Syringic Acid; L-Ascorbic acid; Glutathione; Daidzein; Daidzin; Caffeic Acid; Ferulic Acid; Protocatechuic Acid; Carnosine; Glycitein,12,Quercetin; Catechin; Genistein; Hesperidin; Myricetin; Gallic Acid; Syringic Acid; L-Ascorbic acid; Glutathione; Daidzein; Caffeic Acid; Protocatechuic Acid
+R3,ROS/NO vascular redox balance,REDOX_PROCESS,6,Quercetin; Hesperetin; Genistein; Hesperidin; Chlorogenic Acid; Protocatechuic Acid,4,Quercetin; Genistein; Hesperidin; Chlorogenic Acid
+P9,AMPK signaling (energy/redox sensing),SIGNALING,1,Kaempferol,1,Kaempferol
+P10,FoxO signaling (stress resistance),SIGNALING,1,Glycitein,0,
+P11,Autophagy / mitophagy (organelle quality control),SIGNALING,2,Kaempferol; Naringenin,2,Kaempferol; Naringenin

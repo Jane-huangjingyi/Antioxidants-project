@@ -1,0 +1,7 @@
+{
+  "algorithm": "SHA-256 over ordered CSV records in UTF-8 compact JSON, table 01 through 24",
+  "tables": {
+    "added_12": "88040f44d5028e3b3a798249ed398d3ef5e974ba8329ad2e224ed209d1acbba2",
+    "all_24": "38911968fac50747221966390a623a0e651e09cb9bae0f8e622bb0fbdbed986e"
+  }
+}

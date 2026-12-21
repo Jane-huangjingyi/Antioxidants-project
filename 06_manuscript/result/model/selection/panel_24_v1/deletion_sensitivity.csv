@@ -1,0 +1,52 @@
+id,name,rank,fit_mol_TE_per_mol,historic_rule,primary_deletion_lower,primary_deletion_upper,primary_deletion_missing,primary_deletion_plus_scenarios_pass,impact,original_range,alt_range,scenario_range,omissions_15,omissions_14
+AFF-0001,Catechin,3,9.487671,RETAIN_STABLE_WITHIN_10,2,11,False,True,Both retain,1 to 10,2 to 11,2 to 3,,
+AFF-0002,Epicatechin,9,7.004561,HOLD_RANK_SHIFT_OVER_10,5,24,False,False,Both hold,9 to 28,5 to 24,9 to 16,"10.1016/j.foodchem.2008.08.013 (shift), 10.1021/jp307746c (shift), 10.1155/2020/4150897 (shift)",10.1021/jp307746c (shift)
+AFF-0003,Epigallocatechin gallate,31,5.068375,HOLD_RANK_SHIFT_OVER_10,21,38,False,True,Only alternative,20 to 38,21 to 38,30 to 32,10.1016/j.foodchem.2008.08.013 (shift),
+AFF-0004,Epicatechin gallate,18,6.218917,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,16 to 20,10.1021/jp307746c (lost),10.1021/jp307746c (lost)
+AFF-0005,Epigallocatechin,44,3.375426,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,44 to 44,10.1016/j.foodchem.2008.08.013 (lost),10.1016/j.foodchem.2008.08.013 (lost)
+AFF-0006,Gallocatechin,4,9.03743,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,2 to 4,10.1016/j.foodchem.2008.08.013 (lost),10.1016/j.foodchem.2008.08.013 (lost)
+AFF-0009,Quercetin,2,9.935425,RETAIN_STABLE_WITHIN_10,1,10,False,True,Both retain,1 to 9,1 to 10,1 to 2,,
+AFF-0010,Kaempferol,16,6.316919,HOLD_RANK_SHIFT_OVER_10,13,22,False,False,Both hold,16 to 45,13 to 41,16 to 41,"10.1016/j.bbadva.2021.100030 (shift), 10.1016/j.foodchem.2008.08.013 (shift), 10.1021/jf010586o (shift), 10.1021/jf0305231 (shift), 10.1021/jp307746c (shift), 10.1155/2020/4150897 (shift), 10.3390/antiox11091784 (shift), 10.3390/antiox12020505 (shift), 10.3390/antiox9050360 (shift), 10.3390/foods11193131 (shift), 10.3390/ijms26157069 (shift), 10.3390/molecules29102370 (shift), 10.3390/polym13193262 (shift), 10.3762/bjoc.11.151 (shift)",
+AFF-0011,Myricetin,33,4.821881,RETAIN_STABLE_WITHIN_10,27,39,False,True,Both retain,26 to 37,27 to 39,32 to 33,,
+AFF-0012,Isorhamnetin,28,5.408954,HOLD_RANK_SHIFT_OVER_10,9,45,False,False,Both hold,8 to 45,9 to 45,27 to 29,"10.1021/jp307746c (shift), 10.1155/2020/4150897 (shift)","10.1021/jp307746c (shift), 10.1155/2020/4150897 (shift)"
+AFF-0013,Fisetin,23,5.972784,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,20 to 24,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0014,Morin,12,6.663666,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,11 to 13,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0015,Quercitrin,19,6.09593,HOLD_RANK_SHIFT_OVER_10,13,39,False,False,Both hold,13 to 38,13 to 39,15 to 20,10.1021/jf010586o (shift),10.1021/jf010586o (shift)
+AFF-0016,Isoquercitrin,40,4.145291,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,38 to 41,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0017,Rutin,24,5.967113,HOLD_RANK_SHIFT_OVER_10,12,31,False,False,Both hold,11 to 29,12 to 31,18 to 24,10.1016/j.foodchem.2008.08.013 (shift),10.1016/j.foodchem.2008.08.013 (shift)
+AFF-0018,Hyperoside,38,4.513018,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,36 to 38,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0019,Kaempferol 3-O-glucoside,7,7.18639,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,7 to 7,"10.1016/j.foodchem.2008.08.013 (lost), 10.1155/2020/4150897 (shift)","10.1016/j.foodchem.2008.08.013 (lost), 10.1155/2020/4150897 (shift)"
+AFF-0020,Myricitrin,30,5.200164,HOLD_RANK_SHIFT_OVER_10,19,42,False,False,Both hold,17 to 40,19 to 42,28 to 31,10.1155/2020/4150897 (shift),"10.1016/j.foodchem.2008.08.013 (shift), 10.1155/2020/4150897 (shift)"
+AFF-0021,Luteolin,17,6.277356,HOLD_RANK_SHIFT_OVER_10,10,36,False,False,Both hold,9 to 34,10 to 36,15 to 24,10.1021/jp307746c (shift),10.1021/jp307746c (shift)
+AFF-0022,Apigenin,11,6.745916,HOLD_RANK_SHIFT_OVER_10,5,36,False,False,Both hold,4 to 34,5 to 36,10 to 21,10.1021/jp307746c (shift),10.1021/jp307746c (shift)
+AFF-0028,Apigenin 6-C-glucoside,47,1.805207,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,47 to 47,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0030,Naringenin,26,5.596021,HOLD_RANK_SHIFT_OVER_10,16,33,False,True,Only alternative,15 to 32,16 to 33,25 to 27,10.3390/antiox9050360 (shift),
+AFF-0031,Hesperetin,5,8.254649,RETAIN_STABLE_WITHIN_10,4,14,False,True,Both retain,3 to 13,4 to 14,4 to 5,,
+AFF-0035,Narirutin,20,6.07567,HOLD_RANK_SHIFT_OVER_10,14,41,False,False,Both hold,13 to 40,14 to 41,18 to 23,10.3390/antiox9050360 (shift),10.3390/antiox9050360 (shift)
+AFF-0036,Hesperidin,22,5.977953,RETAIN_STABLE_WITHIN_10,16,32,False,True,Both retain,13 to 30,16 to 32,19 to 25,,
+AFF-0038,Neohesperidin,43,3.576985,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,42 to 43,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0039,Cyanidin,27,5.488492,HOLD_RANK_SHIFT_OVER_10,14,37,False,False,Both hold,12 to 36,14 to 37,26 to 28,10.1016/j.foodchem.2008.08.013 (shift),10.1016/j.foodchem.2008.08.013 (shift)
+AFF-0040,Delphinidin,35,4.780754,HOLD_RANK_SHIFT_OVER_10,24,42,False,False,Both hold,23 to 40,24 to 42,35 to 36,10.1016/j.foodchem.2008.08.013 (shift),10.1016/j.foodchem.2008.08.013 (shift)
+AFF-0045,Cyanidin 3-O-glucoside,13,6.4719,HOLD_RANK_SHIFT_OVER_10,7,33,False,False,Both hold,7 to 33,7 to 33,10 to 14,10.1016/j.foodchem.2008.08.013 (shift),10.1016/j.foodchem.2008.08.013 (shift)
+AFF-0046,Delphinidin 3-O-glucoside,15,6.424197,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,12 to 16,"10.1016/j.foodchem.2008.08.013 (lost), 10.1155/2020/4150897 (shift)","10.1016/j.foodchem.2008.08.013 (lost), 10.1155/2020/4150897 (shift)"
+AFF-0048,Malvidin 3-O-glucoside,29,5.326476,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,28 to 30,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0050,Cyanidin 3-O-rutinoside,21,5.988659,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,17 to 23,10.1016/j.foodchem.2008.08.013 (lost),10.1016/j.foodchem.2008.08.013 (lost)
+AFF-0051,"Malvidin 3,5-diglucoside",34,4.813886,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,33 to 35,10.1155/2020/4150897 (lost),10.1155/2020/4150897 (lost)
+AFF-0052,Genistein,14,6.460616,RETAIN_STABLE_WITHIN_10,10,26,False,False,Only original,9 to 24,10 to 26,12 to 15,,10.1155/2020/4150897 (shift)
+AFF-0053,Daidzein,8,7.05732,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,8 to 9,"10.1021/jp307746c (lost), 10.1155/2020/4150897 (shift)","10.1021/jp307746c (lost), 10.1155/2020/4150897 (shift)"
+AFF-0060,Gallic acid,48,1.490091,RETAIN_STABLE_WITHIN_10,40,49,False,True,Both retain,40 to 49,40 to 49,48 to 48,,
+AFF-0061,Protocatechuic acid,6,7.339518,HOLD_RANK_SHIFT_OVER_10,3,19,False,False,Both hold,2 to 18,3 to 19,6 to 6,10.1155/2020/4150897 (shift),"10.1155/2020/4150897 (shift), 10.3390/antiox11091784 (shift)"
+AFF-0062,4-Hydroxybenzoic acid,46,2.771181,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,46 to 46,10.3390/foods11193131 (lost),10.3390/foods11193131 (lost)
+AFF-0063,Vanillic acid,41,3.962616,HOLD_RANK_SHIFT_OVER_10,27,45,False,False,Both hold,26 to 45,27 to 45,37 to 41,10.3390/foods11193131 (shift),10.3390/foods11193131 (shift)
+AFF-0064,Syringic acid,49,1.237557,RETAIN_STABLE_WITHIN_10,41,50,False,True,Both retain,41 to 50,41 to 50,49 to 49,,
+AFF-0065,Gentisic acid,25,5.667093,HOLD_RANK_SHIFT_OVER_10,5,39,False,False,Both hold,4 to 37,5 to 39,22 to 26,"10.3390/antiox11091784 (shift), 10.3390/foods11193131 (shift)","10.3390/antiox11091784 (shift), 10.3390/foods11193131 (shift)"
+AFF-0069,Caffeic acid,10,6.778661,HOLD_RANK_SHIFT_OVER_10,6,24,False,False,Both hold,6 to 22,6 to 24,9 to 11,10.1155/2020/4150897 (shift),10.1155/2020/4150897 (shift)
+AFF-0070,Ferulic acid,42,3.744927,HOLD_RANK_SHIFT_OVER_10,30,44,False,False,Both hold,27 to 43,30 to 44,42 to 43,10.3762/bjoc.11.151 (shift),10.3762/bjoc.11.151 (shift)
+AFF-0071,p-Coumaric acid,36,4.778971,RETAIN_STABLE_WITHIN_10,26,36,False,True,Both retain,26 to 36,26 to 36,34 to 36,,
+AFF-0072,Sinapic acid,32,4.866738,HOLD_RANK_SHIFT_OVER_10,8,41,False,False,Both hold,8 to 41,8 to 41,8 to 32,10.3390/polym13193262 (shift),10.3390/polym13193262 (shift)
+AFF-0076,Chlorogenic acid,37,4.562508,RETAIN_STABLE_WITHIN_10,24,41,False,False,Only original,33 to 43,24 to 41,37 to 40,,10.1021/jf010586o (shift)
+AFF-0084,Rosmarinic acid,1,14.615442,HOLD_RANK_SHIFT_OVER_10,1,51,True,False,Both hold,1 to 23,Lost,1 to 5,"10.1155/2020/4150897 (shift), 10.3390/antiox11091784 (shift)",10.3390/antiox11091784 (lost)
+AFF-0085,Ellagic acid,45,3.157656,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,45 to 45,10.1016/j.foodchem.2008.08.013 (lost),10.1016/j.foodchem.2008.08.013 (lost)
+AFF-0104,L-Ascorbic acid,50,0.794183,RETAIN_STABLE_WITHIN_10,42,50,False,True,Both retain,42 to 50,42 to 50,50 to 50,,
+AFF-0176,Zingerone,39,4.339285,HOLD_RANK_UNAVAILABLE_AFTER_DOI_DELETION,1,51,True,False,Both hold,Lost,Lost,37 to 39,10.3762/bjoc.11.151 (lost),10.3762/bjoc.11.151 (lost)
+NEW-GSH,Glutathione,51,0.534413,RETAIN_STABLE_WITHIN_10,43,51,False,True,Both retain,43 to 51,43 to 51,51 to 51,,

@@ -1,0 +1,15 @@
+pathway_code,pathway_name,pathway_class,n_compounds_all_recorded,compounds_all_recorded,n_compounds_solid,compounds_solid
+P1,NRF2-KEAP1/ARE antioxidant response,SIGNALING,4,Epicatechin; Naringenin; Daidzein; Caffeic Acid,3,Epicatechin; Daidzein; Caffeic Acid
+P2,NF-kB / TLR4 inflammatory signaling,SIGNALING,0,,0,
+P3,PI3K/AKT signaling,SIGNALING,1,Daidzein,1,Daidzein
+P4,MAPK stress signaling,SIGNALING,0,,0,
+P5,Ferroptosis regulation,SIGNALING,0,,0,
+P6,HIF1A hypoxia response,SIGNALING,0,,0,
+P7,PGC-1alpha mitochondrial biogenesis,SIGNALING,0,,0,
+P8,CFTR-dependent GSH transport/disposition,SIGNALING,0,,0,
+R1,Glutathione redox (GSH/GSSG/GCL/GPx),REDOX_PROCESS,4,Protocatechuic Acid; Glycitein; Anserine; Daidzin,1,Protocatechuic Acid
+R2,Lipid peroxidation defense,REDOX_PROCESS,7,Daidzein; Daidzin; Caffeic Acid; Ferulic Acid; Protocatechuic Acid; Carnosine; Glycitein,3,Daidzein; Caffeic Acid; Protocatechuic Acid
+R3,ROS/NO vascular redox balance,REDOX_PROCESS,1,Protocatechuic Acid,0,
+P9,AMPK signaling (energy/redox sensing),SIGNALING,1,Kaempferol,1,Kaempferol
+P10,FoxO signaling (stress resistance),SIGNALING,1,Glycitein,0,
+P11,Autophagy / mitophagy (organelle quality control),SIGNALING,2,Kaempferol; Naringenin,2,Kaempferol; Naringenin

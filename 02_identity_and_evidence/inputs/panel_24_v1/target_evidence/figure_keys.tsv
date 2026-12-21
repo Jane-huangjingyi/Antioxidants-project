@@ -1,0 +1,25 @@
+cid	ref	feature	process	effect	tag
+5280343	XO-Q-D	Xanthine oxidase	Bovine enzyme crystal	Bound ligand resolved	Structure
+5281672	DAF-MYR	DAF-16	Worm loss-of-function model	Less DCF suppression in mutant	Dependency
+5280863	M01	NRF2	AC16 cells, NRF2 silencing	Less protection from lipid oxidation	Dependency
+9064	GCL-CAT	NRF2 / GCL	Glutathione synthesis	Nuclear NRF2 and GCL increased	Readout
+72276	V02	NRF2	Mouse brain hemorrhage	Nuclear NRF2 up, carbonyls down	Readout
+72277	M05	Lipid oxidation	Mouse epidermal microsomes	Peroxidation decreased	Phenotype
+72281	SIRT-HT	SIRT7 / NRF2	Valve interstitial cells	SIRT7 and NRF2 response restored	Readout
+439246	M06	ER alpha	Thermal shift in 293T cells	ER alpha stabilized, ER beta did not	Engagement
+10621	HSPA-HD-F	HSPA1L / GPX4	UV injury in keratinocytes	Silencing weakened protection	Dependency
+5280961	GEN-ER-SPR	ER alpha	Recombinant receptor, SPR	Dose-dependent binding signal	Binding
+5281708	M08	SIRT3 / FOXO3	Lipid stress in HepG2 cells	FOXO3 loss weakened ROS control	Abstract
+5317750	V06	DAF-16	Worm locomotor aging	Knockdown removed mobility benefit	Abstract
+107971	M10	ALDH2	Endothelial inhibition model	Senescence markers increased	Adverse
+1794427	ENO-CGA	Enolase 1	Purified ENO1 and cells	Enzyme activity decreased	Binding
+637542	CTSB-PC-B-2026	Cathepsin B	Purified human enzyme, SPR	Bound enzyme and reduced activity	Binding
+689043	M11	KEAP1	Kelch domain co-crystal	Contacts at N532 and M550	Structure
+445858	M13	ACOD1	Wound repair models	Knockdown lost antioxidant effect	Abstract
+370	DUSP1-GA-2026-F	DUSP1	Renal mesangial cells	Knockdown weakened ROS control	Dependency
+10742	AR-SA-2012-E	Aldose reductase	Cell-free enzyme assay	NADPH consumption decreased	Activity
+72	V10	SOD / GPx	Mouse kidney, aging model	Enzyme activity up, MDA down	Readout
+124886	M17	CFTR	Oral GSH in mice	Genotype altered GSH distribution	Transport
+439224	M15	SIRT3 / SOD2	High glucose in renal cells	SOD2 activated, stress reduced	Abstract
+112072	M16	HO-1 / HSP70	High glucose in renal cells	Less carbonylation, SIRT1 unchanged	Readout
+54670067	GSTO-VC	GSTO1	Human enzyme co-crystal	Ascorbate in product site	Product

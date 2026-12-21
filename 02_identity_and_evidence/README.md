@@ -1,5 +1,13 @@
 # 02. Resolve identity and assess the available evidence
 
+## Panel 24 evidence
+
+The expansion [source records](inputs/panel_24_v1) separate [compound identity](inputs/panel_24_v1/compound_identity), [literature](inputs/panel_24_v1/literature), [target evidence](inputs/panel_24_v1/target_evidence) and [pair evidence](inputs/panel_24_v1/pair_evidence). The original 12-compound framework and earlier 11-compound molecular inventory remain fixed. See the [record-level assignments](inputs/panel_24_v1/target_evidence/studies.tsv) for the added compounds and glutathione.
+
+For the existing release, use the [offline build](../06_manuscript/README.md#panel-24-reproduction). For new retrievals, work in a separate version with its own cache and input paths. The [ordered scripts](code/09_panel_expansion) perform literature and structure discovery (01), targeted open text acquisition (02), U1–U20 searches (03) and standardization (04). The optional 01_1 script records separate aging and solubility leads. Check the experimental scope in the study file before running [05](code/09_panel_expansion/05_pathway_enrichment.py). This step resolves organism-specific gene roles and recalculates GO, KEGG and Reactome using the frozen reference files. [06](code/09_panel_expansion/06_target_database_search.py) uses the resolved roles for UniProt and searches the omics databases. Run [07](code/09_panel_expansion/07_resolve_target_identifiers.py) to check identifier concordance and integrity flags. A search match alone confers no mechanistic assignment.
+
+## Original workflow
+
 Use the [database audit](05_multidatabase_retrieval/Database_Coverage_Audit.md) for retrieval denominators and [machine screening](06_machine_screening/README.md) for the current deduplicated report links, evidence roles and full-text batches.
 
 Keep checked observations and versioned reference tables in [evidence provenance](inputs/provenance/results1_v1.0/README.md). Result tables are generated from these inputs and the current records. Keep new evidence and corrections in review intake until they are qualified for the intended analysis.

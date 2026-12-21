@@ -1,0 +1,821 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='1480.00pt' height='1480.00pt' viewBox='0 0 1480.00 1480.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwxNDgwLjAwfDAuMDB8MTQ4MC4wMA=='>
+    <rect x='0.00' y='0.00' width='1480.00' height='1480.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwxNDgwLjAwfDAuMDB8MTQ4MC4wMA==)'>
+<rect x='0.00' y='0.00' width='1480.00' height='1480.00' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='0.00' y='0.00' width='1480.00' height='107.00' style='stroke-width: 0.75; stroke: none; fill: #102F44;' />
+<text x='31.00' y='47.74' style='font-size: 30.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='578.56px' lengthAdjust='spacingAndGlyphs'>Dietary antioxidants across 20 pathways</text>
+<text x='32.00' y='84.73' style='font-size: 16.00px;fill: #C4E4E4; font-family: "Arial";' textLength='889.53px' lengthAdjust='spacingAndGlyphs'>Each row links a compound to one reported response. The matrix at right shows the strongest mapped evidence per pathway.</text>
+<text x='1450.00' y='41.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #C4E4E4; font-family: "Arial";' textLength='183.36px' lengthAdjust='spacingAndGlyphs'>01    /    EVIDENCE ATLAS</text>
+<text x='1450.00' y='83.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='196.73px' lengthAdjust='spacingAndGlyphs'>ORIGINAL 12   /   ADDED 12</text>
+<circle cx='37.00' cy='133.00' r='5.98' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='50.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='93.33px' lengthAdjust='spacingAndGlyphs'>Original panel</text>
+<circle cx='192.00' cy='133.00' r='5.98' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='205.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='83.97px' lengthAdjust='spacingAndGlyphs'>Added panel</text>
+<rect x='418.00' y='125.00' width='16.00' height='16.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<text x='441.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='70.73px' lengthAdjust='spacingAndGlyphs'>Functional</text>
+<rect x='585.00' y='125.00' width='16.00' height='16.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<text x='608.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='90.19px' lengthAdjust='spacingAndGlyphs'>Body readout</text>
+<rect x='752.00' y='125.00' width='16.00' height='16.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<text x='775.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='76.25px' lengthAdjust='spacingAndGlyphs'>Cell / assay</text>
+<rect x='919.00' y='125.00' width='16.00' height='16.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<text x='942.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='56.77px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<rect x='1086.00' y='125.00' width='16.00' height='16.00' style='stroke-width: 0.75; stroke: none; fill: #CD735B;' />
+<text x='1109.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='52.86px' lengthAdjust='spacingAndGlyphs'>On hold</text>
+<rect x='1253.00' y='125.00' width='16.00' height='16.00' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<text x='1276.00' y='138.01' style='font-size: 14.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='79.31px' lengthAdjust='spacingAndGlyphs'>Unassigned</text>
+<rect x='24.00' y='157.00' width='1432.00' height='41.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='38.00' y='182.01' style='font-size: 14.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='73.84px' lengthAdjust='spacingAndGlyphs'>Compound</text>
+<text x='239.00' y='182.01' style='font-size: 14.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='34.22px' lengthAdjust='spacingAndGlyphs'>Rank</text>
+<text x='303.00' y='182.01' style='font-size: 14.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='97.97px' lengthAdjust='spacingAndGlyphs'>Node / readout</text>
+<text x='487.00' y='182.01' style='font-size: 14.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='127.53px' lengthAdjust='spacingAndGlyphs'>Reported response</text>
+<text x='826.00' y='182.01' style='font-size: 14.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='74.69px' lengthAdjust='spacingAndGlyphs'>Source key</text>
+<text x='1008.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>1</text>
+<text x='1030.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='1053.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='1075.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>4</text>
+<text x='1098.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>5</text>
+<text x='1120.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>6</text>
+<text x='1143.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>7</text>
+<text x='1165.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>8</text>
+<text x='1188.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='7.23px' lengthAdjust='spacingAndGlyphs'>9</text>
+<text x='1210.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>10</text>
+<text x='1233.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='13.75px' lengthAdjust='spacingAndGlyphs'>11</text>
+<text x='1255.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>12</text>
+<text x='1278.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>13</text>
+<text x='1300.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>14</text>
+<text x='1323.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>15</text>
+<text x='1345.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>16</text>
+<text x='1368.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>17</text>
+<text x='1390.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>18</text>
+<text x='1413.00' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>19</text>
+<text x='1435.50' y='181.65' text-anchor='middle' style='font-size: 13.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='14.47px' lengthAdjust='spacingAndGlyphs'>20</text>
+<rect x='24.00' y='206.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='225.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='74.75px' lengthAdjust='spacingAndGlyphs'>Quercetin</text>
+<text x='255.00' y='225.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>2</text>
+<text x='303.00' y='225.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='127.53px' lengthAdjust='spacingAndGlyphs'>Xanthine oxidase</text>
+<text x='487.00' y='216.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='161.66px' lengthAdjust='spacingAndGlyphs'>Bound ligand resolved</text>
+<text x='487.00' y='234.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='135.11px' lengthAdjust='spacingAndGlyphs'>Bovine enzyme crystal</text>
+<text x='826.00' y='216.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='50.55px' lengthAdjust='spacingAndGlyphs'>XO-Q-D</text>
+<text x='826.00' y='234.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='52.75px' lengthAdjust='spacingAndGlyphs'>Structure</text>
+<rect x='999.00' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1008.00' cy='220.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='1021.50' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1044.00' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1066.50' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1098.00' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1156.50' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1188.00' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1269.00' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1291.50' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1323.00' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1336.50' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1368.00' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1404.00' y='210.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1435.50' cy='220.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='242.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='249.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='268.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='70.30px' lengthAdjust='spacingAndGlyphs'>Myricetin</text>
+<text x='255.00' y='268.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>33</text>
+<text x='303.00' y='268.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='54.25px' lengthAdjust='spacingAndGlyphs'>DAF-16</text>
+<text x='487.00' y='259.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='234.19px' lengthAdjust='spacingAndGlyphs'>Less DCF suppression in mutant</text>
+<text x='487.00' y='277.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='171.64px' lengthAdjust='spacingAndGlyphs'>Worm loss-of-function model</text>
+<text x='826.00' y='259.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='64.53px' lengthAdjust='spacingAndGlyphs'>DAF-MYR</text>
+<text x='826.00' y='277.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='73.03px' lengthAdjust='spacingAndGlyphs'>Dependency</text>
+<rect x='999.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1044.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1066.50' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1089.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<rect x='1111.50' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='263.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='263.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1179.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1210.50' cy='263.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1224.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1246.50' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1269.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1300.50' cy='263.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1336.50' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1359.00' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1381.50' y='253.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1413.00' cy='263.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='263.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='292.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='311.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='88.09px' lengthAdjust='spacingAndGlyphs'>Kaempferol</text>
+<text x='255.00' y='311.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>16</text>
+<text x='303.00' y='311.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='40.47px' lengthAdjust='spacingAndGlyphs'>NRF2</text>
+<text x='487.00' y='302.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='255.03px' lengthAdjust='spacingAndGlyphs'>Less protection from lipid oxidation</text>
+<text x='487.00' y='320.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='163.62px' lengthAdjust='spacingAndGlyphs'>AC16 cells, NRF2 silencing</text>
+<text x='826.00' y='302.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M01</text>
+<text x='826.00' y='320.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='73.03px' lengthAdjust='spacingAndGlyphs'>Dependency</text>
+<rect x='999.00' y='296.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1030.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1044.00' y='296.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<rect x='1066.50' y='296.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1098.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='296.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1143.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='296.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1345.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1381.50' y='296.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1413.00' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='306.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='328.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<polyline points='24.00,328.00 1456.00,328.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='335.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='354.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='67.62px' lengthAdjust='spacingAndGlyphs'>Catechin</text>
+<text x='255.00' y='354.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>3</text>
+<text x='303.00' y='354.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='86.12px' lengthAdjust='spacingAndGlyphs'>NRF2 / GCL</text>
+<text x='487.00' y='345.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='238.97px' lengthAdjust='spacingAndGlyphs'>Nuclear NRF2 and GCL increased</text>
+<text x='487.00' y='363.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='129.14px' lengthAdjust='spacingAndGlyphs'>Glutathione synthesis</text>
+<text x='826.00' y='345.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='61.94px' lengthAdjust='spacingAndGlyphs'>GCL-CAT</text>
+<text x='826.00' y='363.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='49.17px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<rect x='999.00' y='339.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1030.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1044.00' y='339.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1075.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1098.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='339.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='349.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='378.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='397.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='89.88px' lengthAdjust='spacingAndGlyphs'>Epicatechin</text>
+<text x='255.00' y='397.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>9</text>
+<text x='303.00' y='397.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='40.47px' lengthAdjust='spacingAndGlyphs'>NRF2</text>
+<text x='487.00' y='388.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='243.36px' lengthAdjust='spacingAndGlyphs'>Nuclear NRF2 up, carbonyls down</text>
+<text x='487.00' y='406.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='150.95px' lengthAdjust='spacingAndGlyphs'>Mouse brain hemorrhage</text>
+<text x='826.00' y='388.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='24.91px' lengthAdjust='spacingAndGlyphs'>V02</text>
+<text x='826.00' y='406.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='49.17px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<rect x='999.00' y='382.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='382.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1053.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='382.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1098.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1120.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1143.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1246.50' y='382.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1278.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='392.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='414.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='421.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='440.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='127.25px' lengthAdjust='spacingAndGlyphs'>Epigallocatechin</text>
+<text x='255.00' y='440.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>44</text>
+<text x='303.00' y='440.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='110.25px' lengthAdjust='spacingAndGlyphs'>Lipid oxidation</text>
+<text x='487.00' y='431.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='169.23px' lengthAdjust='spacingAndGlyphs'>Peroxidation decreased</text>
+<text x='487.00' y='449.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='180.17px' lengthAdjust='spacingAndGlyphs'>Mouse epidermal microsomes</text>
+<text x='826.00' y='431.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M05</text>
+<text x='826.00' y='449.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='62.19px' lengthAdjust='spacingAndGlyphs'>Phenotype</text>
+<circle cx='1008.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1030.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1053.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1075.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1098.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='425.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1143.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='435.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<polyline points='24.00,457.00 1456.00,457.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='464.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='483.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='82.77px' lengthAdjust='spacingAndGlyphs'>Hesperetin</text>
+<text x='255.00' y='483.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>5</text>
+<text x='303.00' y='483.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='97.34px' lengthAdjust='spacingAndGlyphs'>SIRT7 / NRF2</text>
+<text x='487.00' y='474.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='251.72px' lengthAdjust='spacingAndGlyphs'>SIRT7 and NRF2 response restored</text>
+<text x='487.00' y='492.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='124.34px' lengthAdjust='spacingAndGlyphs'>Valve interstitial cells</text>
+<text x='826.00' y='474.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='54.44px' lengthAdjust='spacingAndGlyphs'>SIRT-HT</text>
+<text x='826.00' y='492.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='49.17px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<rect x='999.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #CD735B;' />
+<rect x='1021.50' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1044.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1066.50' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #CD735B;' />
+<rect x='1089.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1111.50' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #CD735B;' />
+<circle cx='1143.00' cy='478.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='478.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1179.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1210.50' cy='478.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1224.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1246.50' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1269.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1300.50' cy='478.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1323.00' cy='478.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='1336.50' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1368.00' cy='478.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1381.50' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1404.00' y='468.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1435.50' cy='478.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='500.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='507.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='526.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='83.64px' lengthAdjust='spacingAndGlyphs'>Naringenin</text>
+<text x='255.00' y='526.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>26</text>
+<text x='303.00' y='526.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='66.34px' lengthAdjust='spacingAndGlyphs'>ER alpha</text>
+<text x='487.00' y='517.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='255.03px' lengthAdjust='spacingAndGlyphs'>ER alpha stabilized, ER beta did not</text>
+<text x='487.00' y='535.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='157.39px' lengthAdjust='spacingAndGlyphs'>Thermal shift in 293T cells</text>
+<text x='826.00' y='517.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M06</text>
+<text x='826.00' y='535.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='73.75px' lengthAdjust='spacingAndGlyphs'>Engagement</text>
+<rect x='999.00' y='511.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1030.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1053.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='511.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1098.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1120.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1143.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1381.50' y='511.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1390.50' cy='521.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<circle cx='1413.00' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='521.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='550.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='569.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='82.77px' lengthAdjust='spacingAndGlyphs'>Hesperidin</text>
+<text x='255.00' y='569.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>22</text>
+<text x='303.00' y='569.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='114.03px' lengthAdjust='spacingAndGlyphs'>HSPA1L / GPX4</text>
+<text x='487.00' y='560.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='220.05px' lengthAdjust='spacingAndGlyphs'>Silencing weakened protection</text>
+<text x='487.00' y='578.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='152.38px' lengthAdjust='spacingAndGlyphs'>UV injury in keratinocytes</text>
+<text x='826.00' y='560.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='75.95px' lengthAdjust='spacingAndGlyphs'>HSPA-HD-F</text>
+<text x='826.00' y='578.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='73.03px' lengthAdjust='spacingAndGlyphs'>Dependency</text>
+<rect x='999.00' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1044.00' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1066.50' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1098.00' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1201.50' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1233.00' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1269.00' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1291.50' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1314.00' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1345.50' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1359.00' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1390.50' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1404.00' y='554.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1435.50' cy='564.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='586.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<polyline points='24.00,586.00 1456.00,586.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='593.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='612.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='72.97px' lengthAdjust='spacingAndGlyphs'>Genistein</text>
+<text x='255.00' y='612.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>14</text>
+<text x='303.00' y='612.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='66.34px' lengthAdjust='spacingAndGlyphs'>ER alpha</text>
+<text x='487.00' y='603.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='223.30px' lengthAdjust='spacingAndGlyphs'>Dose-dependent binding signal</text>
+<text x='487.00' y='621.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='167.41px' lengthAdjust='spacingAndGlyphs'>Recombinant receptor, SPR</text>
+<text x='826.00' y='603.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='87.91px' lengthAdjust='spacingAndGlyphs'>GEN-ER-SPR</text>
+<text x='826.00' y='621.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='43.39px' lengthAdjust='spacingAndGlyphs'>Binding</text>
+<rect x='999.00' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1044.00' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1066.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1098.00' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1156.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1188.00' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1201.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1210.50' cy='607.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<circle cx='1233.00' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1269.00' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1300.50' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1336.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1368.00' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='607.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1404.00' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1426.50' y='597.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='24.00' y='636.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='655.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='65.84px' lengthAdjust='spacingAndGlyphs'>Daidzein</text>
+<text x='255.00' y='655.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>8</text>
+<text x='303.00' y='655.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='109.44px' lengthAdjust='spacingAndGlyphs'>SIRT3 / FOXO3</text>
+<text x='487.00' y='646.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='252.58px' lengthAdjust='spacingAndGlyphs'>FOXO3 loss weakened ROS control</text>
+<text x='487.00' y='664.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='159.89px' lengthAdjust='spacingAndGlyphs'>Lipid stress in HepG2 cells</text>
+<text x='826.00' y='646.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M08</text>
+<text x='826.00' y='664.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='47.69px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<rect x='999.00' y='640.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='640.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1053.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='640.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1098.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='640.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1201.50' y='640.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1233.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1336.50' y='640.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1368.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='650.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='672.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='679.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='698.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='67.64px' lengthAdjust='spacingAndGlyphs'>Glycitein</text>
+<polyline points='249.00,693.00 261.00,693.00 ' style='stroke-width: 1.50; stroke: #4A6578;' />
+<text x='303.00' y='698.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='54.25px' lengthAdjust='spacingAndGlyphs'>DAF-16</text>
+<text x='487.00' y='689.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='266.70px' lengthAdjust='spacingAndGlyphs'>Knockdown removed mobility benefit</text>
+<text x='487.00' y='707.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='135.62px' lengthAdjust='spacingAndGlyphs'>Worm locomotor aging</text>
+<text x='826.00' y='689.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='24.91px' lengthAdjust='spacingAndGlyphs'>V06</text>
+<text x='826.00' y='707.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='47.69px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<circle cx='1008.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1021.50' y='683.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1053.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='683.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1098.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='683.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1143.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1224.00' y='683.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1255.50' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1336.50' y='683.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1359.00' y='683.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1390.50' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='693.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='722.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='741.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='56.94px' lengthAdjust='spacingAndGlyphs'>Daidzin</text>
+<polyline points='249.00,736.00 261.00,736.00 ' style='stroke-width: 1.50; stroke: #4A6578;' />
+<text x='303.00' y='741.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='51.66px' lengthAdjust='spacingAndGlyphs'>ALDH2</text>
+<text x='487.00' y='732.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='223.52px' lengthAdjust='spacingAndGlyphs'>Senescence markers increased</text>
+<text x='487.00' y='750.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='164.47px' lengthAdjust='spacingAndGlyphs'>Endothelial inhibition model</text>
+<text x='826.00' y='732.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M10</text>
+<text x='826.00' y='750.65' style='font-size: 13.00px;fill: #A13C31; font-family: "Arial";' textLength='47.70px' lengthAdjust='spacingAndGlyphs'>Adverse</text>
+<circle cx='1008.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1021.50' y='726.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1044.00' y='726.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1075.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1098.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='726.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1143.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='736.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='758.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<polyline points='24.00,758.00 1456.00,758.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='765.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='784.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='131.98px' lengthAdjust='spacingAndGlyphs'>Chlorogenic Acid</text>
+<text x='255.00' y='784.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>37</text>
+<text x='303.00' y='784.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='72.41px' lengthAdjust='spacingAndGlyphs'>Enolase 1</text>
+<text x='487.00' y='775.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='190.97px' lengthAdjust='spacingAndGlyphs'>Enzyme activity decreased</text>
+<text x='487.00' y='793.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='143.38px' lengthAdjust='spacingAndGlyphs'>Purified ENO1 and cells</text>
+<text x='826.00' y='775.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='66.11px' lengthAdjust='spacingAndGlyphs'>ENO-CGA</text>
+<text x='826.00' y='793.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='43.39px' lengthAdjust='spacingAndGlyphs'>Binding</text>
+<rect x='999.00' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1008.00' cy='779.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='1021.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1044.00' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1066.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1075.50' cy='779.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='1089.00' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<rect x='1111.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='779.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1156.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1179.00' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1201.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1233.00' cy='779.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='779.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='779.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1291.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1323.00' cy='779.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1336.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1359.00' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1381.50' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1404.00' y='769.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1435.50' cy='779.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='808.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='827.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='125.47px' lengthAdjust='spacingAndGlyphs'>p-Coumaric acid</text>
+<text x='255.00' y='827.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>36</text>
+<text x='303.00' y='827.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='90.44px' lengthAdjust='spacingAndGlyphs'>Cathepsin B</text>
+<text x='487.00' y='818.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='255.89px' lengthAdjust='spacingAndGlyphs'>Bound enzyme and reduced activity</text>
+<text x='487.00' y='836.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='177.16px' lengthAdjust='spacingAndGlyphs'>Purified human enzyme, SPR</text>
+<text x='826.00' y='818.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='112.77px' lengthAdjust='spacingAndGlyphs'>CTSB-PC-B-2026</text>
+<text x='826.00' y='836.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='43.39px' lengthAdjust='spacingAndGlyphs'>Binding</text>
+<rect x='999.00' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1044.00' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1075.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1098.00' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1120.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1143.00' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1179.00' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1210.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1345.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1359.00' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1390.50' cy='822.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1404.00' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1426.50' y='812.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='24.00' y='844.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='851.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='870.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='91.95px' lengthAdjust='spacingAndGlyphs'>Caffeic Acid</text>
+<text x='255.00' y='870.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>10</text>
+<text x='303.00' y='870.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='51.69px' lengthAdjust='spacingAndGlyphs'>KEAP1</text>
+<text x='487.00' y='861.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='194.25px' lengthAdjust='spacingAndGlyphs'>Contacts at N532 and M550</text>
+<text x='487.00' y='879.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='143.38px' lengthAdjust='spacingAndGlyphs'>Kelch domain co-crystal</text>
+<text x='826.00' y='861.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='26.45px' lengthAdjust='spacingAndGlyphs'>M11</text>
+<text x='826.00' y='879.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='52.75px' lengthAdjust='spacingAndGlyphs'>Structure</text>
+<rect x='999.00' y='855.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='855.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1053.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1075.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1098.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='855.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1381.50' y='855.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1413.00' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='865.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='894.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='913.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='91.08px' lengthAdjust='spacingAndGlyphs'>Ferulic Acid</text>
+<text x='255.00' y='913.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>42</text>
+<text x='303.00' y='913.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='54.25px' lengthAdjust='spacingAndGlyphs'>ACOD1</text>
+<text x='487.00' y='904.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='244.19px' lengthAdjust='spacingAndGlyphs'>Knockdown lost antioxidant effect</text>
+<text x='487.00' y='922.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='128.14px' lengthAdjust='spacingAndGlyphs'>Wound repair models</text>
+<text x='826.00' y='904.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M13</text>
+<text x='826.00' y='922.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='47.69px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<rect x='999.00' y='898.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1021.50' y='898.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #CD735B;' />
+<circle cx='1053.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='898.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1098.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='898.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #CD735B;' />
+<circle cx='1143.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='908.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='930.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<polyline points='24.00,930.00 1456.00,930.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='937.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='956.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='82.19px' lengthAdjust='spacingAndGlyphs'>Gallic Acid</text>
+<text x='255.00' y='956.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>48</text>
+<text x='303.00' y='956.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='51.69px' lengthAdjust='spacingAndGlyphs'>DUSP1</text>
+<text x='487.00' y='947.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='252.52px' lengthAdjust='spacingAndGlyphs'>Knockdown weakened ROS control</text>
+<text x='487.00' y='965.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='131.39px' lengthAdjust='spacingAndGlyphs'>Renal mesangial cells</text>
+<text x='826.00' y='947.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='121.33px' lengthAdjust='spacingAndGlyphs'>DUSP1-GA-2026-F</text>
+<text x='826.00' y='965.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='73.03px' lengthAdjust='spacingAndGlyphs'>Dependency</text>
+<rect x='999.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1030.50' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1044.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1075.50' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1089.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1111.50' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1156.50' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1179.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1201.50' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1233.00' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1246.50' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1269.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1300.50' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1336.50' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1368.00' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1381.50' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1404.00' y='941.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1435.50' cy='951.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='980.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='999.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='101.75px' lengthAdjust='spacingAndGlyphs'>Syringic Acid</text>
+<text x='255.00' y='999.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>49</text>
+<text x='303.00' y='999.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='129.25px' lengthAdjust='spacingAndGlyphs'>Aldose reductase</text>
+<text x='487.00' y='990.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='230.02px' lengthAdjust='spacingAndGlyphs'>NADPH consumption decreased</text>
+<text x='487.00' y='1008.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='141.12px' lengthAdjust='spacingAndGlyphs'>Cell-free enzyme assay</text>
+<text x='826.00' y='990.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='94.11px' lengthAdjust='spacingAndGlyphs'>AR-SA-2012-E</text>
+<text x='826.00' y='1008.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='41.17px' lengthAdjust='spacingAndGlyphs'>Activity</text>
+<rect x='999.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1053.00' cy='994.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1098.00' cy='994.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='994.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1156.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<rect x='1179.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1210.50' cy='994.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1224.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1255.50' cy='994.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1269.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1300.50' cy='994.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1336.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1359.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1381.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1404.00' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1426.50' y='984.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='24.00' y='1016.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='1023.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='1042.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='154.23px' lengthAdjust='spacingAndGlyphs'>Protocatechuic Acid</text>
+<text x='255.00' y='1042.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>6</text>
+<text x='303.00' y='1042.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='77.56px' lengthAdjust='spacingAndGlyphs'>SOD / GPx</text>
+<text x='487.00' y='1033.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='220.31px' lengthAdjust='spacingAndGlyphs'>Enzyme activity up, MDA down</text>
+<text x='487.00' y='1051.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='163.45px' lengthAdjust='spacingAndGlyphs'>Mouse kidney, aging model</text>
+<text x='826.00' y='1033.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='24.91px' lengthAdjust='spacingAndGlyphs'>V10</text>
+<text x='826.00' y='1051.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='49.17px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<circle cx='1008.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1021.50' y='1027.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1053.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='1027.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1098.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='1027.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1381.50' y='1027.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1413.00' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='1037.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<polyline points='24.00,1059.00 1456.00,1059.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='1066.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='1085.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='88.95px' lengthAdjust='spacingAndGlyphs'>Glutathione</text>
+<text x='255.00' y='1085.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>51</text>
+<text x='303.00' y='1085.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='41.31px' lengthAdjust='spacingAndGlyphs'>CFTR</text>
+<text x='487.00' y='1076.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='245.88px' lengthAdjust='spacingAndGlyphs'>Genotype altered GSH distribution</text>
+<text x='487.00' y='1094.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='105.05px' lengthAdjust='spacingAndGlyphs'>Oral GSH in mice</text>
+<text x='826.00' y='1076.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M17</text>
+<text x='826.00' y='1094.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='55.16px' lengthAdjust='spacingAndGlyphs'>Transport</text>
+<rect x='999.00' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1030.50' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1044.00' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1053.00' cy='1080.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='1066.50' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1098.00' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1143.00' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1179.00' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1210.50' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1246.50' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1278.00' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1291.50' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #0B5860;' />
+<circle cx='1300.50' cy='1080.00' r='2.59' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<circle cx='1323.00' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1359.00' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1381.50' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1404.00' y='1070.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1435.50' cy='1080.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='1102.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<rect x='24.00' y='1109.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='1128.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='78.31px' lengthAdjust='spacingAndGlyphs'>Carnosine</text>
+<polyline points='249.00,1123.00 261.00,1123.00 ' style='stroke-width: 1.50; stroke: #4A6578;' />
+<text x='303.00' y='1128.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='99.09px' lengthAdjust='spacingAndGlyphs'>SIRT3 / SOD2</text>
+<text x='487.00' y='1119.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='225.14px' lengthAdjust='spacingAndGlyphs'>SOD2 activated, stress reduced</text>
+<text x='487.00' y='1137.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='156.92px' lengthAdjust='spacingAndGlyphs'>High glucose in renal cells</text>
+<text x='826.00' y='1119.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M15</text>
+<text x='826.00' y='1137.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='47.69px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<circle cx='1008.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1021.50' y='1113.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1053.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1066.50' y='1113.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1098.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1111.50' y='1113.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1143.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1233.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1255.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1314.00' y='1113.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1345.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1404.00' y='1113.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1435.50' cy='1123.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='1152.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='38.00' y='1171.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='68.53px' lengthAdjust='spacingAndGlyphs'>Anserine</text>
+<polyline points='249.00,1166.00 261.00,1166.00 ' style='stroke-width: 1.50; stroke: #4A6578;' />
+<text x='303.00' y='1171.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='99.09px' lengthAdjust='spacingAndGlyphs'>HO-1 / HSP70</text>
+<text x='487.00' y='1162.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='271.69px' lengthAdjust='spacingAndGlyphs'>Less carbonylation, SIRT1 unchanged</text>
+<text x='487.00' y='1180.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='156.92px' lengthAdjust='spacingAndGlyphs'>High glucose in renal cells</text>
+<text x='826.00' y='1162.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='27.22px' lengthAdjust='spacingAndGlyphs'>M16</text>
+<text x='826.00' y='1180.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='49.17px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<rect x='999.00' y='1156.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<rect x='1021.50' y='1156.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1044.00' y='1156.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<rect x='1066.50' y='1156.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1098.00' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1120.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1143.00' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1165.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1188.00' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1210.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1224.00' y='1156.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1255.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1278.00' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1300.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1359.00' y='1156.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #E7B461;' />
+<circle cx='1390.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1413.00' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1435.50' cy='1166.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='24.00' y='1188.00' width='1432.00' height='42.00' style='stroke-width: 0.75; stroke: none; fill: #F5F8F9;' />
+<polyline points='24.00,1188.00 1456.00,1188.00 ' style='stroke-width: 0.75; stroke: #D6E4E8;' />
+<rect x='24.00' y='1195.00' width='5.00' height='28.00' style='stroke-width: 0.75; stroke: none; fill: #006F65;' />
+<text x='38.00' y='1214.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='120.14px' lengthAdjust='spacingAndGlyphs'>L-Ascorbic acid</text>
+<text x='255.00' y='1214.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>50</text>
+<text x='303.00' y='1214.55' style='font-size: 15.50px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='52.28px' lengthAdjust='spacingAndGlyphs'>GSTO1</text>
+<text x='487.00' y='1205.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='180.88px' lengthAdjust='spacingAndGlyphs'>Ascorbate in product site</text>
+<text x='487.00' y='1223.83' style='font-size: 13.50px;fill: #4A6578; font-family: "Arial";' textLength='156.12px' lengthAdjust='spacingAndGlyphs'>Human enzyme co-crystal</text>
+<text x='826.00' y='1205.01' style='font-size: 14.00px; font-weight: bold;fill: #4A6578; font-family: "Arial";' textLength='63.53px' lengthAdjust='spacingAndGlyphs'>GSTO-VC</text>
+<text x='826.00' y='1223.65' style='font-size: 13.00px;fill: #4A6578; font-family: "Arial";' textLength='44.81px' lengthAdjust='spacingAndGlyphs'>Product</text>
+<rect x='999.00' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1021.50' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1053.00' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1075.50' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1089.00' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1111.50' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1134.00' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1156.50' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<circle cx='1188.00' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1201.50' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1224.00' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1246.50' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1269.00' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #7C74A7;' />
+<circle cx='1300.50' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1323.00' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1345.50' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1368.00' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<circle cx='1390.50' cy='1209.00' r='3.09' style='stroke-width: 0.75; stroke: none; fill: #DFE8EB;' />
+<rect x='1404.00' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='1426.50' y='1199.00' width='18.00' height='20.00' style='stroke-width: 0.75; stroke: none; fill: #56A99F;' />
+<rect x='24.00' y='1240.00' width='1432.00' height='155.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='40.00' y='1269.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U1</text>
+<text x='83.00' y='1269.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='81.67px' lengthAdjust='spacingAndGlyphs'>NRF2 / ARE</text>
+<text x='40.00' y='1304.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U2</text>
+<text x='83.00' y='1304.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='124.23px' lengthAdjust='spacingAndGlyphs'>ROS detoxification</text>
+<text x='40.00' y='1339.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U3</text>
+<text x='83.00' y='1339.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='95.86px' lengthAdjust='spacingAndGlyphs'>GSH recycling</text>
+<text x='40.00' y='1374.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U4</text>
+<text x='83.00' y='1374.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='106.72px' lengthAdjust='spacingAndGlyphs'>Oxidative stress</text>
+<text x='323.00' y='1269.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U5</text>
+<text x='366.00' y='1269.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='78.38px' lengthAdjust='spacingAndGlyphs'>Thioredoxin</text>
+<text x='323.00' y='1304.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U6</text>
+<text x='366.00' y='1304.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='95.91px' lengthAdjust='spacingAndGlyphs'>Lipid oxidation</text>
+<text x='323.00' y='1339.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U7</text>
+<text x='366.00' y='1339.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='67.55px' lengthAdjust='spacingAndGlyphs'>Ascorbate</text>
+<text x='323.00' y='1374.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U8</text>
+<text x='366.00' y='1374.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='93.92px' lengthAdjust='spacingAndGlyphs'>Vascular NOX</text>
+<text x='606.00' y='1269.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='17.89px' lengthAdjust='spacingAndGlyphs'>U9</text>
+<text x='649.00' y='1269.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='91.41px' lengthAdjust='spacingAndGlyphs'>NF-kB / TLR4</text>
+<text x='606.00' y='1304.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U10</text>
+<text x='649.00' y='1304.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='73.36px' lengthAdjust='spacingAndGlyphs'>PI3K / AKT</text>
+<text x='606.00' y='1339.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='24.91px' lengthAdjust='spacingAndGlyphs'>U11</text>
+<text x='649.00' y='1339.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='42.50px' lengthAdjust='spacingAndGlyphs'>MAPK</text>
+<text x='606.00' y='1374.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U12</text>
+<text x='649.00' y='1374.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='37.50px' lengthAdjust='spacingAndGlyphs'>HIF-1</text>
+<text x='889.00' y='1269.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U13</text>
+<text x='932.00' y='1269.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='86.72px' lengthAdjust='spacingAndGlyphs'>PGC-1 alpha</text>
+<text x='889.00' y='1304.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U14</text>
+<text x='932.00' y='1304.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='103.36px' lengthAdjust='spacingAndGlyphs'>CFTR transport</text>
+<text x='889.00' y='1339.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U15</text>
+<text x='932.00' y='1339.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='42.50px' lengthAdjust='spacingAndGlyphs'>AMPK</text>
+<text x='889.00' y='1374.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U16</text>
+<text x='932.00' y='1374.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='36.67px' lengthAdjust='spacingAndGlyphs'>FoxO</text>
+<text x='1172.00' y='1269.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U17</text>
+<text x='1215.00' y='1269.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='65.88px' lengthAdjust='spacingAndGlyphs'>Apoptosis</text>
+<text x='1172.00' y='1304.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U18</text>
+<text x='1215.00' y='1304.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='71.73px' lengthAdjust='spacingAndGlyphs'>Autophagy</text>
+<text x='1172.00' y='1339.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U19</text>
+<text x='1215.00' y='1339.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='48.34px' lengthAdjust='spacingAndGlyphs'>NLRP3</text>
+<text x='1172.00' y='1374.01' style='font-size: 14.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.67px' lengthAdjust='spacingAndGlyphs'>U20</text>
+<text x='1215.00' y='1374.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='65.02px' lengthAdjust='spacingAndGlyphs'>ER stress</text>
+<text x='31.00' y='1429.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='987.25px' lengthAdjust='spacingAndGlyphs'>Rank refers to the 51-compound ORAC-FL model. A dash indicates no estimate. Cell colour describes evidence scope, not effect direction.</text>
+<text x='31.00' y='1457.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='990.89px' lengthAdjust='spacingAndGlyphs'>Functional evidence refers to the tested endpoint. Source keys resolve to a DOI and study location in the workbook. An unassigned cell does not imply no effect.</text>
+</g>
+</g>
+</svg>

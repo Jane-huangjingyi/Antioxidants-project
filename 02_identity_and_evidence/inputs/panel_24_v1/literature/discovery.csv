@@ -1,0 +1,14 @@
+compound,cid,pubmed_ids,europepmc_hits,merged,chembl_activities,pubchem_rows,active,bindingdb_hits
+Kaempferol,5280863,62,43,64,736,3244,404,1
+Epicatechin,72276,19,8,19,364,1968,52,1
+Epigallocatechin,72277,101,36,103,237,281,24,1
+Naringenin,439246,22,17,24,387,1604,65,0
+Daidzein,5281708,9,9,11,388,3801,373,0
+Glycitein,5317750,1,0,1,18,20,1,1
+Daidzin,107971,6,5,6,85,140,14,0
+Caffeic Acid,689043,44,27,49,712,2603,121,1
+Ferulic Acid,445858,37,16,40,690,1510,38,0
+Protocatechuic Acid,72,11,6,12,237,1530,35,1
+Glutathione,124886,147,117,154,140,1016,21,0
+Carnosine,439224,14,7,14,109,268,4,0
+Anserine,112072,5,2,5,7,7,0,0

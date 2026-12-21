@@ -1,5 +1,13 @@
 # Article Package — single viewing entry (result/)
 
+## Current expansion for review
+
+[All 24 evidence workbook](table/evidence/panel_24_v1/All_24_Evidence.xlsx) · [Added 12 workbook](table/evidence/panel_24_v1/Added_12_Evidence.xlsx) · [Class selection](table/selection/panel_24_v1/Aqueous_Class_Panel.xlsx) · [Pathway atlas](figure/evidence/panel_24_v1/all_24/01_pathway_atlas.png) · [All figures](../README.md#panel-24-review) · [Methods and results](document/evidence/panel_24_v1/Methods_and_results.md) · [QC](../../07_quality_control/result/qc/panel_24_v1/QC.md)
+
+The extension keeps the original 12 and adds 12 for chemical coverage. The 24-compound panel has 121 eligible cells across 480 comparisons. Figure 1 and Tables 1–6 below remain the first-round manuscript package.
+
+## Original manuscript
+
 Everything needed to read the manuscript is here: main figures, main tables, and the Methods / Results / abstract text.
 Canonical/process outputs remain in the stage folders and in `figure/selection|evidence|supplementary`, `table/selection|evidence|...`.
 Paths are defined once in `config/paths.json`; the package is rebuilt by `00_project/code/aggregate_article_package.py`.

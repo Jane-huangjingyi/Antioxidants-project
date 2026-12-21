@@ -18,5 +18,20 @@
     "document_evidence": "06_manuscript/result/document/evidence",
     "qc": "07_quality_control/result/qc",
     "validation": "07_quality_control/result/validation"
+  },
+  "panel_24_v1": {
+    "evidence_code": "02_identity_and_evidence/code/09_panel_expansion",
+    "inputs": "02_identity_and_evidence/inputs/panel_24_v1",
+    "selection": "03_candidate_selection/13_aqueous_class_expansion",
+    "code": "06_manuscript/code/29_panel_expansion",
+    "tables": "06_manuscript/result/table/evidence/panel_24_v1",
+    "figures": "06_manuscript/result/figure/evidence/panel_24_v1",
+    "selection_tables": "06_manuscript/result/table/selection/panel_24_v1",
+    "selection_figures": "06_manuscript/result/figure/selection/panel_24_v1",
+    "model": "06_manuscript/result/model/selection/panel_24_v1",
+    "documents": "06_manuscript/result/document/evidence/panel_24_v1",
+    "qc": "07_quality_control/result/qc/panel_24_v1",
+    "cache": "download_raw/panel24_v1",
+    "class_cache": "download_raw/13_class_expansion"
   }
 }

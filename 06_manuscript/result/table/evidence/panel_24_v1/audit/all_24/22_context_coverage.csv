@@ -1,0 +1,73 @@
+compound,source,total,retrieved,status
+Kaempferol,geo,119,119,Query returned
+Kaempferol,array,0,0,Query returned
+Kaempferol,pride,,0,First page
+Epicatechin,geo,175,175,Query returned
+Epicatechin,array,1,1,Query returned
+Epicatechin,pride,,4,First page
+Epigallocatechin,geo,186,186,Query returned
+Epigallocatechin,array,8,8,Query returned
+Epigallocatechin,pride,,5,First page
+Naringenin,geo,148,148,Query returned
+Naringenin,array,4,4,Query returned
+Naringenin,pride,,5,First page
+Daidzein,geo,510,500,Capped
+Daidzein,array,7,7,Query returned
+Daidzein,pride,,2,First page
+Glycitein,geo,0,0,Query returned
+Glycitein,array,0,0,Query returned
+Glycitein,pride,,0,First page
+Daidzin,geo,8,8,Query returned
+Daidzin,array,0,0,Query returned
+Daidzin,pride,,1,First page
+Caffeic Acid,geo,16,16,Query returned
+Caffeic Acid,array,8,8,Query returned
+Caffeic Acid,pride,,3,First page
+Ferulic Acid,geo,61,61,Query returned
+Ferulic Acid,array,11,11,Query returned
+Ferulic Acid,pride,,4,First page
+Protocatechuic Acid,geo,5,5,Query returned
+Protocatechuic Acid,array,1,1,Query returned
+Protocatechuic Acid,pride,,2,First page
+Glutathione,geo,81,81,Query returned
+Glutathione,array,179,100,Capped
+Glutathione,pride,,5,First page
+Carnosine,geo,76,76,Query returned
+Carnosine,array,2,2,Query returned
+Carnosine,pride,,4,First page
+Anserine,geo,0,0,Query returned
+Anserine,array,0,0,Query returned
+Anserine,pride,,1,First page
+Quercetin,geo,,1099,Legacy snapshot
+Quercetin,array,,39,Legacy snapshot
+Quercetin,pride,,14,Legacy snapshot
+Catechin,geo,,213,Legacy snapshot
+Catechin,array,,3,Legacy snapshot
+Catechin,pride,,9,Legacy snapshot
+Hesperetin,geo,,67,Legacy snapshot
+Hesperetin,array,,0,Legacy snapshot
+Hesperetin,pride,,1,Legacy snapshot
+Genistein,geo,,9195,Legacy snapshot
+Genistein,array,,68,Legacy snapshot
+Genistein,pride,,6,Legacy snapshot
+Hesperidin,geo,,11,Legacy snapshot
+Hesperidin,array,,1,Legacy snapshot
+Hesperidin,pride,,0,Legacy snapshot
+Myricetin,geo,,150,Legacy snapshot
+Myricetin,array,,1,Legacy snapshot
+Myricetin,pride,,0,Legacy snapshot
+p-Coumaric acid,geo,,2,Legacy snapshot
+p-Coumaric acid,array,,5,Legacy snapshot
+p-Coumaric acid,pride,,1,Legacy snapshot
+Chlorogenic Acid,geo,,98,Legacy snapshot
+Chlorogenic Acid,array,,4,Legacy snapshot
+Chlorogenic Acid,pride,,5,Legacy snapshot
+Gallic Acid,geo,,92,Legacy snapshot
+Gallic Acid,array,,9,Legacy snapshot
+Gallic Acid,pride,,2,Legacy snapshot
+Syringic Acid,geo,,0,Legacy snapshot
+Syringic Acid,array,,0,Legacy snapshot
+Syringic Acid,pride,,1,Legacy snapshot
+L-Ascorbic acid,geo,,10000,Legacy snapshot
+L-Ascorbic acid,array,,67,Legacy snapshot
+L-Ascorbic acid,pride,,21,Legacy snapshot

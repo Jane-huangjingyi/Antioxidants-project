@@ -1,0 +1,25 @@
+a,b,assay,dose,unit,observed,printed,check,printed_pct,status,DOI,locator,single1,single2
+Protocatechuic Acid,Gallic Acid,FRAP,100,uM Fe2+,349 ± 7,388,388.0,-10.0,Below reference,10.3390/antiox11091784,Table 3 / P + G,282.0,494.0
+Protocatechuic Acid,Gallic Acid,FRAP,500,uM Fe2+,2181 ± 16,1746,1746.0,25.0,Above reference,10.3390/antiox11091784,Table 3 / P + G,1014.0,2478.0
+Protocatechuic Acid,Gallic Acid,FRAP,1000,uM Fe2+,3623 ± 7,3687,3687.0,-1.7,Within 5%,10.3390/antiox11091784,Table 3 / P + G,2341.0,5033.0
+Protocatechuic Acid,Syringic Acid,FRAP,100,uM Fe2+,274 ± 5,263,263.5,4.0,Within 5%,10.3390/antiox11091784,Table 3 / P + Sy,282.0,245.0
+Protocatechuic Acid,Syringic Acid,FRAP,500,uM Fe2+,1280 ± 19,1264,1264.0,1.3,Within 5%,10.3390/antiox11091784,Table 3 / P + Sy,1014.0,1514.0
+Protocatechuic Acid,Syringic Acid,FRAP,1000,uM Fe2+,2705 ± 10,2774,2774.0,-2.5,Within 5%,10.3390/antiox11091784,Table 3 / P + Sy,2341.0,3207.0
+Gallic Acid,Syringic Acid,FRAP,100,uM Fe2+,275 ± 2,370,369.5,-26.0,Below reference,10.3390/antiox11091784,Table 3 / G + Sy,494.0,245.0
+Gallic Acid,Syringic Acid,FRAP,500,uM Fe2+,1814 ± 36,1996,1996.0,-9.1,Below reference,10.3390/antiox11091784,Table 3 / G + Sy,2478.0,1514.0
+Gallic Acid,Syringic Acid,FRAP,1000,uM Fe2+,3599 ± 12,4120,4120.0,-13.0,Below reference,10.3390/antiox11091784,Table 3 / G + Sy,5033.0,3207.0
+p-Coumaric acid,Caffeic Acid,FRAP,100,uM Fe2+,161 ± 10,250,249.95,-36.0,Below reference,10.3390/antiox11091784,Table 4 / pC + C,23.9,476.0
+p-Coumaric acid,Caffeic Acid,FRAP,500,uM Fe2+,779 ± 18,691,691.4,13.0,Above reference,10.3390/antiox11091784,Table 4 / pC + C,61.8,1321.0
+p-Coumaric acid,Caffeic Acid,FRAP,1000,uM Fe2+,1479 ± 42,1119,1119.0,32.0,Above reference,10.3390/antiox11091784,Table 4 / pC + C,113.0,2125.0
+p-Coumaric acid,Ferulic Acid,FRAP,100,uM Fe2+,95 ± 2,142,141.95,-33.0,Below reference,10.3390/antiox11091784,Table 4 / pC + F,23.9,260.0
+p-Coumaric acid,Ferulic Acid,FRAP,500,uM Fe2+,537 ± 31,4474,473.4,-88.0,Hold arithmetic,10.3390/antiox11091784,Table 4 / pC + F,61.8,885.0
+p-Coumaric acid,Ferulic Acid,FRAP,1000,uM Fe2+,1046 ± 9,909,909.5,15.0,Above reference,10.3390/antiox11091784,Table 4 / pC + F,113.0,1706.0
+Caffeic Acid,Ferulic Acid,FRAP,100,uM Fe2+,314 ± 2,368,368.0,-15.0,Below reference,10.3390/antiox11091784,Table 4 / C + F,476.0,260.0
+Caffeic Acid,Ferulic Acid,FRAP,500,uM Fe2+,1227 ± 28,5103,1103.0,-76.0,Hold arithmetic,10.3390/antiox11091784,Table 4 / C + F,1321.0,885.0
+Caffeic Acid,Ferulic Acid,FRAP,1000,uM Fe2+,2049 ± 28,1915,1915.5,7.0,Above reference,10.3390/antiox11091784,Table 4 / C + F,2125.0,1706.0
+Protocatechuic Acid,Gallic Acid,ORAC,5,uM TE,55 ± 2,43,42.5,28.0,Above reference,10.3390/antiox11091784,Table 5 / P + G,57.0,28.0
+Protocatechuic Acid,Syringic Acid,ORAC,5,uM TE,51 ± 0.1,49,48.5,4.1,Within 5%,10.3390/antiox11091784,Table 5 / P + Sy,57.0,40.0
+Gallic Acid,Syringic Acid,ORAC,5,uM TE,26 ± 6,34,34.0,-24.0,Below reference,10.3390/antiox11091784,Table 5 / G + Sy,28.0,40.0
+p-Coumaric acid,Caffeic Acid,ORAC,5,uM TE,52 ± 2,46,46.5,13.0,Above reference,10.3390/antiox11091784,Table 6 / pC + C,33.0,60.0
+p-Coumaric acid,Ferulic Acid,ORAC,5,uM TE,160 ± 4,39,39.0,311.0,Above reference,10.3390/antiox11091784,Table 6 / pC + F,33.0,45.0
+Caffeic Acid,Ferulic Acid,ORAC,5,uM TE,59 ± 3,49,52.5,21.0,Hold arithmetic,10.3390/antiox11091784,Table 6 / C + F,60.0,45.0

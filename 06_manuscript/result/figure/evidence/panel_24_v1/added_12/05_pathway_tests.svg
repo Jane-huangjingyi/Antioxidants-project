@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='1260.00pt' height='702.00pt' viewBox='0 0 1260.00 702.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwxMjYwLjAwfDAuMDB8NzAyLjAw'>
+    <rect x='0.00' y='0.00' width='1260.00' height='702.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwxMjYwLjAwfDAuMDB8NzAyLjAw)'>
+<rect x='0.00' y='0.00' width='1260.00' height='702.00' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='0.00' y='-0.00000000000014' width='1260.00' height='107.00' style='stroke-width: 0.75; stroke: none; fill: #102F44;' />
+<text x='31.00' y='47.74' style='font-size: 30.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='585.22px' lengthAdjust='spacingAndGlyphs'>Pathway enrichment and evidence scope</text>
+<text x='32.00' y='84.73' style='font-size: 16.00px;fill: #C4E4E4; font-family: "Arial";' textLength='824.27px' lengthAdjust='spacingAndGlyphs'>Species-specific tests use annotated backgrounds. Displayed counts require at least two hits and BH q at most 0.05.</text>
+<text x='1230.00' y='41.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #C4E4E4; font-family: "Arial";' textLength='162.02px' lengthAdjust='spacingAndGlyphs'>05    /    GO AND KEGG</text>
+<text x='1230.00' y='83.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='74.17px' lengthAdjust='spacingAndGlyphs'>ADDED 12</text>
+<rect x='24.00' y='132.00' width='1212.00' height='44.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='38.00' y='159.73' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='97.91px' lengthAdjust='spacingAndGlyphs'>Evidence set</text>
+<text x='340.00' y='159.73' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='74.75px' lengthAdjust='spacingAndGlyphs'>Organism</text>
+<text x='556.00' y='159.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='48.95px' lengthAdjust='spacingAndGlyphs'>Genes</text>
+<text x='695.00' y='159.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='51.59px' lengthAdjust='spacingAndGlyphs'>GO BP</text>
+<text x='811.00' y='159.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='52.47px' lengthAdjust='spacingAndGlyphs'>GO MF</text>
+<text x='927.00' y='159.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='52.48px' lengthAdjust='spacingAndGlyphs'>GO CC</text>
+<text x='1043.00' y='159.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='47.14px' lengthAdjust='spacingAndGlyphs'>KEGG</text>
+<text x='1159.00' y='159.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='76.53px' lengthAdjust='spacingAndGlyphs'>Reactome</text>
+<text x='38.00' y='211.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='183.33px' lengthAdjust='spacingAndGlyphs'>Added 12 dependencies</text>
+<text x='340.00' y='211.73' style='font-size: 16.00px;fill: #193449; font-family: "Arial";' textLength='102.34px' lengthAdjust='spacingAndGlyphs'>Homo sapiens</text>
+<text x='556.00' y='211.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>1</text>
+<rect x='644.00' y='188.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='695.00' y='211.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='760.00' y='188.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='811.00' y='211.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='876.00' y='188.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='927.00' y='211.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='992.00' y='188.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1043.00' y='211.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='1108.00' y='188.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1159.00' y='211.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<text x='38.00' y='257.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='203.80px' lengthAdjust='spacingAndGlyphs'>Added 12 measured nodes</text>
+<text x='340.00' y='257.73' style='font-size: 16.00px;fill: #193449; font-family: "Arial";' textLength='102.34px' lengthAdjust='spacingAndGlyphs'>Homo sapiens</text>
+<text x='556.00' y='257.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='17.81px' lengthAdjust='spacingAndGlyphs'>12</text>
+<rect x='644.00' y='234.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='695.00' y='257.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='16.69px' lengthAdjust='spacingAndGlyphs'>64</text>
+<rect x='760.00' y='234.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='811.00' y='257.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>5</text>
+<rect x='876.00' y='234.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='927.00' y='257.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>5</text>
+<rect x='992.00' y='234.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='1043.00' y='257.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='16.69px' lengthAdjust='spacingAndGlyphs'>37</text>
+<rect x='1108.00' y='234.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='1159.00' y='257.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='16.69px' lengthAdjust='spacingAndGlyphs'>25</text>
+<text x='38.00' y='303.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='183.33px' lengthAdjust='spacingAndGlyphs'>Added 12 dependencies</text>
+<text x='340.00' y='303.73' style='font-size: 16.00px;fill: #193449; font-family: "Arial";' textLength='102.30px' lengthAdjust='spacingAndGlyphs'>Mus musculus</text>
+<text x='556.00' y='303.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>0</text>
+<rect x='644.00' y='280.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='695.00' y='303.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='760.00' y='280.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='811.00' y='303.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='876.00' y='280.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='927.00' y='303.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='992.00' y='280.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1043.00' y='303.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='1108.00' y='280.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1159.00' y='303.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='20.86px' lengthAdjust='spacingAndGlyphs'>n/a</text>
+<text x='38.00' y='349.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='203.80px' lengthAdjust='spacingAndGlyphs'>Added 12 measured nodes</text>
+<text x='340.00' y='349.73' style='font-size: 16.00px;fill: #193449; font-family: "Arial";' textLength='102.30px' lengthAdjust='spacingAndGlyphs'>Mus musculus</text>
+<text x='556.00' y='349.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='16.94px' lengthAdjust='spacingAndGlyphs'>11</text>
+<rect x='644.00' y='326.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='695.00' y='349.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='25.03px' lengthAdjust='spacingAndGlyphs'>229</text>
+<rect x='760.00' y='326.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='811.00' y='349.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>5</text>
+<rect x='876.00' y='326.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='927.00' y='349.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>0</text>
+<rect x='992.00' y='326.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='1043.00' y='349.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>4</text>
+<rect x='1108.00' y='326.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1159.00' y='349.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='20.86px' lengthAdjust='spacingAndGlyphs'>n/a</text>
+<text x='38.00' y='395.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='183.33px' lengthAdjust='spacingAndGlyphs'>Added 12 dependencies</text>
+<text x='340.00' y='395.73' style='font-size: 16.00px;fill: #193449; font-family: "Arial";' textLength='128.16px' lengthAdjust='spacingAndGlyphs'>Rattus norvegicus</text>
+<text x='556.00' y='395.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>0</text>
+<rect x='644.00' y='372.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='695.00' y='395.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='760.00' y='372.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='811.00' y='395.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='876.00' y='372.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='927.00' y='395.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='992.00' y='372.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1043.00' y='395.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='45.03px' lengthAdjust='spacingAndGlyphs'>sparse</text>
+<rect x='1108.00' y='372.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1159.00' y='395.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='20.86px' lengthAdjust='spacingAndGlyphs'>n/a</text>
+<text x='38.00' y='441.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='203.80px' lengthAdjust='spacingAndGlyphs'>Added 12 measured nodes</text>
+<text x='340.00' y='441.73' style='font-size: 16.00px;fill: #193449; font-family: "Arial";' textLength='128.16px' lengthAdjust='spacingAndGlyphs'>Rattus norvegicus</text>
+<text x='556.00' y='441.73' text-anchor='middle' style='font-size: 16.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='8.91px' lengthAdjust='spacingAndGlyphs'>8</text>
+<rect x='644.00' y='418.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='695.00' y='441.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>9</text>
+<rect x='760.00' y='418.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='811.00' y='441.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>0</text>
+<rect x='876.00' y='418.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='927.00' y='441.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>0</text>
+<rect x='992.00' y='418.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #305F9D;' />
+<text x='1043.00' y='441.37' text-anchor='middle' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='8.34px' lengthAdjust='spacingAndGlyphs'>2</text>
+<rect x='1108.00' y='418.00' width='102.00' height='36.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='1159.00' y='441.37' text-anchor='middle' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='20.86px' lengthAdjust='spacingAndGlyphs'>n/a</text>
+<text x='33.00' y='483.37' style='font-size: 15.00px;fill: #4A6578; font-family: "Arial";' textLength='657.81px' lengthAdjust='spacingAndGlyphs'>Sparse sets have too few annotated genes to test. Reactome was evaluated for human genes only.</text>
+<rect x='24.00' y='508.00' width='1212.00' height='166.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='44.00' y='553.80' style='font-size: 19.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='366.34px' lengthAdjust='spacingAndGlyphs'>One human dependency in the additions</text>
+<text x='44.00' y='591.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='896.23px' lengthAdjust='spacingAndGlyphs'>Kaempferol protection in AC16 cells weakened after NFE2L2 knockdown (M01). This set cannot support a stand-alone enrichment test.</text>
+<text x='44.00' y='632.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='838.16px' lengthAdjust='spacingAndGlyphs'>The measured-node analysis also includes expression changes and abstract leads. It serves as a separate hypothesis screen.</text>
+</g>
+</g>
+</svg>

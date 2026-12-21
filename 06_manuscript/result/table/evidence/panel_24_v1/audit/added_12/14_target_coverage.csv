@@ -1,0 +1,13 @@
+compound,cid,route,pubmed_ids,europepmc_hits,merged,chembl_activities,pubchem_rows,active,bindingdb_hits,claims,primary_dois,gene_roles,strict_dependencies,solid_U,pair_contexts
+Kaempferol,5280863,Refresh,62,43,64,736,3244,404,1,6,6,11,1,2,0
+Epicatechin,72276,Refresh,19,8,19,364,1968,52,1,2,2,5,0,3,0
+Epigallocatechin,72277,Refresh,101,36,103,237,281,24,1,2,2,0,0,0,0
+Naringenin,439246,Refresh,22,17,24,387,1604,65,0,3,2,4,0,1,0
+Daidzein,5281708,Refresh,9,9,11,388,3801,373,0,2,2,7,0,5,0
+Glycitein,5317750,Refresh,1,0,1,18,20,1,1,4,4,4,0,0,0
+Daidzin,107971,Refresh,6,5,6,85,140,14,0,3,3,2,0,0,0
+Caffeic Acid,689043,Refresh,44,27,49,712,2603,121,1,3,1,7,0,3,1
+Ferulic Acid,445858,Refresh,37,16,40,690,1510,38,0,2,2,1,0,0,1
+Protocatechuic Acid,72,Refresh,11,6,12,237,1530,35,1,3,3,2,0,2,0
+Carnosine,439224,Refresh,14,7,14,109,268,4,0,2,2,3,0,0,1
+Anserine,112072,Refresh,5,2,5,7,7,0,0,4,3,2,0,0,1

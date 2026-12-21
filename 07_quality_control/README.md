@@ -1,5 +1,11 @@
 # 07. Scientific and reproducibility checks
 
+## Panel 24 checks
+
+[Class validator](code/03_validate_class_panel.py) checks the reference hashes, ranking, original class workbook and figure. [Evidence validator](code/04_validate_panel_24.py) checks the two cohort views, DOI and Gene ID joins, eligibility counts, all pairs, editable figures, workbook packages and local links. Open the [QC results](result/qc/panel_24_v1/QC.md) or follow the [reproduction commands](../06_manuscript/README.md#panel-24-reproduction). The [omission tests](result/qc/panel_24_v1/audit/omissions.csv) list sensitivity to individual reports and genes.
+
+## Original workflow
+
 `python run_pipeline.py` checks the rebuilt workflow. `python 07_quality_control/code/02_validate_workflow.py` checks the existing scientific snapshot. Registered source hashes are defined in `02_identity_and_evidence/source_manifest.json`; optional local corpora are distinguished from required bundled sources.
 
 Checks cover the 191 literal seed identities, 157-framework coverage, reference formulas, candidate/source joins, selection gates, cutoff ties, all ten frozen assets and editable SVG structure. Algorithm tests use synthetic in-memory traces. Read [QC status](workflow_qc.json) and [workflow checks](Workflow_QC.md) for the outputs. Reconcile failed checks at the owning step before release. The [root results page](../Latest_Results.md) links current products after verification.

@@ -1,0 +1,270 @@
+compound,evidence_id,symbol,tax_id,gene_id,role,scope,grade,doi,locator
+Quercetin,XO-Q-D,XDH,9913,280960,assay,D,D,10.1021/np500320g,3NVY ligand QUE; structure and interaction figures
+Quercetin,XO-Q-E,XDH,,,unresolved,E,E,10.1016/j.ijbiomac.2018.01.190,Kinetics and enzyme-generated superoxide results
+Hesperetin,XO-HT,XDH,9913,280960,assay,B,B,10.1016/j.ijbiomac.2025.141429,Enzyme kinetics and multispectral results
+Genistein,XO-GEN,XDH,9913,280960,assay,B,B,10.1016/j.jphotobiol.2015.10.022,Original kinetics and spectroscopy; comparison activity table
+Myricetin,XO-MYR,XDH,9913,280960,assay,B,B,10.1039/C8RA09926J,Figure 1 and XO activity results
+Chlorogenic Acid,XO-CGA,XDH,,,unresolved,E,E,10.1055/s-0029-1185521,Kinetic comparison with caffeic acid and CAPE
+Gallic Acid,XO-GA,XDH,9913,280960,assay,E,E,10.3390/foods14193404,Methods 2.3–2.4; Figure 1C
+p-Coumaric acid,XO-PC,XDH,9913,280960,assay,E,E,10.3390/foods14193404,Methods 2.3–2.4; Figure 1B
+Quercetin,TRXR-Q,TXNRD1,,,unresolved,E,E,10.1158/0008-5472.CAN-05-3310,Enzyme activity and flavonol inhibition results
+Myricetin,TRXR-MYR,TXNRD1,,,unresolved,E,E,10.1158/0008-5472.CAN-05-3310,Sec498 mutant and thioredoxin reductase inhibition experiments
+Quercetin,NRF-Q,Nfe2l2,10090,18024,endpoint_context,F,F,10.1038/s41401-018-0024-8,Figure 7c–h (redox readouts); Figure 8a–c (genetic dependence of injury endpoints)
+Quercetin,NRF-Q,Gclc,10090,14629,readout,F,F,10.1038/s41401-018-0024-8,Figure 7c–h (redox readouts); Figure 8a–c (genetic dependence of injury endpoints)
+Quercetin,NRF-Q,Gclm,10090,14630,readout,F,F,10.1038/s41401-018-0024-8,Figure 7c–h (redox readouts); Figure 8a–c (genetic dependence of injury endpoints)
+Chlorogenic Acid,NRF-CGA,NFE2L2,9606,4780,redox_dependency,F,F,10.1177/0300060520985363,"Figs. 1–3 (human cells), 4a–f (aortic ROS and NO), 5a–d (relaxation)"
+Chlorogenic Acid,NRF-CGA,CYBA,9606,1535,readout,F,F,10.1177/0300060520985363,"Figs. 1–3 (human cells), 4a–f (aortic ROS and NO), 5a–d (relaxation)"
+Chlorogenic Acid,NRF-CGA,NCF1,9606,653361,readout,F,F,10.1177/0300060520985363,"Figs. 1–3 (human cells), 4a–f (aortic ROS and NO), 5a–d (relaxation)"
+Chlorogenic Acid,NRF-CGA,NCF2,9606,4688,readout,F,F,10.1177/0300060520985363,"Figs. 1–3 (human cells), 4a–f (aortic ROS and NO), 5a–d (relaxation)"
+Chlorogenic Acid,NRF-CGA,Nfe2l2,10090,18024,redox_dependency,F,F,10.1177/0300060520985363,"Figs. 1–3 (human cells), 4a–f (aortic ROS and NO), 5a–d (relaxation)"
+Genistein,NRF-GEN,NFE2L2,9606,4780,endpoint_context,F,F,10.1017/S0007114512001110,"Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection."
+p-Coumaric acid,BACH-PC,Bach1,10090,12013,redox_dependency,F,F,10.1038/s41401-025-01510-0,Figures 2–3 and pathway perturbation results
+p-Coumaric acid,BACH-PC,Nox4,10090,50490,pathway_mediator,F,F,10.1038/s41401-025-01510-0,Figures 2–3 and pathway perturbation results
+Hesperidin,HSPA-HD-B,HSPA1L,9606,3305,lysate_engagement,B,B,10.3390/antiox15040484,Methods 2.25; Figure 8A; HSPA1L abundance in Figure 8C
+Hesperidin,HSPA-HD-F,HSPA1L,9606,3305,redox_dependency,F,F,10.3390/antiox15040484,Figure 8D–I; Methods reagent listing
+Hesperidin,HSPA-HD-F,GPX4,9606,2879,pathway_mediator,F,F,10.3390/antiox15040484,Figure 8D–I; Methods reagent listing
+L-Ascorbic acid,GSTO-VC,GSTO1,9606,9446,ligand_product,D,D,10.1016/j.jmb.2012.04.014,PDB 3VLN; product complex structure
+L-Ascorbic acid,PPO-VC,PPO,,,reference_reaction,E,E,10.1042/bj0980567,Chlorogenic acid oxidation and preformed quinone experiments
+Syringic Acid,LPO-SA,LPO,9913,280844,assay_limited,E,E,10.3109/14756366.2014.949254,Kinetic table; LPO activity assay
+Catechin,KEAP1-CAT,Keap1,10116,117519,cell_engagement,C,C,10.3389/fphar.2024.1450211,"Figs. 4, 8–9 and 10B–C. Fig. 10A is docking only."
+Catechin,GCL-CAT,GCL,,,unresolved,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,HMOX1,9606,3162,endpoint_context,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Hesperetin,SIRT-HT,SIRT7,9606,51547,redox_dependency,F,F,10.3390/antiox11112093,"Figures 6D, 7A and 8A–C"
+Hesperetin,SIRT-HT,NFE2L2,9606,4780,readout,F,F,10.3390/antiox11112093,"Figures 6D, 7A and 8A–C"
+Hesperetin,SIRT-HT,HMOX1,9606,3162,readout,F,F,10.3390/antiox11112093,"Figures 6D, 7A and 8A–C"
+Hesperetin,SIRT-HT,NQO1,9606,1728,readout,F,F,10.3390/antiox11112093,"Figures 6D, 7A and 8A–C"
+Gallic Acid,NRF-GA,Nfe2l2,10090,18024,redox_dependency,F,F,10.3389/fimmu.2020.580593,"Figure 4A–B, 4F and Figure 5"
+p-Coumaric acid,TNK-PC,Tnk2,10090,51789,redox_dependency,F,F,10.1038/s41401-025-01510-0,Figure 6e–k
+p-Coumaric acid,TNK-PC,AKT,10090,,unresolved,F,F,10.1038/s41401-025-01510-0,Figure 6e–k
+p-Coumaric acid,TNK-PC,Bach1,10090,12013,pathway_mediator,F,F,10.1038/s41401-025-01510-0,Figure 6e–k
+Myricetin,DAF-MYR,daf-16,6239,172981,redox_dependency,F,F,10.3390/ijms140611895,Figures 6–8
+Chlorogenic Acid,ENO-CGA,ENO1,9606,2023,direct_interaction,B,B,10.1111/acel.14433,"Figure 1D (ROS), Figures 3E and 3G (site/affinity), Figure 4 (activity/glycolysis)"
+Chlorogenic Acid,AKR-CGA,AKR1B1,9606,231,direct_interaction,B,B,10.1016/j.bmc.2024.117942,BindingDB 51332626; PubChem AID 2215246/2215248; ChEMBL CHEMBL6085211/6085213 (one paper)
+Chlorogenic Acid,AKR-CGA,Akr1b3,10090,,orthology_candidate,B,B,10.1016/j.bmc.2024.117942,BindingDB 51332626; PubChem AID 2215246/2215248; ChEMBL CHEMBL6085211/6085213 (one paper)
+L-Ascorbic acid,AMPK-VC,AMPK,9606,,unresolved,F,F,10.1016/j.freeradbiomed.2012.03.022,Figures 4B and 5
+L-Ascorbic acid,AMPK-VC,PP2A,9606,,unresolved,F,F,10.1016/j.freeradbiomed.2012.03.022,Figures 4B and 5
+L-Ascorbic acid,AMPK-VC,NOS3,9606,4846,endpoint_context,F,F,10.1016/j.freeradbiomed.2012.03.022,Figures 4B and 5
+Syringic Acid,HMGB-SA,Hmgb1,10090,15289,pending,P,P,10.1111/cbdd.14326,Publisher and PubMed abstracts; full figure-level verification pending
+Syringic Acid,HMGB-SA,Nfe2l2,10090,18024,pending,P,P,10.1111/cbdd.14326,Publisher and PubMed abstracts; full figure-level verification pending
+Syringic Acid,HMGB-SA,Hmox1,10090,15368,pending,P,P,10.1111/cbdd.14326,Publisher and PubMed abstracts; full figure-level verification pending
+Syringic Acid,HMGB-SA,Gpx4,10090,625249,pending,P,P,10.1111/cbdd.14326,Publisher and PubMed abstracts; full figure-level verification pending
+Syringic Acid,HMGB-SA,Slc7a11,10090,26570,pending,P,P,10.1111/cbdd.14326,Publisher and PubMed abstracts; full figure-level verification pending
+Gallic Acid,NOX-GA,Nox4,10090,50490,readout,R,R,10.3389/fimmu.2026.1748652,"Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+Gallic Acid,NOX-GA,Nfe2l2,10090,18024,readout,R,R,10.3389/fimmu.2026.1748652,"Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+Gallic Acid,NOX-GA,Atf4,10090,11911,readout,R,R,10.3389/fimmu.2026.1748652,"Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+Gallic Acid,NOX-GA,Nox4,10116,85431,readout,R,R,10.3389/fimmu.2026.1748652,"Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+Gallic Acid,NOX-GA,Nfe2l2,10116,83619,readout,R,R,10.3389/fimmu.2026.1748652,"Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+Gallic Acid,NOX-GA,Atf4,10116,79255,readout,R,R,10.3389/fimmu.2026.1748652,"Fig. 4 (RAW264.7 cells) and Fig. 7A–B (tissue NOX4, ATF4 and phospho-NRF2). Inhibitor comparisons do not establish binding."
+Catechin,XO-CAT-NEG,XDH,,,negative,N,N,10.1016/j.tiv.2018.09.001,Figure 1; enzyme activity discussed without numerical data
+Catechin,XO-CAT-NEG,CYP2E1,,,negative,N,N,10.1016/j.tiv.2018.09.001,Figure 1; enzyme activity discussed without numerical data
+Genistein,ESR-GEN-CONTEXT,ESR1,9606,2099,physical_context,X,X,10.1016/j.str.2004.09.015,"PDB 1X7R, 1X7J"
+Genistein,ESR-GEN-CONTEXT,ESR2,9606,2100,physical_context,X,X,10.1016/j.str.2004.09.015,"PDB 1X7R, 1X7J"
+Syringic Acid,COTA-SA-CONTEXT,cotA,224308,936023,physical_context,X,X,10.1016/j.ijbiomac.2023.128487,7Y8B and the ligand entity
+Chlorogenic Acid,G6PT-CGA-CONTEXT,SLC37A4,9606,2542,physical_context,X,X,10.1038/s41467-025-64464-1,"Figs. 1 and 3a–i and data availability, PDB 9KV0. Other structures have separate records."
+Hesperetin,NRF-HT,NFE2L2,9606,4780,redox_dependency,F,F,10.1016/j.intimp.2025.114123,NRF2 siRNA and knockout arms
+Hesperetin,NRF-HT,Nfe2l2,10090,18024,endpoint_context,F,F,10.1016/j.intimp.2025.114123,NRF2 siRNA and knockout arms
+Quercetin,PRDX-Q,NFE2L2,9606,4780,pathway_mediator,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Quercetin,PRDX-Q,NRF1,9606,4899,reference_sensitisation,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Quercetin,PRDX-Q,PRDX3,9606,10935,reference_sensitisation,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Quercetin,PRDX-Q,PRDX5,9606,25824,reference_sensitisation,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Quercetin,SIRT3-Q-ENDO,SIRT3,9606,23410,redox_dependency,F,F,10.1080/15376516.2026.2627917,Figures 4C and 5A–F; AMPK pharmacology in Figures 6–7
+Quercetin,SIRT3-Q-ENDO,PRKAA1,9606,5562,readout,F,F,10.1080/15376516.2026.2627917,Figures 4C and 5A–F; AMPK pharmacology in Figures 6–7
+Quercetin,SIRT3-Q-ENDO,GPX4,9606,2879,readout,F,F,10.1080/15376516.2026.2627917,Figures 4C and 5A–F; AMPK pharmacology in Figures 6–7
+Quercetin,SIRT3-Q-ENDO,SLC7A11,9606,23657,readout,F,F,10.1080/15376516.2026.2627917,Figures 4C and 5A–F; AMPK pharmacology in Figures 6–7
+Quercetin,SIRT3-Q-ENDO,ACSL4,9606,2182,readout,F,F,10.1080/15376516.2026.2627917,Figures 4C and 5A–F; AMPK pharmacology in Figures 6–7
+Quercetin,SIRT3-Q-SCC15,SIRT3,9606,23410,redox_dependency,F,F,10.1177/09603271251323753,Quercetin challenge and pathway intervention experiments
+Quercetin,SIRT3-Q-SCC15,MTOR,9606,2475,readout,F,F,10.1177/09603271251323753,Quercetin challenge and pathway intervention experiments
+Quercetin,SIRT3-Q-SCC15,ATG16L1,9606,55054,readout,F,F,10.1177/09603271251323753,Quercetin challenge and pathway intervention experiments
+Quercetin,SIRT3-Q-SCC15,AMPK,9606,,unresolved,F,F,10.1177/09603271251323753,Quercetin challenge and pathway intervention experiments
+Quercetin,EGFR-Q-2025,EGFR,9606,1956,redox_dependency,F,F,10.1038/s42003-025-07547-5,Figure 5G–H and Figure S4 (CETSA); Figure 6A–G5 (EGFR siRNA); Figures 7–8 (rat outcomes)
+Quercetin,EGFR-Q-2025,GPX4,9606,2879,readout,F,F,10.1038/s42003-025-07547-5,Figure 5G–H and Figure S4 (CETSA); Figure 6A–G5 (EGFR siRNA); Figures 7–8 (rat outcomes)
+Quercetin,EGFR-Q-2025,AKT,9606,,unresolved,F,F,10.1038/s42003-025-07547-5,Figure 5G–H and Figure S4 (CETSA); Figure 6A–G5 (EGFR siRNA); Figures 7–8 (rat outcomes)
+Quercetin,EGFR-Q-2025,ERK,9606,,unresolved,F,F,10.1038/s42003-025-07547-5,Figure 5G–H and Figure S4 (CETSA); Figure 6A–G5 (EGFR siRNA); Figures 7–8 (rat outcomes)
+Quercetin,TCF3-Q-2026,TCF3,9606,6929,pending,P,P,10.1016/j.prp.2026.156696,"Publisher abstract and article preview; Methods/Results summary for ChIP, reporter and rescue; exact panels pending"
+Quercetin,TCF3-Q-2026,ALOX15,9606,246,pending,P,P,10.1016/j.prp.2026.156696,"Publisher abstract and article preview; Methods/Results summary for ChIP, reporter and rescue; exact panels pending"
+Catechin,GPX4-CAT-2025,Nfe2l2,10090,18024,pending,P,P,10.3389/fnut.2025.1594708,Methods 2.1; Fig. 2A–E redox biomarkers; Fig. 3A–C cell immunoblot; Fig. 5A–F arterial immunofluorescence; material catalog and stereochemistry pending
+Catechin,GPX4-CAT-2025,Slc7a11,10090,26570,pending,P,P,10.3389/fnut.2025.1594708,Methods 2.1; Fig. 2A–E redox biomarkers; Fig. 3A–C cell immunoblot; Fig. 5A–F arterial immunofluorescence; material catalog and stereochemistry pending
+Catechin,GPX4-CAT-2025,Gpx4,10090,625249,pending,P,P,10.3389/fnut.2025.1594708,Methods 2.1; Fig. 2A–E redox biomarkers; Fig. 3A–C cell immunoblot; Fig. 5A–F arterial immunofluorescence; material catalog and stereochemistry pending
+Hesperetin,AMPK-HT-2025,Nlrp3,10116,287362,inflammation_context,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,Pycard,10116,282817,inflammation_context,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,Casp1,10116,25166,inflammation_context,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,Nlrp3,10090,216799,inflammation_context,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,Pycard,10090,66824,inflammation_context,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,Casp1,10090,12362,inflammation_context,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,AMPK,10116,,unresolved,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Hesperetin,AMPK-HT-2025,AMPK,10090,,unresolved,F,F,10.12122/j.issn.1673-4254.2025.09.05,Publisher figures 1–4 (H9c2; Figure 4 for AMPK/NLRP3) and 5–7 (mouse heart)
+Genistein,GSK3B-GEN-2026,Gsk3b,10116,84027,readout,R,R,10.1016/S1875-5364(26)61195-8,"Methods 2.1, Fig. 4A/C (ROS), Fig. 5D/E, Figs. 6–7 (interventions), and Ref. 23"
+Genistein,GSK3B-GEN-2026,Fyn,10116,25150,readout,R,R,10.1016/S1875-5364(26)61195-8,"Methods 2.1, Fig. 4A/C (ROS), Fig. 5D/E, Figs. 6–7 (interventions), and Ref. 23"
+Genistein,GSK3B-GEN-2026,Nfe2l2,10116,83619,readout,R,R,10.1016/S1875-5364(26)61195-8,"Methods 2.1, Fig. 4A/C (ROS), Fig. 5D/E, Figs. 6–7 (interventions), and Ref. 23"
+Hesperidin,AMPK-HD-2025,PPARGC1A,9606,10891,readout,F,F,10.1016/j.ejphar.2025.178100,"Methods 2.1–2.2 and 2.8–2.11, pp. 7–8, Figs. 5B–E and 6F–G"
+Hesperidin,AMPK-HD-2025,AMPK,9606,,unresolved,F,F,10.1016/j.ejphar.2025.178100,"Methods 2.1–2.2 and 2.8–2.11, pp. 7–8, Figs. 5B–E and 6F–G"
+Myricetin,PINK1-MYR-2026,PINK1,,,pending,P,P,10.1016/j.phymed.2026.158009,Publisher Chemicals and reagents preview; abstract for SPR and shPINK1; complete methods and figures pending
+Myricetin,PINK1-MYR-2026,PRKN,,,pending,P,P,10.1016/j.phymed.2026.158009,Publisher Chemicals and reagents preview; abstract for SPR and shPINK1; complete methods and figures pending
+p-Coumaric acid,CTSB-PC-B-2026,CTSB,9606,1508,inflammation_context,B,B,10.1186/s10020-026-01544-y,"Materials, Figure 6A/D/E/M–N; purified cathepsin assays in Methods and Figure S6F callout"
+p-Coumaric acid,CTSB-PC-C-2026,CTSB,9606,1508,inflammation_context,C,C,10.1186/s10020-026-01544-y,"Figure 6C/O, supplementary Figure S6G and Table S4 callouts in the full text"
+p-Coumaric acid,WWP1-PC-2026,CTSB,9606,1508,inflammation_context,F,F,10.1186/s10020-026-01544-y,Figures 7–9 and Results on WWP1-dependent NLRP3 proteasomal clearance
+p-Coumaric acid,WWP1-PC-2026,WWP1,9606,11059,inflammation_context,F,F,10.1186/s10020-026-01544-y,Figures 7–9 and Results on WWP1-dependent NLRP3 proteasomal clearance
+p-Coumaric acid,WWP1-PC-2026,NLRP3,9606,114548,inflammation_context,F,F,10.1186/s10020-026-01544-y,Figures 7–9 and Results on WWP1-dependent NLRP3 proteasomal clearance
+Chlorogenic Acid,NRF2-CGA-RABBIT-2026,NFE2L2,9986,100353014,redox_dependency,F,F,10.3390/antiox15010002,Methods 2.2 and cell-treatment sections; Figures 7–9. Online 2025-12-19; issue year 2026.
+Chlorogenic Acid,NRF2-CGA-RABBIT-2026,HMOX1,9986,,readout,F,F,10.3390/antiox15010002,Methods 2.2 and cell-treatment sections; Figures 7–9. Online 2025-12-19; issue year 2026.
+Chlorogenic Acid,STAT3-CGA-2026,STAT3,9606,6774,pending,P,P,10.1007/s00210-026-05106-1,"SPR, MST and CETSA Methods (pp. 11729, 11731); Fig. 9A–H and caption (pp. 11738–11739)"
+Chlorogenic Acid,STAT3-CGA-FUNC-2026,STAT3,9606,6774,pathway_mediator,F,F,10.1007/s00210-026-05106-1,"Methods (pp. 11722, 11727); Fig. 8A, D–E, H (p. 11736); correction to original Fig. 4F, which had shared blot images with Fig. 8H"
+Chlorogenic Acid,STAT3-CGA-FUNC-2026,SLC7A11,9606,23657,readout,F,F,10.1007/s00210-026-05106-1,"Methods (pp. 11722, 11727); Fig. 8A, D–E, H (p. 11736); correction to original Fig. 4F, which had shared blot images with Fig. 8H"
+Chlorogenic Acid,STAT3-CGA-FUNC-2026,GPX4,9606,2879,readout,F,F,10.1007/s00210-026-05106-1,"Methods (pp. 11722, 11727); Fig. 8A, D–E, H (p. 11736); correction to original Fig. 4F, which had shared blot images with Fig. 8H"
+Chlorogenic Acid,NRF2-CGA-RETINA-2026,NFE2L2,9606,4780,redox_dependency,F,F,10.1007/s00210-026-05106-1,"Corrected Fig. 4F (p. 11728; correction p. 11743), Figs. 4G/5A–B, and mouse Fig. 7A/H; Methods p. 11725 and Results p. 11731 for exposure conflict"
+Chlorogenic Acid,NRF2-CGA-RETINA-2026,Nfe2l2,10090,18024,redox_dependency,F,F,10.1007/s00210-026-05106-1,"Corrected Fig. 4F (p. 11728; correction p. 11743), Figs. 4G/5A–B, and mouse Fig. 7A/H; Methods p. 11725 and Results p. 11731 for exposure conflict"
+Chlorogenic Acid,NRF2-CGA-RETINA-2026,SLC7A11,9606,23657,readout,F,F,10.1007/s00210-026-05106-1,"Corrected Fig. 4F (p. 11728; correction p. 11743), Figs. 4G/5A–B, and mouse Fig. 7A/H; Methods p. 11725 and Results p. 11731 for exposure conflict"
+Chlorogenic Acid,NRF2-CGA-RETINA-2026,GPX4,9606,2879,readout,F,F,10.1007/s00210-026-05106-1,"Corrected Fig. 4F (p. 11728; correction p. 11743), Figs. 4G/5A–B, and mouse Fig. 7A/H; Methods p. 11725 and Results p. 11731 for exposure conflict"
+Gallic Acid,AMPK-GA-2026,Foxo3,10116,294515,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Gpx4,10116,29328,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Akt1,10116,24185,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Gsk3b,10116,84027,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Sirt1,10116,309757,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Aqp4,10116,25293,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Prkaa2,10116,78975,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Gallic Acid,AMPK-GA-2026,Pik3cg,10116,298947,readout,R,R,10.1007/s11033-026-12056-7,"Methods for compound, model and qPCR; Figs. 5–6; Supplementary Table S1 and RefSeq NM_023991.2 / XM_003750140.6"
+Syringic Acid,NRF2-SA-2025,Nfe2l2,10116,83619,readout,R,R,10.3390/ijms26167779,"Results 2.5 and 2.7, Table 5 and Figures 5–6; docking in Figure 3"
+Syringic Acid,NRF2-SA-2025,Hmox1,10116,24451,readout,R,R,10.3390/ijms26167779,"Results 2.5 and 2.7, Table 5 and Figures 5–6; docking in Figure 3"
+Syringic Acid,NRF2-SA-2025,PI3K,10116,,unresolved,R,R,10.3390/ijms26167779,"Results 2.5 and 2.7, Table 5 and Figures 5–6; docking in Figure 3"
+Syringic Acid,NRF2-SA-2025,AKT,10116,,unresolved,R,R,10.3390/ijms26167779,"Results 2.5 and 2.7, Table 5 and Figures 5–6; docking in Figure 3"
+Syringic Acid,CAT-SA-2026,Cat,10116,24248,readout,R,R,10.1038/s41598-026-59075-9,"Methods, biochemical analyses; Figures 1–2 and 8–9"
+Syringic Acid,CAT-SA-2026,Tnf,10116,24835,readout,R,R,10.1038/s41598-026-59075-9,"Methods, biochemical analyses; Figures 1–2 and 8–9"
+Syringic Acid,CAT-SA-2026,Il6,10116,24498,readout,R,R,10.1038/s41598-026-59075-9,"Methods, biochemical analyses; Figures 1–2 and 8–9"
+Syringic Acid,CAT-SA-2026,SOD,10116,,unresolved,R,R,10.1038/s41598-026-59075-9,"Methods, biochemical analyses; Figures 1–2 and 8–9"
+L-Ascorbic acid,G6PD-VC-2026,G6PD,9606,2539,endpoint_context,F,F,10.1016/j.jbc.2026.113734,"Section 4.1; Figures 3A–F (G6PD), 5G–H (NFE2L2 knockout), 6K–L (ChIP and reporter); separate ROS in Figure 1D; publisher proof retained locally"
+L-Ascorbic acid,G6PD-VC-2026,NFE2L2,9606,4780,endpoint_context,F,F,10.1016/j.jbc.2026.113734,"Section 4.1; Figures 3A–F (G6PD), 5G–H (NFE2L2 knockout), 6K–L (ChIP and reporter); separate ROS in Figure 1D; publisher proof retained locally"
+L-Ascorbic acid,G6PD-VC-2026,GSK3B,9606,2932,pathway_mediator,F,F,10.1016/j.jbc.2026.113734,"Section 4.1; Figures 3A–F (G6PD), 5G–H (NFE2L2 knockout), 6K–L (ChIP and reporter); separate ROS in Figure 1D; publisher proof retained locally"
+L-Ascorbic acid,G6PD-VC-2026,AKT,9606,,unresolved,F,F,10.1016/j.jbc.2026.113734,"Section 4.1; Figures 3A–F (G6PD), 5G–H (NFE2L2 knockout), 6K–L (ChIP and reporter); separate ROS in Figure 1D; publisher proof retained locally"
+Syringic Acid,AR-SA-2012-E,aldose reductase,,,unresolved,E,E,10.1155/2012/426537,Methods 2.6 and 2.8; Table 4 (activity); Table 5 and Fig. 7 (CSI-MS); Fig. 4 (rat lens transcript)
+Syringic Acid,AR-SA-2012-E,Akr1b1,10116,24192,readout,E,E,10.1155/2012/426537,Methods 2.6 and 2.8; Table 4 (activity); Table 5 and Fig. 7 (CSI-MS); Fig. 4 (rat lens transcript)
+Syringic Acid,LOX-SA-2021-E,lipoxygenase type 1-B,3847,,assay_limited,E,E,10.3390/ijms22105108,Methods 3.2 and 3.4; Figure 3B and Table 2; human docking in Figure 4
+Myricetin,NRF2-MYR-TMAO-2026-F,NFE2L2,9606,4780,redox_dependency,F,F,10.31083/IJP52185,Materials; Figure 5F–G (GSH and MDA); Figure 5H (DCF images); Figure 1 for separate PINK1/PRKN expression
+Myricetin,NRF2-MYR-TMAO-2026-F,PINK1,9606,65018,readout,F,F,10.31083/IJP52185,Materials; Figure 5F–G (GSH and MDA); Figure 5H (DCF images); Figure 1 for separate PINK1/PRKN expression
+Myricetin,NRF2-MYR-TMAO-2026-F,PRKN,9606,5071,readout,F,F,10.31083/IJP52185,Materials; Figure 5F–G (GSH and MDA); Figure 5H (DCF images); Figure 1 for separate PINK1/PRKN expression
+Myricetin,NRF2-MYR-TMAO-2026-F,HMOX1,9606,3162,readout,F,F,10.31083/IJP52185,Materials; Figure 5F–G (GSH and MDA); Figure 5H (DCF images); Figure 1 for separate PINK1/PRKN expression
+Myricetin,NRF2-MYR-TMAO-2026-F,NQO1,9606,1728,readout,F,F,10.31083/IJP52185,Materials; Figure 5F–G (GSH and MDA); Figure 5H (DCF images); Figure 1 for separate PINK1/PRKN expression
+Myricetin,PIK3CA-MYR-2026-B,PIK3CA,9606,5290,lysate_engagement,B,B,10.26599/FSHW.2025.9250508,"Final published PDF, Methods 2.19–2.20; Fig. 6A–D p. 14 (lysate assays); Fig. 7A–D p. 15 (separate PI3K inhibitor comparison). The article-in-press version uses different numbering."
+Quercetin,FOXO3-Q-2025-B,FOXO3,9606,2309,direct_interaction,B,B,10.1016/j.jare.2024.01.030,Methods for reagents and protein; Fig. 7A (lysate thermal shift); Fig. 8A/D/G and J–L (spectroscopy and mutant comparison); Fig. 9A–B (CD)
+Catechin,GPX4-CAT-MLE12-2026-R,Gpx4,10090,625249,readout,R,R,10.3389/fimmu.2026.1767881,Methods 2.14; Results 3.8–3.10; Figure 7D/F/J–M for the single-compound arm
+Catechin,GPX4-CAT-MLE12-2026-R,Ppara,10090,19013,readout,R,R,10.3389/fimmu.2026.1767881,Methods 2.14; Results 3.8–3.10; Figure 7D/F/J–M for the single-compound arm
+Catechin,GPX4-CAT-MLE12-2026-R,Cpt1a,10090,12894,readout,R,R,10.3389/fimmu.2026.1767881,Methods 2.14; Results 3.8–3.10; Figure 7D/F/J–M for the single-compound arm
+Catechin,GPX4-CAT-MLE12-2026-R,Mtor,10090,56717,readout,R,R,10.3389/fimmu.2026.1767881,Methods 2.14; Results 3.8–3.10; Figure 7D/F/J–M for the single-compound arm
+Gallic Acid,DUSP1-GA-2026-F,DUSP1,9606,1843,redox_dependency,F,F,10.32604/biocell.2026.075633,"Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)"
+Gallic Acid,DUSP1-GA-2026-F,GPX4,9606,2879,readout,F,F,10.32604/biocell.2026.075633,"Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)"
+Gallic Acid,DUSP1-GA-2026-F,SLC7A11,9606,23657,readout,F,F,10.32604/biocell.2026.075633,"Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)"
+Gallic Acid,DUSP1-GA-2026-F,TFRC,9606,7037,readout,F,F,10.32604/biocell.2026.075633,"Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)"
+Gallic Acid,DUSP1-GA-2026-F,FTH1,9606,2495,readout,F,F,10.32604/biocell.2026.075633,"Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)"
+Gallic Acid,DUSP1-GA-2026-F,p38 MAPK,9606,,unresolved,F,F,10.32604/biocell.2026.075633,"Methods 2.4 and 2.7; Figs. 3B–E and 4A–F (including ROS, glutathione and MDA)"
+Gallic Acid,TSPO-FTMT-GA-2025-F,Tspo,10116,24230,redox_dependency,F,F,10.3389/fphar.2025.1661144,Methods 2.3–2.5; Fig. 6C–D; Fig. 7A–E and L–S; supplementary Figs. S4 and S6
+Gallic Acid,TSPO-FTMT-GA-2025-F,Ftmt,10116,291470,redox_dependency,F,F,10.3389/fphar.2025.1661144,Methods 2.3–2.5; Fig. 6C–D; Fig. 7A–E and L–S; supplementary Figs. S4 and S6
+Gallic Acid,TSPO-FTMT-GA-2025-F,Gpx4,10116,29328,readout,F,F,10.3389/fphar.2025.1661144,Methods 2.3–2.5; Fig. 6C–D; Fig. 7A–E and L–S; supplementary Figs. S4 and S6
+Gallic Acid,TSPO-FTMT-GA-2025-F,Ptgs2,10116,29527,readout,F,F,10.3389/fphar.2025.1661144,Methods 2.3–2.5; Fig. 6C–D; Fig. 7A–E and L–S; supplementary Figs. S4 and S6
+Hesperidin,PTPN11-HD-2026-F,Ptpn11,10116,25622,redox_dependency,F,F,10.1038/s41598-026-58984-z,Materials and animal design; Fig. 4E–F (serum/markers) and Fig. 5E (adipose); Fig. 9 shows separate mouse-cell experiments
+Hesperidin,PTPN11-HD-2026-F,Nox4,10116,85431,readout,F,F,10.1038/s41598-026-58984-z,Materials and animal design; Fig. 4E–F (serum/markers) and Fig. 5E (adipose); Fig. 9 shows separate mouse-cell experiments
+Hesperidin,PTPN11-HD-2026-F,Brd4,10116,362844,readout,F,F,10.1038/s41598-026-58984-z,Materials and animal design; Fig. 4E–F (serum/markers) and Fig. 5E (adipose); Fig. 9 shows separate mouse-cell experiments
+Genistein,GEN-ACSL4-F,ACSL4,9606,2182,redox_dependency,F,F,10.1186/s11658-024-00667-6,"Figs. 4A, 5A–P and 6A–M, particularly 6J–M"
+Genistein,GEN-ACSL4-F,AQP5,9606,362,readout,F,F,10.1186/s11658-024-00667-6,"Figs. 4A, 5A–P and 6A–M, particularly 6J–M"
+Genistein,GEN-ACSL4-F,SSB,9606,6741,readout,F,F,10.1186/s11658-024-00667-6,"Figs. 4A, 5A–P and 6A–M, particularly 6J–M"
+Genistein,GEN-ACSL4-F,SPEN,9606,23013,pathway_mediator,F,F,10.1186/s11658-024-00667-6,"Figs. 4A, 5A–P and 6A–M, particularly 6J–M"
+Genistein,GEN-ACSL4-F,XIST,9606,,rna_context,F,F,10.1186/s11658-024-00667-6,"Figs. 4A, 5A–P and 6A–M, particularly 6J–M"
+Genistein,GEN-ER-SPR,ESR1,,,unresolved,B,B,10.1186/s11658-024-00667-6,SPR methods and Fig. 2H versus modelling in 2I–J
+Quercetin,Q-HSPB1-F,HSPB1,9606,3315,redox_dependency,F,F,10.1186/s13048-026-01986-2,"MDA methods and Figs. 3, 4A–H and 5"
+Quercetin,Q-HSPB1-F,GPX4,9606,2879,readout,F,F,10.1186/s13048-026-01986-2,"MDA methods and Figs. 3, 4A–H and 5"
+Quercetin,Q-HSPB1-F,NOTCH1,9606,4851,readout,F,F,10.1186/s13048-026-01986-2,"MDA methods and Figs. 3, 4A–H and 5"
+Quercetin,Q-HMOX1-F,Hmox1,10090,15368,redox_dependency,F,F,10.1021/acsomega.6c05732,"Fig. 4A–G, especially 4G and associated Results"
+Quercetin,Q-HMOX1-F,Gpx4,10090,625249,readout,F,F,10.1021/acsomega.6c05732,"Fig. 4A–G, especially 4G and associated Results"
+Quercetin,Q-HMOX1-F,Slc7a11,10090,26570,readout,F,F,10.1021/acsomega.6c05732,"Fig. 4A–G, especially 4G and associated Results"
+Quercetin,Q-DPP4-C,Dpp4,10116,25253,lysate_engagement,C,C,10.3389/fphar.2025.1583509,"Methods 2.15, Fig. 9D versus Fig. 8"
+Quercetin,Q-DPP4-C,Hmox1,10116,24451,lysate_engagement,C,C,10.3389/fphar.2025.1583509,"Methods 2.15, Fig. 9D versus Fig. 8"
+Quercetin,Q-NRF2-MMP-F,Nfe2l2,10116,83619,endpoint_context,F,F,10.3390/biom16081135,"Figs. 7 and 9A–P, especially 9G–N"
+Quercetin,Q-NRF2-MMP-F,Slc7a11,10116,310392,readout,F,F,10.3390/biom16081135,"Figs. 7 and 9A–P, especially 9G–N"
+Quercetin,Q-NRF2-MMP-F,Gpx4,10116,29328,readout,F,F,10.3390/biom16081135,"Figs. 7 and 9A–P, especially 9G–N"
+Quercetin,Q-SIRT3-RESIDUAL,Sirt3,10116,293615,endpoint_context,N,N,10.1016/j.heliyon.2024.e39031,Fig. 1A–B and Fig. 5A–E
+Quercetin,Q-SIRT3-RESIDUAL,Sod2,10116,24787,readout,N,N,10.1016/j.heliyon.2024.e39031,Fig. 1A–B and Fig. 5A–E
+Myricetin,MY-SIRT6-E,SIRT6,9606,51548,assay,E,E,10.1038/s41598-018-22388-5,Table 1 compound 16 and in vitro assay methods
+Quercetin,Q-ALOX5-E,ALOX5,9606,240,assay,E,E,10.1093/jn/132.7.1825,"Table 2, p. 1828"
+Quercetin,Q-ALOX5-E,ALOX15,9986,,assay,E,E,10.1093/jn/132.7.1825,"Table 2, p. 1828"
+Syringic Acid,SA-PPO-E,PPO,,,assay_limited,E,E,10.3390/foods15091511,Fig. 8C and Table 4
+L-Ascorbic acid,VC-PPO-E,PPO,,,assay_limited,E,E,10.3390/foods15091511,Fig. 8B and Table 4
+Chlorogenic Acid,CGA-INFLAM-F,NFE2L2,9606,4780,inflammation_context,F,F,10.1371/journal.pone.0316615,siRNA methods and Figs. 4–5
+Chlorogenic Acid,CGA-INFLAM-F,HMOX1,9606,3162,readout,F,F,10.1371/journal.pone.0316615,siRNA methods and Figs. 4–5
+Chlorogenic Acid,CGA-INFLAM-F,NLRP3,9606,114548,readout,F,F,10.1371/journal.pone.0316615,siRNA methods and Figs. 4–5
+Chlorogenic Acid,CGA-INFLAM-F,CASP1,9606,834,readout,F,F,10.1371/journal.pone.0316615,siRNA methods and Figs. 4–5
+Chlorogenic Acid,CGA-INFLAM-F,IL1B,9606,3553,readout,F,F,10.1371/journal.pone.0316615,siRNA methods and Figs. 4–5
+Chlorogenic Acid,CGA-INFLAM-F,IL18,9606,3606,readout,F,F,10.1371/journal.pone.0316615,siRNA methods and Figs. 4–5
+Gallic Acid,GA-MIR709-R,Nfe2l2,10090,18024,readout,R,R,10.1021/acs.jafc.4c05898,"Figs. 8–12, particularly 12a–e"
+Gallic Acid,GA-MIR709-R,miR-709,10090,,rna_context,R,R,10.1021/acs.jafc.4c05898,"Figs. 8–12, particularly 12a–e"
+Hesperetin,HT-CISD2-HOLD,CISD2,9606,493856,pending,P,P,10.1186/s12929-024-01005-w,"Fig. 2B and 2D–G, mouse methods and Fig. 3"
+Catechin,GCL-CAT,NFE2L2,9606,4780,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,GCLC,9606,2729,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,GCLM,9606,2730,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,NQO1,9606,1728,endpoint_context,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,Nfe2l2,10116,83619,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,Gclc,10116,25283,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,Gclm,10116,29739,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,Nqo1,10116,24314,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,GCL-CAT,Hmox1,10116,24451,readout,F,F,10.1080/10715762.2018.1437914,"Figs. 3–4 (rat liver), 5B–E (human cells), 6A–C (expression) and 6D (inhibitor comparisons). Fig. 7 includes computational modelling."
+Catechin,KEAP1-CAT,Nfe2l2,10116,83619,readout,C,C,10.3389/fphar.2024.1450211,"Figs. 4, 8–9 and 10B–C. Fig. 10A is docking only."
+Catechin,KEAP1-CAT,Hmox1,10116,24451,readout,C,C,10.3389/fphar.2024.1450211,"Figs. 4, 8–9 and 10B–C. Fig. 10A is docking only."
+Catechin,KEAP1-CAT,Nqo1,10116,24314,readout,C,C,10.3389/fphar.2024.1450211,"Figs. 4, 8–9 and 10B–C. Fig. 10A is docking only."
+Catechin,KEAP1-CAT,Rela,10116,309165,readout,C,C,10.3389/fphar.2024.1450211,"Figs. 4, 8–9 and 10B–C. Fig. 10A is docking only."
+Genistein,NRF-GEN,PPARG,9606,5468,endpoint_context,F,F,10.1017/S0007114512001110,"Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection."
+Genistein,NRF-GEN,HMOX1,9606,3162,endpoint_context,F,F,10.1017/S0007114512001110,"Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection."
+Genistein,NRF-GEN,BCL2,9606,596,readout,F,F,10.1017/S0007114512001110,"Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection."
+Genistein,NRF-GEN,CASP3,9606,836,readout,F,F,10.1017/S0007114512001110,"Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection."
+Genistein,NRF-GEN,CAT,9606,847,readout,F,F,10.1017/S0007114512001110,"Figs. 4–6 and 7a–d. Nrf2 siRNA, GW9662 and ZnPP were tested against cytoprotection."
+Quercetin,PRDX-Q,ETS1,9606,2113,negative,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Quercetin,PRDX-Q,ETS2,9606,2114,negative,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Quercetin,PRDX-Q,FOXO3,9606,2309,negative,F,F,10.1167/iovs.10-5777,Figures 1–5 and 6A/B; separate sensitisation arm
+Chlorogenic Acid,CGA-G6PT-9LL1,SLC37A4,9606,2542,physical_context,X,X,10.1126/sciadv.adz8234,"Fig. 4 and data availability statement, PDB 9LL1"
+Chlorogenic Acid,CGA-G6PT-21NP,SLC37A4,9606,2542,physical_context,X,X,10.1371/journal.pbio.3003833,"Fig. 3 and data availability statement, PDB 21NP"
+Kaempferol,V01,Sirt3,10090,64384,readout,Reported results,R,10.1186/s12979-026-00560-0,Methods and peripheral T-cell results
+Epicatechin,V02,Nfe2l2,10090,18024,readout,Reported results,R,10.1002/acn3.54,"Fig. 3B–F, methods and results"
+Epicatechin,V02,Sod1,10090,20655,readout,Reported results,R,10.1002/acn3.54,"Fig. 3B–F, methods and results"
+Epicatechin,V02,Nqo1,10090,18104,readout,Reported results,R,10.1002/acn3.54,"Fig. 3B–F, methods and results"
+Naringenin,V04,Nfe2l2,10116,83619,readout,Abstract,P,10.1111/jphp.13319,"Abstract, methods and findings"
+Daidzein,V05,Gsk3b,10090,56637,readout,Full text,R,10.21037/atm-21-378,"PMC8421986, Figs. 4–5"
+Daidzein,V05,Nfe2l2,10090,18024,readout,Full text,R,10.21037/atm-21-378,"PMC8421986, Figs. 4–5"
+Daidzein,V05,Sod2,10090,20656,readout,Full text,R,10.21037/atm-21-378,"PMC8421986, Figs. 4–5"
+Glycitein,V06,daf-16,6239,172981,pathway_mediator,Abstract,P,10.1007/s10522-026-10490-5,"Abstract, locomotion and knockdown"
+Daidzin,V07,Tnf,10090,21926,readout,Abstract,P,10.1002/ptr.2710,"Abstract, liver injury"
+Caffeic Acid,V08,Nfe2l2,10090,18024,readout,Full text,R,10.1016/j.jpha.2025.101219,"PMC12666825, Fig. 2A–L"
+Caffeic Acid,V08,Hmox1,10090,15368,readout,Full text,R,10.1016/j.jpha.2025.101219,"PMC12666825, Fig. 2A–L"
+Caffeic Acid,V08,Nqo1,10090,18104,readout,Full text,R,10.1016/j.jpha.2025.101219,"PMC12666825, Fig. 2A–L"
+Kaempferol,M01,NFE2L2,9606,4780,redox_dependency,Full text,F,10.1002/kjm2.70234,"PMC13399620, Figs. 3–4"
+Kaempferol,M01,GPX4,9606,2879,readout,Full text,F,10.1002/kjm2.70234,"PMC13399620, Figs. 3–4"
+Kaempferol,M02,NRF2,0,,binding_construct_pending,Abstract,P,10.1016/j.freeradbiomed.2026.02.040,"Abstract, SPR and CETSA"
+Kaempferol,M03,ATG4B,0,,binding_construct_pending,Abstract,P,10.1016/j.phymed.2026.158932,"Abstract, interaction assays"
+Epicatechin,M04,Nle1,10090,217011,pathway_mediator,Abstract,P,10.1016/j.phymed.2026.158740,"Abstract, DARTS, CETSA and shRNA"
+Epicatechin,M04,Hif1a,10090,15251,readout,Abstract,P,10.1016/j.phymed.2026.158740,"Abstract, DARTS, CETSA and shRNA"
+Naringenin,M06,ESR1,9606,2099,cell_engagement,Full text,C,10.1016/j.jpha.2025.101333,"PMC12756546, CETSA methods and Fig. 8A–B"
+Naringenin,M06,ESR2,9606,2100,negative,Full text,C,10.1016/j.jpha.2025.101333,"PMC12756546, CETSA methods and Fig. 8A–B"
+Naringenin,M07,Prkn,10090,50873,pathway_mediator,Full text,F,10.1016/j.jpha.2025.101333,"PMC12756546, Fig. 7"
+Daidzein,M08,FOXO3,9606,2309,abstract_dependency_lead,Abstract,P,10.1093/bbb/zbag152,"Abstract, knockdown and ROS"
+Daidzein,M08,SIRT3,9606,23410,abstract_dependency_lead,Abstract,P,10.1093/bbb/zbag152,"Abstract, knockdown and ROS"
+Daidzein,M08,SOD2,9606,6648,readout,Abstract,P,10.1093/bbb/zbag152,"Abstract, knockdown and ROS"
+Daidzein,M08,CAT,9606,847,readout,Abstract,P,10.1093/bbb/zbag152,"Abstract, knockdown and ROS"
+Daidzin,M10,ALDH2,9606,217,inhibitor_context,Reported results,N,10.1155/2018/9765027,"Fig. 4k–l, reported results"
+Caffeic Acid,M11,KEAP1,0,,binding_construct_pending,Full text,D,10.1016/j.jpha.2025.101219,"PMC12666825, Figs. 5–6 and structure section"
+Caffeic Acid,M12,Keap1,10116,117519,readout,Full text,R,10.1016/j.jpha.2025.101219,"PMC12666825, Figs. 3–4"
+Caffeic Acid,M12,Nfe2l2,10116,83619,readout,Full text,R,10.1016/j.jpha.2025.101219,"PMC12666825, Figs. 3–4"
+Caffeic Acid,M12,Sqstm1,10116,113894,pathway_mediator,Full text,R,10.1016/j.jpha.2025.101219,"PMC12666825, Figs. 3–4"
+Ferulic Acid,M13,ACOD1,0,,abstract_dependency_lead,Abstract,P,10.1016/j.phymed.2026.158806,"Abstract, ACOD1 knockdown"
+Protocatechuic Acid,M14,CBX4,0,,abstract_dependency_lead,Abstract,P,10.1111/cbdd.70072,"Abstract, knockdown experiments"
+Protocatechuic Acid,M14,URI1,0,,abstract_dependency_lead,Abstract,P,10.1111/cbdd.70072,"Abstract, knockdown experiments"
+Carnosine,M15,SIRT3,9606,23410,pathway_mediator,Abstract,P,10.1080/10715762.2026.2640501,"Abstract, siRNA and inhibitor"
+Carnosine,M15,SOD2,9606,6648,readout,Abstract,P,10.1080/10715762.2026.2640501,"Abstract, siRNA and inhibitor"
+Carnosine,M15,NLRP3,9606,114548,readout,Abstract,P,10.1080/10715762.2026.2640501,"Abstract, siRNA and inhibitor"
+Anserine,M16,HMOX1,9606,3162,readout,Full text,R,10.3390/ijms19092751,"PMC6164239, Figs. 1–2"
+Anserine,M16,SIRT1,9606,23411,negative,Full text,R,10.3390/ijms19092751,"PMC6164239, Figs. 1–2"
+Glutathione,M17,Cftr,10090,12638,pathway_mediator,Legacy,F,10.1152/ajplung.00365.2006,"Results on Cftr genotype and oral GSH, ME12-16"
+Glutathione,M18,skn-1,6239,177343,readout,Abstract,P,10.1038/s41467-021-24634-3,"Abstract, chronic thiol administration"
+Kaempferol,M19,Nfe2l2,10116,83619,pathway_mediator,Full text,P,10.1080/13510002.2025.2503130,"PMC12082743, Figs. 8–9"
+Kaempferol,M19,Gpx4,10116,29328,readout,Full text,P,10.1080/13510002.2025.2503130,"PMC12082743, Figs. 8–9"
+Kaempferol,M19,Slc7a11,10116,310392,readout,Full text,P,10.1080/13510002.2025.2503130,"PMC12082743, Figs. 8–9"
+Kaempferol,M19,Acsl4,10116,113976,readout,Full text,P,10.1080/13510002.2025.2503130,"PMC12082743, Figs. 8–9"
+Kaempferol,M20,Ogt,10116,26295,pathway_mediator,Full text,F,10.1186/s40360-025-00908-0,"PMC11980313, Figs. 4–5"
+Kaempferol,M20,Gsdme,10116,353316,readout,Full text,F,10.1186/s40360-025-00908-0,"PMC11980313, Figs. 4–5"
+Glycitein,M22,BAX,9606,581,readout,Abstract,P,10.18388/abp.2020_5963,"Abstract, SK-N-SH"
+Glycitein,M22,BCL2,9606,596,readout,Abstract,P,10.18388/abp.2020_5963,"Abstract, SK-N-SH"
+Glycitein,M22,CASP3,9606,836,readout,Abstract,P,10.18388/abp.2020_5963,"Abstract, SK-N-SH"

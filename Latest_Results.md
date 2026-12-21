@@ -1,8 +1,80 @@
-# Latest results
+# Dietary antioxidants | Latest results
 
-New to the project? Start with the [project handoff and next actions](README.md#start-here). The complete article package (main figures, main tables, Methods/Results text) is at [06_manuscript/result/index.md](06_manuscript/result/index.md).
+**24 compounds under review** · [Combined evidence workbook](06_manuscript/result/table/evidence/panel_24_v1/All_24_Evidence.xlsx) · [Added 12 workbook](06_manuscript/result/table/evidence/panel_24_v1/Added_12_Evidence.xlsx) · [Methods and results](06_manuscript/result/document/evidence/panel_24_v1/Methods_and_results.md) · [QC](07_quality_control/result/qc/panel_24_v1/QC.md)
 
-## Manuscript Part 1
+[Study design and next actions](README.md#start-here) · [Original manuscript](06_manuscript/result/index.md) · [Reproduce the analysis](06_manuscript/README.md#panel-24-reproduction)
+
+## 01 Research question
+
+Which defined dietary compounds have reproducible molar antioxidant capacity and merit evaluation in an aqueous absorbance assay? The panel contains 21 candidates for evaluation, L-ascorbic acid as a comparator and two reserves, hesperidin and daidzin. Experiments in the intended buffer remain pending.
+
+## 02 First-round screening
+
+The [193 candidate profiles](06_manuscript/result/table/evidence/01_candidate_report_coverage.csv) informed a targeted review. A conditional ORAC-FL model used 125 observations across 14 DOI reports and 51 compounds. [Twelve compounds](06_manuscript/result/table/selection/04_figure1_candidate_ranks.csv) retained estimable ranks within ten positions across the original scenarios and report deletions. Changing the deletion set retained ten of those twelve.
+
+## 03 Chemical class coverage
+
+The additions include soy isoflavones, other flavonoids, phenolic acids and two short peptides. The [selection workbook](06_manuscript/result/table/selection/panel_24_v1/Aqueous_Class_Panel.xlsx) records material identity, water data, classes and original rank diagnostics. See [selection criteria](03_candidate_selection/13_aqueous_class_expansion/Methods_and_findings.md) and the [24-compound class table](06_manuscript/result/table/selection/panel_24_v1/01_class_panel.csv).
+
+![Chemical classes and review status](06_manuscript/result/figure/selection/panel_24_v1/aqueous_class_panel.png)
+
+[Editable class figure](06_manuscript/result/figure/selection/panel_24_v1/aqueous_class_panel.svg)
+
+## 04 Capacity and rank stability
+
+Twenty panel members have an original model rank. The 74 observations in this subset are part of the original 125. Six additions exceeded the ten-place limit, two lost a rank under deletion and four have no estimate. [Model papers](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/03_quantitative_report_crosswalk.csv) · [Deletion sensitivity](06_manuscript/result/model/selection/panel_24_v1/deletion_sensitivity.csv)
+
+![Rank in the original model and range under perturbation](06_manuscript/result/figure/evidence/panel_24_v1/all_24/02_rank_stability.png)
+
+[Editable SVG](06_manuscript/result/figure/evidence/panel_24_v1/all_24/02_rank_stability.svg)
+
+## 05 Targets and reported responses
+
+The [mechanism ledger](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/12_mechanism_evidence.csv) contains 119 records from 105 DOI reports, including leads. Use the evidence ID to locate the original figure and comparator. The [protein inventory](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/10_protein_inventory.csv) and [gene inventory](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/11_gene_inventory.csv) distinguish measured changes, binding, functional interventions and pending assignments.
+
+![Twenty pathways and one example per compound](06_manuscript/result/figure/evidence/panel_24_v1/all_24/01_pathway_atlas.png)
+
+[Editable SVG](06_manuscript/result/figure/evidence/panel_24_v1/all_24/01_pathway_atlas.svg)
+
+![Experimental context and measured direction for each compound](06_manuscript/result/figure/evidence/panel_24_v1/all_24/04_target_routes.png)
+
+[Editable SVG](06_manuscript/result/figure/evidence/panel_24_v1/all_24/04_target_routes.svg)
+
+## 06 Pathways and enrichment
+
+The [20-pathway matrix](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/07_pathway_framework_matrix.csv) has 105 eligible cells among the original compounds and 16 among the additions. The strict human dependency set remains at eight genes. MAPK enrichment is sensitive to gene and study selection. [Supported terms](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/17_supported_terms.csv) · [Omission checks](07_quality_control/result/qc/panel_24_v1/audit/omissions.csv)
+
+![GO, KEGG and Reactome results with sensitivity analyses](06_manuscript/result/figure/evidence/panel_24_v1/all_24/05_pathway_tests.png)
+
+[Editable SVG](06_manuscript/result/figure/evidence/panel_24_v1/all_24/05_pathway_tests.svg)
+
+## 07 Combination evidence
+
+[All 276 pairs](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/13_pairwise_evidence.csv) include 144 cross-panel comparisons. The [source ledger](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/18_pair_sources.csv) documents 17 pairs, including human co-administration of carnosine and anserine added after the 16-pair selection snapshot. Three of 24 [mixture rows](06_manuscript/result/table/evidence/panel_24_v1/audit/all_24/19_mixtures.csv) have unresolved arithmetic. No combination is classified as synergistic or antagonistic for the intended buffer.
+
+![Study context above the diagonal and pathway overlap below](06_manuscript/result/figure/evidence/panel_24_v1/all_24/03_pair_evidence.png)
+
+[Editable SVG](06_manuscript/result/figure/evidence/panel_24_v1/all_24/03_pair_evidence.svg)
+
+## 08 Added 12 only
+
+[Workbook](06_manuscript/result/table/evidence/panel_24_v1/Added_12_Evidence.xlsx) · [Five PNG and SVG pairs](06_manuscript/result/figure/evidence/panel_24_v1/added_12) · [Subset-specific counts](06_manuscript/result/table/evidence/panel_24_v1/audit/added_12)
+
+The 12 additions contribute 36 mechanism and phenotype records from 32 DOI reports. These rows are already included in the combined workbook.
+
+## 09 Original 12 and prior molecular review
+
+[Original 12-compound matrix](06_manuscript/result/table/evidence/Pathway_Framework_Matrix_2026-11-27.xlsx) · [Organism-level records](06_manuscript/result/table/evidence/04_candidate_in_vivo_mechanism_evidence.csv) · [Earlier 11-compound molecular review](06_manuscript/result/table/evidence/Antioxidant_Target_Evidence.xlsx)
+
+The earlier molecular review omitted glutathione. The combined release restores it and preserves the historical assignments. Three hesperetin cells remain on hold because of the Figure 8A concern.
+
+## 10 Methods, results and reproduction
+
+[Expansion methods](06_manuscript/result/document/evidence/panel_24_v1/Methods_and_results.md) · [Figure and workbook scripts](06_manuscript/code/29_panel_expansion) · [Evidence workflow](02_identity_and_evidence/README.md#panel-24-evidence) · [Reproduction commands](06_manuscript/README.md#panel-24-reproduction) · [Validation](07_quality_control/result/qc/panel_24_v1/QC.md)
+
+The original manuscript, tables and historical analyses remain available below.
+
+### Manuscript Part 1
 
 - [Part 1 manuscript (Word)](06_manuscript/result/document/manuscript/Manuscript_Part1_Nature_Communications.docx)
 - [Methods](06_manuscript/result/document/manuscript/01_methods_working.md)
@@ -17,7 +89,7 @@ New to the project? Start with the [project handoff and next actions](README.md#
 - figure1_C.pathway_framework (provisional top-down pathway framework) | [PNG](06_manuscript/result/figure/main/figure1_C.pathway_framework.png) | [SVG](06_manuscript/result/figure/main/figure1_C.pathway_framework.svg)
 - Main ranking figure: 51-compound stability + ORAC dual-axis | [PNG](06_manuscript/result/figure/main/figure2_stability_orac_dualaxis_2026-11-30.png) | [SVG](06_manuscript/result/figure/main/figure2_stability_orac_dualaxis_2026-11-30.svg)
 
-## Main tables (article package)
+### Main tables (article package)
 
 | Table | File |
 |---|---|
@@ -28,7 +100,7 @@ New to the project? Start with the [project handoff and next actions](README.md#
 | 5 Stability ranking + ORAC values | [CSV](06_manuscript/result/table/main/Table_5_Stability_Ranking_with_ORAC_Values.csv) |
 | 6 Pathway framework matrix | [CSV](06_manuscript/result/table/main/Table_6_Pathway_Framework_Matrix.csv) |
 
-## Supporting component previews (supplementary)
+### Supporting component previews (supplementary)
 
 | Panel | PNG | Editable SVG |
 |---|---|---|
@@ -40,7 +112,7 @@ New to the project? Start with the [project handoff and next actions](README.md#
 
 figure1_A/B/C are independent part-figures delivered in assembly order (A→B→C; no composite). The [panel order](06_manuscript/03_figure1_panel_order.md) describes the scheme. Legacy component previews and the prior composite are preserved in [supplementary](06_manuscript/result/figure/supplementary/); the [component R script](06_manuscript/code/02_render_manuscript_panels.R) now exports there.
 
-## Evidence status
+### Evidence status
 
 - **12 December 2026 · 11-compound mechanism update** | [Study evidence, roles and DOI links](06_manuscript/result/table/evidence/Antioxidant_Target_Evidence.xlsx) | [GO, KEGG and Reactome](06_manuscript/result/table/evidence/GO_KEGG_Enrichment.xlsx) | [All 55 pairs](06_manuscript/result/table/evidence/Pairwise_Mechanism_Evidence.xlsx)
 - [Methods and references](06_manuscript/result/document/evidence/Methods_and_References.md) | [Review scope and open decisions](06_manuscript/result/document/evidence/QC_Report.md) | [Pair map](06_manuscript/result/figure/previews/reaction_network/Pairwise_Interaction_Map.png) | [Editable SVG](06_manuscript/result/figure/previews/reaction_network/Pairwise_Interaction_Map.svg)

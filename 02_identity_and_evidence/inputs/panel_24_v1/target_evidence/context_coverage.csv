@@ -1,0 +1,40 @@
+compound,source,total,retrieved,status
+Kaempferol,geo,119,119,Query returned
+Kaempferol,array,0,0,Query returned
+Kaempferol,pride,,0,First page
+Epicatechin,geo,175,175,Query returned
+Epicatechin,array,1,1,Query returned
+Epicatechin,pride,,4,First page
+Epigallocatechin,geo,186,186,Query returned
+Epigallocatechin,array,8,8,Query returned
+Epigallocatechin,pride,,5,First page
+Naringenin,geo,148,148,Query returned
+Naringenin,array,4,4,Query returned
+Naringenin,pride,,5,First page
+Daidzein,geo,510,500,Capped
+Daidzein,array,7,7,Query returned
+Daidzein,pride,,2,First page
+Glycitein,geo,0,0,Query returned
+Glycitein,array,0,0,Query returned
+Glycitein,pride,,0,First page
+Daidzin,geo,8,8,Query returned
+Daidzin,array,0,0,Query returned
+Daidzin,pride,,1,First page
+Caffeic Acid,geo,16,16,Query returned
+Caffeic Acid,array,8,8,Query returned
+Caffeic Acid,pride,,3,First page
+Ferulic Acid,geo,61,61,Query returned
+Ferulic Acid,array,11,11,Query returned
+Ferulic Acid,pride,,4,First page
+Protocatechuic Acid,geo,5,5,Query returned
+Protocatechuic Acid,array,1,1,Query returned
+Protocatechuic Acid,pride,,2,First page
+Glutathione,geo,81,81,Query returned
+Glutathione,array,179,100,Capped
+Glutathione,pride,,5,First page
+Carnosine,geo,76,76,Query returned
+Carnosine,array,2,2,Query returned
+Carnosine,pride,,4,First page
+Anserine,geo,0,0,Query returned
+Anserine,array,0,0,Query returned
+Anserine,pride,,1,First page

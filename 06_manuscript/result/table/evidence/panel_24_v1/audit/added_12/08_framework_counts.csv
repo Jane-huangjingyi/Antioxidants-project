@@ -1,0 +1,21 @@
+pathway_code,pathway_name,pathway_class,n_compounds_all_recorded,compounds_all_recorded,n_compounds_solid,compounds_solid
+U1,KEAP1-NRF2/ARE transcriptional antioxidant response,CORE_ANTIOXIDANT,7,Kaempferol; Epicatechin; Naringenin; Daidzein; Caffeic Acid; Ferulic Acid; Anserine,3,Epicatechin; Daidzein; Caffeic Acid
+U2,Detoxification of reactive oxygen species (SOD/CAT/GPx/PRDX/TXN),CORE_ANTIOXIDANT,9,Epicatechin; Daidzein; Glycitein; Daidzin; Caffeic Acid; Ferulic Acid; Protocatechuic Acid; Carnosine; Anserine,4,Epicatechin; Daidzein; Caffeic Acid; Protocatechuic Acid
+U3,Glutathione synthesis and recycling,CORE_ANTIOXIDANT,3,Kaempferol; Daidzin; Anserine,0,
+U4,Cellular response to oxidative stress,CORE_ANTIOXIDANT,9,Kaempferol; Epicatechin; Naringenin; Daidzein; Glycitein; Ferulic Acid; Protocatechuic Acid; Carnosine; Anserine,2,Epicatechin; Daidzein
+U5,Thioredoxin/peroxiredoxin system,CORE_ANTIOXIDANT,0,,0,
+U6,Ferroptosis / lipid peroxidation defense,CORE_ANTIOXIDANT,9,Kaempferol; Epigallocatechin; Daidzein; Glycitein; Daidzin; Caffeic Acid; Ferulic Acid; Protocatechuic Acid; Carnosine,3,Daidzein; Caffeic Acid; Protocatechuic Acid
+U7,Ascorbate and aldarate metabolism (vitamin C recycling),CORE_ANTIOXIDANT,0,,0,
+U8,NADPH oxidase / ROS generation (vascular),CORE_ANTIOXIDANT,0,,0,
+U9,NF-kB / TLR4 inflammatory signaling,BROADER_REDOX_LINKED,0,,0,
+U10,PI3K/AKT signaling,BROADER_REDOX_LINKED,1,Daidzein,1,Daidzein
+U11,MAPK stress signaling (TAK1/p38/JNK),BROADER_REDOX_LINKED,2,Glycitein; Anserine,0,
+U12,HIF-1 hypoxia response,BROADER_REDOX_LINKED,1,Epicatechin,0,
+U13,PGC-1alpha / transcriptional activation of mitochondrial biogenesis,BROADER_REDOX_LINKED,0,,0,
+U14,CFTR-dependent chloride/GSH transport disposition,BROADER_REDOX_LINKED,0,,0,
+U15,AMPK signaling (energy/redox sensing),BROADER_REDOX_LINKED,2,Kaempferol; Carnosine,1,Kaempferol
+U16,FoxO signaling (stress resistance),BROADER_REDOX_LINKED,2,Daidzein; Glycitein,0,
+U17,Apoptosis (regulated cell death),BROADER_REDOX_LINKED,2,Glycitein; Anserine,0,
+U18,Autophagy / mitophagy (organelle quality control),BROADER_REDOX_LINKED,4,Kaempferol; Naringenin; Caffeic Acid; Protocatechuic Acid,2,Kaempferol; Naringenin
+U19,NLRP3 inflammasome (ROS/inflammation),BROADER_REDOX_LINKED,1,Carnosine,0,
+U20,ER stress / unfolded protein response,BROADER_REDOX_LINKED,0,,0,

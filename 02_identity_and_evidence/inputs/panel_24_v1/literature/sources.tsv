@@ -1,0 +1,70 @@
+key	role	reference	locator	finding	limit
+USDA	Food	https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf	USDA Flavonoids 3.3, food tables	Flavonol and flavanone equivalents in plant foods.	Aglycone reporting can include converted glycosides. Verify free form separately.
+TEA	Food	10.1016/S0304-3835(97)04653-3	PMID 9103282, abstract	HPLC resolves (+)-catechin, (-)-EC and (-)-EGC in tea.	Gallates have distinct identities.
+CIT	Food	10.1021/jf0400967	PMID 15315361, abstract	Juice flavanone glycosides include hesperidin.	Check the diastereomer and exclude neohesperidin.
+SOY	Food	10.3390/antiox10122027	Fig. 3, seed isoflavone assignments	Soy seeds contain distinct glycoside and aglycone profiles. F2 is daidzin.	The seed response cannot be assigned to an individual molecule.
+HPLC	Food	10.1021/jf020028p	PMID 12059140, abstract	Plant food HPLC panel includes hydroxybenzoic and hydroxycinnamic acids.	Confirm each free-acid occurrence and food-specific level in the tables. Hydrolysis can release bound acid.
+COF	Food	https://pubmed.ncbi.nlm.nih.gov/26731977/	PMID 26731977, abstract	5-CQA was measured in coffee and tea by HPLC.	No DOI in the retrieved PubMed record.
+FOODG	Food	10.1080/01635589209514173	PMID 1574445, abstract	Prepared foods were assayed for GSH by HPLC.	Preparation can change thiol recovery.
+MEAT	Food	10.5851/kosfa.2014.34.1.127	PMID 26760755, abstract	Chicken breast extraction yielded carnosine and anserine.	Mixture activity cannot establish single-peptide potency.
+FOODVC	Food	https://ods.od.nih.gov/factsheets/VitaminC-Consumer/	NIH ODS, food sources	Fruit and vegetables provide vitamin C.	Check reduced ascorbate separately from total vitamin C.
+WQ	Water	10.1016/j.jfoodeng.2010.04.001	Abstract, flow solubility	Anhydrous quercetin 0.00215 g/L at 25 °C in water.	Dihydrate had a different mass solubility.
+WM	Water	10.1208/s12249-015-0329-6	Solubility results, indexed text	Poor aqueous recovery depends on solid form and equilibration time.	Recheck the polymorph. Avoid transferring a single apparent value.
+WK	Water	10.66617/001c.1174	Table 3, indexed text	Pure kaempferol about 1.25 µg/mL in aqueous medium.	Exclude phospholipid complex results. Temperature needs confirmation.
+WCT	Water	10.1021/je901097n	Abstract, dynamic flow	(+)-Catechin hydrate 2.26 g/L at 298.75 K.	Do not apply the anhydrous mass to this value.
+WEC	Stability	10.1021/jf971022g	Abstract, green tea catechins	Stability varies with pH and added ascorbate.	Mixture context. No single-compound equilibrium solubility assigned.
+WHT	Water	10.1016/j.ijpharm.2010.04.036	Saturation solubility, indexed results	Water 15.72 ± 0.58 µg/mL at 25 °C, pH-dependent.	Check stereochemistry and the error statistic.
+WHD	Water	10.1007/s11095-008-9729-6	Water control, abstract and indexed table	Hesperidin 4.95 µg/mL at 25 °C.	Mass gives 8.11 µM versus 7.5 µM in text. Retain mass and flag discrepancy.
+WNA	Water	10.3390/ijms23020755	Introduction, literature range	Water solubility varies with conditions and purity.	Secondary context only. Exclude formulations.
+WIS	Water	10.1021/je4010905	Abstract, equilibrium solubilities	Daidzein and genistein were studied in multiple solvents including water.	Retrieve the water series before setting concentrations.
+WGL	Water	https://www.selleck.co.uk/datasheet/glycitein-S910702-DataSheet.html	Supplier formulation notes	Stock solvent information only.	Vendor context cannot set an aqueous working concentration.
+WDZ	Water	https://www.selleckchem.com/datasheet/Daidzin-S2289-DataSheet.html	Supplier water field at 25 °C	Supplier reports water insolubility for this product.	No numerical limit. Verify with the chosen lot.
+WPC	Water	10.3390/molecules26216500	Table 1, p-CA, water	6.61 ± 0.01 mmol/kg at 37 °C.	Molality. Verify salt effects.
+WCGA	Water	10.3390/molecules30030481	Tables 2 and 4, water	20,400 ± 1,800 ppm at 298.15 K. CAS 327-97-9, purity 98%.	Mass basis. No conversion to molarity without density.
+WCA	Water	10.3390/molecules26216500	Table 1, CafA, water	6.4 ± 0.2 mmol/kg at 37 °C.	Molality. Verify salt effects.
+WFA	Water	10.3390/molecules26216500	Table 1, FA, water	5.47 ± 0.01 mmol/kg at 37 °C.	Molality. Verify salt effects.
+WGA	Water	10.3390/molecules26216500	Table 1, GA, water	114.5 ± 0.3 mmol/kg at 37 °C.	Molality. Verify salt effects.
+WSY	Water	10.3390/molecules26216500	Table 1, SA, water	8.8 ± 0.3 mmol/kg at 37 °C.	Molality. Verify salt effects.
+WP	Water	10.1021/je901097n	Abstract, dynamic flow	Protocatechuic acid 29.4 g/L at 298.75 K.	Repeat under the selected assay conditions.
+WG	Stability	10.1080/01635589209514173	HPLC, food sample preparation	Reported recovery controls addressed preparation losses.	No buffer solubility assigned. Measure GSH and GSSG separately.
+WPE	Assay	10.3390/ijms19092751	Results and Fig. 4A, Methods 4.1	Anserine exceeded carnosine in an AAPH and fluorescein assay over 50–1000 µM, P < 0.001.	Figure uses RFU. No mol TE/mol conversion or saturation limit.
+WVC	Stability	10.1016/j.arres.2023.100077	Aqueous ascorbate stability, abstract	Solution stability was studied under defined preparation conditions.	Check oxygen and holding time in the intended buffer.
+AQ	Senescence	10.3390/ijms27135759	Abstract, SH-SY5Y	Quercetin attenuated peroxide-induced senescence markers including SA-β-gal and p53/p21.	Nrf2 association alone cannot establish binding.
+AM	Senescence	10.1186/s13018-022-03463-0	Abstract, nucleus pulposus cells	Myricetin reduced SA-β-gal, p16 and p21. SERPINE1 overexpression attenuated the effect.	In vitro evidence.
+AK	Senescence	10.1186/s12979-026-00560-0	Abstract, aged mice and T cells	Kaempferol reduced inflammatory T-cell phenotypes. SIRT3 knockout removed mitophagy and cytokine effects.	Mouse immune context.
+ACT	Identity check	10.1016/j.mad.2009.05.005	PMID 19501612, abstract	Catechin extended nematode lifespan at three concentrations.	Check the stereochemical form before crediting (+)-catechin.
+AEC	Lifespan	10.1007/s11357-025-01881-6	PMID 40973907, ITP abstract	Epicatechin increased male median lifespan about 5% in heterogeneous mice.	No corresponding female benefit. Check exact material.
+AE2	Function	10.1039/C8FO00483H	Abstract, endothelial aging	(-)-Epicatechin partially restored NO-related responses and aged vessel function.	Different endpoint from lifespan.
+NUL	Null	10.3390/foods10061404	Abstract and survival results	EGC, EC and gallic acid did not extend lifespan under the worm conditions tested.	EGCG and ECG are different molecules.
+AHT	Lifespan	10.1186/s12929-022-00838-7	PMID 35871686, naturally aged mice	Hesperetin improved aging phenotypes and longevity in mice.	Retain the existing CISD2 and stereochemistry hold.
+AHD	Marker	10.3390/biomedicines13123016	PMID 41463028, kidney cells	Hesperidin decreased senescence-associated β-galactosidase gene expression after peroxide exposure.	Expression alone cannot establish reversal of senescence.
+ANA	Senescence	10.1093/jpp/rgad053	PMID 37343148, mice and endothelial cells	Naringenin reduced vascular senescence. SIRT1 silencing weakened cellular protection.	Cell species needs checking before human gene mapping.
+AGEN	Senescence	10.1016/j.redox.2023.102649	PMID 36871183, OVX rats and marrow cells	Genistein reduced marrow cell senescence with ERRα-associated mitochondrial remodeling.	Ovariectomy model.
+AGL	Function	10.1007/s10522-026-10490-5	PMID 42593549, aged worms	Glycitein improved movement. Knockdown of daf-16 abolished the effect.	Botanical isolate, not soy extract. Functional aging outcome.
+APC	Senescence	10.3892/etm.2021.11106	PMID 35069864, nucleus pulposus cells	p-Coumaric acid attenuated peroxide-induced SA-β-gal activity and p16 changes.	Confirm configuration. PCA in this article means p-coumaric acid.
+ACGA	Senescence	10.1186/s12967-026-08538-8	PMID 42365366, UV model	Chlorogenic acid decreased p21 and SASP responses in a photoaging model.	Verify caffeoylquinic acid isomer.
+ACA	Lifespan	10.3390/molecules26061517	PMID 33802064, worms	Caffeic acid increased lifespan and thermal stress survival.	ROS changes were not always significant. Exclude dihydrocaffeic acid.
+AFA	Lifespan	10.3390/ijms22084279	PMID 33924155, worms	Ferulic acid extended lifespan with mutant-dependent results.	Check conflicting studies and concentration.
+AGA	Marker	10.1016/j.jnutbio.2022.109132	PMID 36028099, VSMCs and mice	Gallic acid reduced senescence-related signalling in vascular smooth muscle cells.	Sex differences in mice. Exclude the retracted article flagged separately.
+AP	Senescence	10.1002/fsn3.71826	PMID 42079010, D-galactose mice	Protocatechuic acid reduced AGEs and β-galactosidase and restored antioxidant enzyme activity.	Induced renal aging model. CSAD is a readout.
+AP2	Lifespan	10.1007/s12272-013-0183-6	PMID 23780797, worms	Protocatechuic acid increased lifespan and stress tolerance.	Feeding and reproduction also changed.
+AG	Mixed	10.1016/0047-6374(87)90071-6	PMID 3600048, mice	Dietary reduced GSH partly restored age-related T-cell responses.	Immune function. Evaluate alongside adverse worm evidence.
+AG2	Adverse	10.1038/s41467-021-24634-3	PMID 34267196, worms	Chronic GSH supplementation inhibited skn-1 transcription and accelerated aging.	Do not generalize worm lifespan results to people.
+ACAR	Senescence	10.3389/fphar.2025.1559584	PMID 40276606, oral epithelial cells	Carnosine attenuated tBHP-induced senescence, oxidative stress and DNA damage.	Human biomarker data are observational.
+ACAR2	Senescence	10.1006/excr.1994.1132	PMID 8187813, HFF-1 and MRC-5	Carnosine at 20–50 mM delayed senescent morphology.	High exposure. Replicative limit persisted.
+AANS	Function	10.1038/s41598-017-12785-7	PMID 28974740, aged AD-model mice	Anserine improved memory and neurovascular function.	Disease-specific aging proxy. Direct senescence benefit unresolved.
+AANS2	Function	10.18632/aging.202535	PMID 33472172, MCI trial	MMSE change differed between arms among 30 completers.	Small cognitive study. No longevity endpoint.
+AVC	Lifespan	10.18632/aging.100902	PMID 26922388, Gulo knockout mice	Survival increased with drinking-water ascorbate.	Deficiency correction in a synthesis-deficient model.
+ISO	Chemistry	10.1016/j.foodchem.2021.131493	PMID 34802809, abstract	Twelve soy isoflavones were evaluated in radical-scavenging assays.	Individual values require original tables. Exclude permeability from capacity.
+ISO2	Chemistry	10.3109/10715769709097785	PMID 9018473, abstract	Genistein outranked daidzein in this aqueous radical assay. Daidzin also reacted.	Assay-specific order.
+ISO3	Chemistry	10.1385/BTER:79:1:83	PMID 11318239, abstract	Daidzein protected against copper-induced protein oxidation more strongly than daidzin.	No ORAC equivalence.
+PEP	Chemistry	10.38212/2224-6614.2720	Abstract, linoleic acid	Both histidine dipeptides inhibited lipid peroxidation.	Lipid substrate.
+GLC	Correction	10.1039/d4fo90095b	PMID 39302641	Correction linked to 10.1039/d4fo02271h.	Withhold that original from priority pending correction review.
+RET	Excluded	10.3390/molecules30173542	Retraction metadata	Retraction record for a gallic acid senescence paper.	Exclude the affected work.
+BPAIR	Pair	10.3390/antiox11091784	Tables 2–6, sections 2.1 to 2.3	Equimolar phenolic acid mixtures tested by FRAP and ORAC. Standards prepared in 80% ethanol.	Check printed theoretical values and avoid transfer to the planned aqueous readout.
+ADAI	Senescence	10.11861/j.issn.1000-9841.2022.04.0472	Soybean Science 41, 472–479, first page and abstract	Daidzein lowered SA-β-gal positivity, p53, p21, ROS and MDA in peroxide-exposed rat H9c2 cells.	Acute stress model. The publisher identifier is 59901c20-bc60-4aae-a030-53dd7654d875.
+ADZ	Adverse	10.1155/2018/9765027	Fig. 4k–l and Results, HUVECs	Daidzin at 10 µM increased senescence markers in low-passage endothelial cells in an ALDH2 inhibition study.	Do not transfer this effect to daidzein. Separate drug exposure from siRNA experiments.
+ASY	Marker	10.1038/s43587-026-01067-5	Fig. 6c–e and Extended Data Fig. 6, C. elegans	Syringic acid reduced degeneration in ASJ and ASK neurites. URY morphology and avoidance changes were nonsignificant.	Neuron-specific phenotype. No lifespan or direct binding inference.
+ISOL	Readout	10.3390/molecules29050955	PMID 38474467, abstract	Genistein, daidzein and glycitein had low antioxidant capacity in this skin cell study.	Endpoint and exposure matter. Retain this finding alongside chemical assays.
+VEG	Food	10.3390/molecules22111878	Results and Table 1, vegetable free fraction	Free protocatechuic acid, p-coumaric acid and chlorogenic acid were detected in the vegetable panel.	Keep positional isomers separate. Amounts vary by vegetable and region.
+BERRY	Food	10.1515/pjfns-2015-0053	Table 3 and associated text, bilberry and Caucasian blueberry	The panel resolved phenolic acids across free, ester and glycosidic fractions. Syringic acid was only reported in ester form in these berries.	A hydrolysis product is distinct from free acid in intact fruit.

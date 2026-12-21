@@ -1,0 +1,21 @@
+# Panel 24 v1 | Release checks
+
+The checks cover the added 12 compounds and the combined 24. The original manuscript, 12-compound evidence and 11-compound molecular analysis remain in their original locations. The [class panel](../../../../06_manuscript/result/table/selection/panel_24_v1/Aqueous_Class_Panel.xlsx) now accompanies the other selection results.
+
+| Check | Result |
+|---|---|
+| Baseline preservation | Before redistribution, 352 pre-existing file hashes matched the initial evidence release. After redistribution, 328 files under `06_manuscript` remained byte-identical. Only the two existing navigation files, `README.md` and `result/index.md`, changed there. |
+| Cross-platform replay | The 21 text inputs in [replay.json](replay.json) use SHA-256 after converting CRLF to LF, matching Git storage. Raw reference downloads retain byte-level checks. |
+| Model | The full 51-compound replay reproduced the 24-row class panel exactly. The original 12 retained IDs match the original U matrix. No new capacity value was assigned to an unmodeled compound. |
+| DOI reconciliation | The earlier quantitative crosswalk lacked [K21 Table 4](https://doi.org/10.3390/polym13193262). Model papers and table 03 add this replay source with blank historical counts. K21-01, K21-03, K21-04 and K21-08 were already in the model. The panel subsets reconcile to 25 observations in 10 reports and 74 in 14. |
+| Evidence preservation | The first 28 organism records, 55 bottom-up assignments and 240 framework cells in the combined outputs equal their respective original tables. The intervention and adverse GSH records are distinguishable. M17 cross-references ME12-16 without adding another organism row. |
+| Discovery | All 240 queries have metadata for the first 15 or fewer returned PMIDs. The ledger yields 1,828 distinct PMIDs. Six title alerts are held outside the target ledger. The bounded GEO, ArrayExpress and PRIDE queries all returned responses. |
+| Mapping | The 50 supplemental roles include 44 exact Gene ID matches and 41 reviewed UniProt matches. The 269 combined role links are not unique targets. All figure example keys have matching compounds, source locators and DOIs. |
+| Pathway analysis | The source replay checked 17 background file hashes. The strict human term results agreed with the reference at absolute tolerance 1e-9. The sensitivity file contains 339 term-level omission checks. Added-only and pooled cohorts remain separate. |
+| Pairs | The added panel has 66 unique pairs. The combined panel has all 276, including 144 cross-panel pairs. The pair source keys reconcile to 2 and 17 distinct pairs respectively. PEP1 and PEP2 describe the same pair. No target-buffer decision was issued. |
+| Workbooks | Both 27-sheet files were exported and reimported. The exporter compared all headers, text, numbers, DOI formulas and mixture arithmetic, then rendered sample rows of every sheet. ZIP and cell-error checks passed. |
+| Figures | Each panel has five PNG and five SVG files. Every compound appears in the atlas, ranking, pair matrix and target routes. SVG text remains editable with no embedded raster. PNG decoding and label bounds passed. Non-ASCII arrow and dash issues in the Windows R session were resolved with vector primitives. |
+
+The two cohort digests in [view hashes](audit/view_hashes.json) cover the ordered records in the 48 original analysis tables. The validation script reconstructs the views from the shared files and four addition-specific summaries. Running it requires no raw search cache. All 15 retrieval and pathway tables reproduced from the local caches. The two 27-sheet evidence workbooks and the 11-sheet class workbook matched their original worksheet data, formulas, styles and link targets after resolution of internal relationship IDs. Eleven PNG/SVG pairs retained their original file hashes.
+
+The [validation script](../../../code/04_validate_panel_24.py) checks the frozen inputs, panel identities, study links, pairs, spreadsheet packages, images and local documentation links. Source grades remain review proposals. The protein assignment, integrity and measurement holds described in [Methods and results](../../../../06_manuscript/result/document/evidence/panel_24_v1/Methods_and_results.md) remain open.

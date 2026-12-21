@@ -1,0 +1,277 @@
+a,b,coverage,source_count,shared_U,jaccard,shared_codes,shared_dependency,shared_binding,shared_readout,planned_assay,source_keys,prior_observation,held_rows,common_ORAC_papers
+Quercetin,Myricetin,Other context,1,6,0.4,"U1, U2, U3, U4, U6, U13",,,,Untested,10.3390/ijms241210070,"Tables 2 and 3, myricetin and quercetin. At the 0.1 mmol/L level and 50/50 v/v the ABTS response was below the calculated value (P = 0.0040). DPPH showed no significant difference (P = 0.3790). Endpoint dependence. No classification for a new buffer.",0,3
+Quercetin,Kaempferol,Other context,1,0,0.0,,,,Gpx4 (10116); Slc7a11 (10116); GPX4 (9606),Untested,10.3390/ijms241210070,"Tables 2 and 3, kaempferol and quercetin. At the 0.1 mmol/L level and 50/50 v/v the differences were nonsignificant in ABTS (P = 0.0577) and DPPH (P = 0.0927). Failure to reject additivity does not establish equivalence.",0,3
+Quercetin,Catechin,Other context,4,3,0.33333,"U1, U3, U6",,,Gpx4 (10090),Untested,"10.1016/j.jare.2024.01.030, 10.1021/jf500860s, 10.1093/ajcn/72.5.1150, 10.1096/fj.05-5269com","Quercetin partially suppresses 6,8-dinitrosocatechin formation. / Platelet PKC/NOX activation and superoxide fall; NO rises. / 25 uM catechin plus 5 uM quercetin lowered the DCF oxidation signal. / HepG2 ROS fell with the combination and each single treatment. FOXO3 interaction and IKK-alpha regulation were studied. Catechin configuration unresolved.",0,5
+Quercetin,Epicatechin,Open,0,3,0.33333,"U1, U2, U4",,,,Untested,,,0,3
+Quercetin,Epigallocatechin,Open,0,,,,,,,Untested,,,0,1
+Quercetin,Hesperetin,Open,0,2,0.13333,"U3, U19",,,,Untested,,No matched experiment in this inventory,0,1
+Quercetin,Naringenin,Open,0,0,0.0,,,,,Untested,,,0,3
+Quercetin,Hesperidin,Open,0,7,0.58333,"U1, U2, U3, U4, U6, U13, U14",,,,Untested,,No matched experiment in this inventory,0,2
+Quercetin,Genistein,Open,0,8,0.66667,"U1, U2, U3, U4, U6, U8, U13, U19",,,,Untested,,No matched experiment in this inventory,0,2
+Quercetin,Daidzein,Open,0,4,0.4,"U1, U2, U4, U6",,,,Untested,,,0,1
+Quercetin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Quercetin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Quercetin,Chlorogenic Acid,Open,0,6,0.46154,"U1, U4, U6, U8, U14, U19",,,SLC7A11 (9606); GPX4 (9606),Untested,,No matched experiment in this inventory,0,3
+Quercetin,p-Coumaric acid,Open,0,4,0.30769,"U1, U2, U3, U19",,,,Untested,,No matched experiment in this inventory,0,1
+Quercetin,Caffeic Acid,Open,0,3,0.33333,"U1, U2, U6",,,,Untested,,,0,3
+Quercetin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,1
+Quercetin,Gallic Acid,Open,0,3,0.21429,"U1, U6, U8",,,Gpx4 (10116); SLC7A11 (9606); GPX4 (9606),Untested,,No matched experiment in this inventory,0,2
+Quercetin,Syringic Acid,Open,0,6,0.375,"U1, U2, U4, U6, U13, U19",,,,Untested,,No matched experiment in this inventory,0,0
+Quercetin,Protocatechuic Acid,Open,0,2,0.22222,"U2, U6",,,,Untested,,,0,1
+Quercetin,Glutathione,Open,0,3,0.33333,"U3, U6, U14",,,,Untested,,,0,3
+Quercetin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Quercetin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Quercetin,L-Ascorbic acid,Other context,2,4,0.26667,"U1, U6, U8, U19",,,,Untested,"10.1002/chem.202001956, 10.1002/elps.200410086","H2O2 oxidation kinetics. Quercetin oxidises slower, ascorbate faster. / Laser-generated quercetin radicals are repaired in aqueous solution.",0,4
+Myricetin,Kaempferol,Direction varies,1,1,0.07692,U18,NFE2L2 (9606),,,Untested,10.3390/ijms241210070,"Tables 2 and 3, myricetin and kaempferol. At the 0.1 mmol/L level and 50/50 v/v the observed inhibition was below the calculated value in ABTS (P = 0.0225) and DPPH (P = 0.0445). At 0.2 mmol/L and the same ratio, ABTS was above the reference (P = 0.0082) but DPPH remained below (P = 0.0021). Volume ratio of test solutions. Preserve assay and concentration.",0,2
+Myricetin,Catechin,Open,0,3,0.25,"U1, U3, U6",,,,Untested,,No matched experiment in this inventory,0,2
+Myricetin,Epicatechin,Open,0,3,0.25,"U1, U2, U4",,,,Untested,,,0,2
+Myricetin,Epigallocatechin,Open,0,,,,,,,Untested,,,0,1
+Myricetin,Hesperetin,Open,0,5,0.33333,"U3, U9, U11, U12, U18",NFE2L2 (9606),,NQO1 (9606); HMOX1 (9606),Untested,,No matched experiment in this inventory,0,0
+Myricetin,Naringenin,Open,0,1,0.08333,U18,,,,Untested,,,0,2
+Myricetin,Hesperidin,Open,0,7,0.46667,"U1, U2, U3, U4, U6, U13, U17",,,,Untested,,No matched experiment in this inventory,0,2
+Myricetin,Genistein,Open,0,6,0.35294,"U1, U2, U3, U4, U6, U13",,,,Untested,,No matched experiment in this inventory,0,0
+Myricetin,Daidzein,Open,0,4,0.30769,"U1, U2, U4, U6",,,,Untested,,,0,0
+Myricetin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Myricetin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Myricetin,Chlorogenic Acid,Open,0,6,0.375,"U1, U4, U6, U9, U16, U18",NFE2L2 (9606),,HMOX1 (9606),Untested,,No matched experiment in this inventory,0,1
+Myricetin,p-Coumaric acid,Open,0,5,0.33333,"U1, U2, U3, U9, U17",,,,Untested,,No matched experiment in this inventory,0,0
+Myricetin,Caffeic Acid,Open,0,3,0.25,"U1, U2, U6",,,,Untested,,,0,0
+Myricetin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Myricetin,Gallic Acid,Open,0,4,0.25,"U1, U6, U9, U16",,,,Untested,,No matched experiment in this inventory,0,1
+Myricetin,Syringic Acid,Open,0,10,0.66667,"U1, U2, U4, U6, U9, U11, U13, U16, U17, U18",,,,Untested,,No matched experiment in this inventory,0,0
+Myricetin,Protocatechuic Acid,Open,0,2,0.16667,"U2, U6",,,,Untested,,,0,0
+Myricetin,Glutathione,Open,0,2,0.15385,"U3, U6",,,,Untested,,,0,1
+Myricetin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Myricetin,Anserine,Open,0,,,,,,HMOX1 (9606),Untested,,,0,0
+Myricetin,L-Ascorbic acid,Other context,1,4,0.22222,"U1, U6, U11, U12",,,,Untested,10.1208/s12249-015-0329-6,Ascorbate slowed myricetin degradation in the peroxide stability model.,0,2
+Kaempferol,Catechin,Open,0,0,0.0,,,,,Untested,,,0,3
+Kaempferol,Epicatechin,Open,0,0,0.0,,,,,Untested,,,0,3
+Kaempferol,Epigallocatechin,Open,0,,,,,,,Untested,,,0,1
+Kaempferol,Hesperetin,Open,0,2,0.25,"U15, U18",NFE2L2 (9606),,,Untested,,,0,1
+Kaempferol,Naringenin,Open,0,1,0.5,U18,,,,Untested,,,0,3
+Kaempferol,Hesperidin,Open,0,1,0.09091,U15,,,,Untested,,,0,2
+Kaempferol,Genistein,Open,0,1,0.08333,U15,,,,Untested,,,0,1
+Kaempferol,Daidzein,Open,0,0,0.0,,,,,Untested,,,0,1
+Kaempferol,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Kaempferol,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Kaempferol,Chlorogenic Acid,Open,0,1,0.09091,U18,NFE2L2 (9606),,GPX4 (9606),Untested,,,0,1
+Kaempferol,p-Coumaric acid,Open,0,1,0.11111,U15,,,,Untested,,,0,0
+Kaempferol,Caffeic Acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Kaempferol,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Kaempferol,Gallic Acid,Open,0,1,0.11111,U15,,,Gpx4 (10116); GPX4 (9606),Untested,,,0,1
+Kaempferol,Syringic Acid,Open,0,2,0.15385,"U15, U18",,,,Untested,,,0,0
+Kaempferol,Protocatechuic Acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Kaempferol,Glutathione,Open,0,0,0.0,,,,,Untested,,,0,1
+Kaempferol,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Kaempferol,Anserine,Open,0,,,,,,,Untested,,,0,0
+Kaempferol,L-Ascorbic acid,Open,0,0,0.0,,,,,Untested,,,0,1
+Catechin,Epicatechin,Open,0,1,0.2,U1,,,,Untested,,,0,3
+Catechin,Epigallocatechin,Open,0,,,,,,,Untested,,,0,1
+Catechin,Hesperetin,Open,0,1,0.1,U3,,,NFE2L2 (9606),Untested,,No matched experiment in this inventory,0,1
+Catechin,Naringenin,Open,0,0,0.0,,,,,Untested,,,0,3
+Catechin,Hesperidin,Open,0,3,0.3,"U1, U3, U6",,,,Untested,,No matched experiment in this inventory,0,2
+Catechin,Genistein,Open,0,3,0.27273,"U1, U3, U6",,,Nfe2l2 (10116),Untested,,No matched experiment in this inventory,0,2
+Catechin,Daidzein,Open,0,2,0.33333,"U1, U6",,,,Untested,,,0,1
+Catechin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Catechin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Catechin,Chlorogenic Acid,Open,0,2,0.18182,"U1, U6",,,,Untested,,No matched experiment in this inventory,0,3
+Catechin,p-Coumaric acid,Open,0,2,0.22222,"U1, U3",,,,Untested,,No matched experiment in this inventory,0,1
+Catechin,Caffeic Acid,Open,0,2,0.5,"U1, U6",,,Nfe2l2 (10116),Untested,,,0,2
+Catechin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,1
+Catechin,Gallic Acid,Open,0,2,0.22222,"U1, U6",,,Nfe2l2 (10116),Untested,,No matched experiment in this inventory,0,1
+Catechin,Syringic Acid,Open,0,2,0.14286,"U1, U6",,,Hmox1 (10116); Nfe2l2 (10116),Untested,,No matched experiment in this inventory,0,0
+Catechin,Protocatechuic Acid,Open,0,1,0.25,U6,,,,Untested,,,0,1
+Catechin,Glutathione,Open,0,2,0.5,"U3, U6",,,,Untested,,,0,2
+Catechin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Catechin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Catechin,L-Ascorbic acid,Other context,1,2,0.18182,"U1, U6",,,,Untested,10.3136/fstr.16.111,"At 10 mM, ascorbate reduced catechin stability; citrate modified the rate.",0,2
+Epicatechin,Epigallocatechin,Open,0,,,,,,,Untested,,,0,1
+Epicatechin,Hesperetin,Open,0,0,0.0,,,,,Untested,,,0,1
+Epicatechin,Naringenin,Open,0,0,0.0,,,,,Untested,,,0,3
+Epicatechin,Hesperidin,Open,0,3,0.3,"U1, U2, U4",,,,Untested,,,0,2
+Epicatechin,Genistein,Open,0,3,0.27273,"U1, U2, U4",,,,Untested,,,0,1
+Epicatechin,Daidzein,Open,0,3,0.6,"U1, U2, U4",,,Nfe2l2 (10090),Untested,,,0,1
+Epicatechin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Epicatechin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Epicatechin,Chlorogenic Acid,Open,0,2,0.18182,"U1, U4",,,,Untested,,,0,1
+Epicatechin,p-Coumaric acid,Open,0,2,0.22222,"U1, U2",,,,Untested,,,0,0
+Epicatechin,Caffeic Acid,Open,0,2,0.5,"U1, U2",,,Nfe2l2 (10090); Nqo1 (10090),Untested,,,0,0
+Epicatechin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Epicatechin,Gallic Acid,Open,0,1,0.1,U1,,,Nfe2l2 (10090),Untested,,,0,1
+Epicatechin,Syringic Acid,Open,0,3,0.23077,"U1, U2, U4",,,,Untested,,,0,0
+Epicatechin,Protocatechuic Acid,Open,0,1,0.25,U2,,,,Untested,,,0,0
+Epicatechin,Glutathione,Open,0,0,0.0,,,,,Untested,,,0,1
+Epicatechin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Epicatechin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Epicatechin,L-Ascorbic acid,Open,0,1,0.08333,U1,,,,Untested,,,0,1
+Epigallocatechin,Hesperetin,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Naringenin,Open,0,,,,,,,Untested,,,0,1
+Epigallocatechin,Hesperidin,Open,0,,,,,,,Untested,,,0,1
+Epigallocatechin,Genistein,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Daidzein,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Chlorogenic Acid,Open,0,,,,,,,Untested,,,0,1
+Epigallocatechin,p-Coumaric acid,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Caffeic Acid,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Gallic Acid,Open,0,,,,,,,Untested,,,0,1
+Epigallocatechin,Syringic Acid,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Protocatechuic Acid,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Glutathione,Open,0,,,,,,,Untested,,,0,1
+Epigallocatechin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Epigallocatechin,L-Ascorbic acid,Open,0,,,,,,,Untested,,,0,1
+Hesperetin,Naringenin,Open,0,1,0.125,U18,,,,Untested,,,0,2
+Hesperetin,Hesperidin,Open,0,2,0.125,"U3, U15",,,,Untested,,No matched experiment in this inventory,0,1
+Hesperetin,Genistein,Open,0,3,0.1875,"U3, U15, U19",,,,Untested,,No matched experiment in this inventory,0,1
+Hesperetin,Daidzein,Open,0,0,0.0,,,,,Untested,,,0,1
+Hesperetin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Hesperetin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Hesperetin,Chlorogenic Acid,Open,0,3,0.2,"U9, U18, U19",NFE2L2 (9606),,HMOX1 (9606),Untested,,No matched experiment in this inventory,0,0
+Hesperetin,p-Coumaric acid,Open,0,4,0.33333,"U3, U9, U15, U19",,,,Untested,,No matched experiment in this inventory,0,0
+Hesperetin,Caffeic Acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Hesperetin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Hesperetin,Gallic Acid,Open,0,3,0.23077,"U5, U9, U15",,,,Untested,,No matched experiment in this inventory,0,0
+Hesperetin,Syringic Acid,Open,0,5,0.3125,"U9, U11, U15, U18, U19",,,,Untested,,No matched experiment in this inventory,0,0
+Hesperetin,Protocatechuic Acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Hesperetin,Glutathione,Open,0,1,0.1,U3,,,,Untested,,,0,0
+Hesperetin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Hesperetin,Anserine,Open,0,,,,,,HMOX1 (9606),Untested,,,0,0
+Hesperetin,L-Ascorbic acid,Open,0,4,0.28571,"U5, U11, U12, U19",,,,Untested,,No matched experiment in this inventory,0,0
+Naringenin,Hesperidin,Open,0,0,0.0,,,,,Untested,,,0,3
+Naringenin,Genistein,Open,0,0,0.0,,,,,Untested,,,0,1
+Naringenin,Daidzein,Open,0,0,0.0,,,,,Untested,,,0,1
+Naringenin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Naringenin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Naringenin,Chlorogenic Acid,Open,0,1,0.1,U18,,,,Untested,,,0,1
+Naringenin,p-Coumaric acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Naringenin,Caffeic Acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Naringenin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Naringenin,Gallic Acid,Open,0,0,0.0,,,,,Untested,,,0,1
+Naringenin,Syringic Acid,Open,0,1,0.07692,U18,,,,Untested,,,0,0
+Naringenin,Protocatechuic Acid,Open,0,0,0.0,,,,,Untested,,,0,0
+Naringenin,Glutathione,Open,0,0,0.0,,,,,Untested,,,0,1
+Naringenin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Naringenin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Naringenin,L-Ascorbic acid,Open,0,0,0.0,,,,,Untested,,,0,1
+Hesperidin,Genistein,Open,0,8,0.61538,"U1, U2, U3, U4, U6, U10, U13, U15",,,,Untested,,No matched experiment in this inventory,0,0
+Hesperidin,Daidzein,Open,0,5,0.5,"U1, U2, U4, U6, U10",,,,Untested,,,0,0
+Hesperidin,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Hesperidin,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Hesperidin,Chlorogenic Acid,Open,0,5,0.33333,"U1, U4, U6, U10, U14",,,,Untested,,No matched experiment in this inventory,0,1
+Hesperidin,p-Coumaric acid,Open,0,5,0.38462,"U1, U2, U3, U15, U17",,,,Untested,,No matched experiment in this inventory,0,0
+Hesperidin,Caffeic Acid,Open,0,3,0.3,"U1, U2, U6",,,,Untested,,,0,0
+Hesperidin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Hesperidin,Gallic Acid,Open,0,4,0.28571,"U1, U6, U10, U15",,,Nox4 (10116),Untested,,No matched experiment in this inventory,0,1
+Hesperidin,Syringic Acid,Open,0,7,0.4375,"U1, U2, U4, U6, U13, U15, U17",,,,Untested,,No matched experiment in this inventory,0,0
+Hesperidin,Protocatechuic Acid,Open,0,2,0.2,"U2, U6",,,,Untested,,,0,0
+Hesperidin,Glutathione,Open,0,3,0.3,"U3, U6, U14",,,,Untested,,,0,1
+Hesperidin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Hesperidin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Hesperidin,L-Ascorbic acid,Open,0,3,0.17647,"U1, U6, U10",,,,Untested,,No matched experiment in this inventory,0,1
+Genistein,Daidzein,Other context,1,5,0.45455,"U1, U2, U4, U6, U10",,,,Untested,10.1155/2011/692846,"Figs. 4 and 5, BJ-5ta cells, UVB 60 mJ/cm². Genistein plus daidzein at 2+8, 4+16 or 6+24 µM (1 to 4 molar) improved protection against DNA damage in a comet assay relative to the reported singles. Historical cellular evidence. Single-agent dose ranges differ. No matched aqueous additivity test.",0,1
+Genistein,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Genistein,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Genistein,Chlorogenic Acid,Open,0,6,0.4,"U1, U4, U6, U8, U10, U19",,,,Untested,,No matched experiment in this inventory,0,1
+Genistein,p-Coumaric acid,Open,0,6,0.46154,"U1, U2, U3, U15, U19, U20",,,,Untested,,No matched experiment in this inventory,0,0
+Genistein,Caffeic Acid,Open,0,3,0.27273,"U1, U2, U6",,,Nfe2l2 (10116),Untested,,,0,1
+Genistein,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Genistein,Gallic Acid,Open,0,5,0.35714,"U1, U6, U8, U10, U15",,,Nfe2l2 (10116); Gsk3b (10116),Untested,,No matched experiment in this inventory,0,0
+Genistein,Syringic Acid,Open,0,8,0.5,"U1, U2, U4, U6, U13, U15, U19, U20",,,Nfe2l2 (10116),Untested,,No matched experiment in this inventory,0,0
+Genistein,Protocatechuic Acid,Open,0,2,0.18182,"U2, U6",,,,Untested,,,0,0
+Genistein,Glutathione,Open,0,2,0.16667,"U3, U6",,,,Untested,,,0,1
+Genistein,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Genistein,Anserine,Open,0,,,,,,,Untested,,,0,0
+Genistein,L-Ascorbic acid,Open,0,6,0.4,"U1, U6, U8, U10, U19, U20",,,,Untested,,No matched experiment in this inventory,0,1
+Daidzein,Glycitein,Open,0,,,,,,,Untested,,,0,0
+Daidzein,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Daidzein,Chlorogenic Acid,Open,0,4,0.36364,"U1, U4, U6, U10",,,,Untested,,,0,0
+Daidzein,p-Coumaric acid,Open,0,2,0.18182,"U1, U2",,,,Untested,,,0,0
+Daidzein,Caffeic Acid,Open,0,3,0.6,"U1, U2, U6",,,Nfe2l2 (10090),Untested,,,0,0
+Daidzein,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzein,Gallic Acid,Open,0,3,0.3,"U1, U6, U10",,,Nfe2l2 (10090),Untested,,,0,0
+Daidzein,Syringic Acid,Open,0,4,0.28571,"U1, U2, U4, U6",,,,Untested,,,0,0
+Daidzein,Protocatechuic Acid,Open,0,2,0.4,"U2, U6",,,,Untested,,,0,0
+Daidzein,Glutathione,Open,0,1,0.14286,U6,,,,Untested,,,0,0
+Daidzein,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Daidzein,Anserine,Open,0,,,,,,,Untested,,,0,0
+Daidzein,L-Ascorbic acid,Open,0,3,0.25,"U1, U6, U10",,,,Untested,,,0,0
+Glycitein,Daidzin,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Chlorogenic Acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,p-Coumaric acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Caffeic Acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Gallic Acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Syringic Acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Protocatechuic Acid,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Glutathione,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Glycitein,Anserine,Open,0,,,,,,,Untested,,,0,0
+Glycitein,L-Ascorbic acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Chlorogenic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,p-Coumaric acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Caffeic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Ferulic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Gallic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Syringic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Protocatechuic Acid,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Glutathione,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Daidzin,Anserine,Open,0,,,,,,,Untested,,,0,0
+Daidzin,L-Ascorbic acid,Open,0,,,,,,,Untested,,,0,0
+Chlorogenic Acid,p-Coumaric acid,Open,0,3,0.2,"U1, U9, U19",,,,Untested,,No matched experiment in this inventory,0,1
+Chlorogenic Acid,Caffeic Acid,Open,0,2,0.18182,"U1, U6",,,,Untested,,,0,2
+Chlorogenic Acid,Ferulic Acid,Open,0,,,,,,,Untested,,,0,1
+Chlorogenic Acid,Gallic Acid,Other context,1,6,0.5,"U1, U6, U8, U9, U10, U16",Nfe2l2 (10090),,SLC7A11 (9606); GPX4 (9606),Untested,10.3390/molecules171112657,"DPPH: 44.96% vs 44.03% radical scavenging, +0.93 percentage points.",0,1
+Chlorogenic Acid,Syringic Acid,Open,0,7,0.4375,"U1, U4, U6, U9, U16, U18, U19",,,,Untested,,No matched experiment in this inventory,0,0
+Chlorogenic Acid,Protocatechuic Acid,Open,0,1,0.09091,U6,,,,Untested,,,0,1
+Chlorogenic Acid,Glutathione,Open,0,2,0.18182,"U6, U14",,,,Untested,,,0,2
+Chlorogenic Acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Chlorogenic Acid,Anserine,Open,0,,,,,,HMOX1 (9606),Untested,,,0,0
+Chlorogenic Acid,L-Ascorbic acid,Other context,1,5,0.33333,"U1, U6, U8, U10, U19",,,,Untested,10.1042/bj0980567,Ascorbate reduces the preformed chlorogenic acid quinone.,0,2
+p-Coumaric acid,Caffeic Acid,Direction varies,1,2,0.22222,"U1, U2",,,,Untested,10.3390/antiox11091784,,0,2
+p-Coumaric acid,Ferulic Acid,Direction varies,1,,,,,,,Untested,10.3390/antiox11091784,,1,2
+p-Coumaric acid,Gallic Acid,Open,0,3,0.23077,"U1, U9, U15",,,,Untested,,No matched experiment in this inventory,0,1
+p-Coumaric acid,Syringic Acid,Open,0,7,0.5,"U1, U2, U9, U15, U17, U19, U20",,,,Untested,,No matched experiment in this inventory,0,1
+p-Coumaric acid,Protocatechuic Acid,Open,0,1,0.11111,U2,,,,Untested,,,0,2
+p-Coumaric acid,Glutathione,Open,0,1,0.1,U3,,,,Untested,,,0,0
+p-Coumaric acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+p-Coumaric acid,Anserine,Open,0,,,,,,,Untested,,,0,0
+p-Coumaric acid,L-Ascorbic acid,Open,0,3,0.2,"U1, U19, U20",,,,Untested,,No matched experiment in this inventory,0,0
+Caffeic Acid,Ferulic Acid,Direction varies,1,,,,,,,Untested,10.3390/antiox11091784,,2,2
+Caffeic Acid,Gallic Acid,Open,0,2,0.22222,"U1, U6",,,Nfe2l2 (10090); Nfe2l2 (10116),Untested,,,0,2
+Caffeic Acid,Syringic Acid,Open,0,3,0.23077,"U1, U2, U6",,,Nfe2l2 (10116),Untested,,,0,1
+Caffeic Acid,Protocatechuic Acid,Open,0,2,0.66667,"U2, U6",,,,Untested,,,0,2
+Caffeic Acid,Glutathione,Open,0,1,0.2,U6,,,,Untested,,,0,2
+Caffeic Acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Caffeic Acid,Anserine,Open,0,,,,,,,Untested,,,0,0
+Caffeic Acid,L-Ascorbic acid,Open,0,2,0.18182,"U1, U6",,,,Untested,,,0,2
+Ferulic Acid,Gallic Acid,Open,0,,,,,,,Untested,,,0,2
+Ferulic Acid,Syringic Acid,Open,0,,,,,,,Untested,,,0,2
+Ferulic Acid,Protocatechuic Acid,Open,0,,,,,,,Untested,,,0,2
+Ferulic Acid,Glutathione,Open,0,,,,,,,Untested,,,0,0
+Ferulic Acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Ferulic Acid,Anserine,Open,0,,,,,,,Untested,,,0,0
+Ferulic Acid,L-Ascorbic acid,Open,0,,,,,,,Untested,,,0,1
+Gallic Acid,Syringic Acid,See mixture rows,1,5,0.3125,"U1, U6, U9, U15, U16",,,Nfe2l2 (10116),Untested,10.3390/antiox11091784,"Equimolar ORAC: 26 +/- 6 vs 34 uM Trolox equivalents, about 24% below the calculation.",0,2
+Gallic Acid,Protocatechuic Acid,Direction varies,1,1,0.11111,U6,,,,Untested,10.3390/antiox11091784,,0,1
+Gallic Acid,Glutathione,Open,0,1,0.1,U6,,,,Untested,,,0,3
+Gallic Acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Gallic Acid,Anserine,Open,0,,,,,,,Untested,,,0,0
+Gallic Acid,L-Ascorbic acid,Open,0,5,0.38462,"U1, U5, U6, U8, U10",,,,Untested,,No matched experiment in this inventory,0,4
+Syringic Acid,Protocatechuic Acid,See mixture rows,1,2,0.15385,"U2, U6",,,,Untested,10.3390/antiox11091784,,0,1
+Syringic Acid,Glutathione,Open,0,1,0.06667,U6,,,,Untested,,,0,0
+Syringic Acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Syringic Acid,Anserine,Open,0,,,,,,,Untested,,,0,0
+Syringic Acid,L-Ascorbic acid,Open,0,5,0.27778,"U1, U6, U11, U19, U20",,,,Untested,,No matched experiment in this inventory,0,1
+Protocatechuic Acid,Glutathione,Open,0,1,0.25,U6,,,,Untested,,,0,0
+Protocatechuic Acid,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Protocatechuic Acid,Anserine,Open,0,,,,,,,Untested,,,0,0
+Protocatechuic Acid,L-Ascorbic acid,Open,0,1,0.09091,U6,,,,Untested,,,0,0
+Glutathione,Carnosine,Open,0,,,,,,,Untested,,,0,0
+Glutathione,Anserine,Open,0,,,,,,,Untested,,,0,0
+Glutathione,L-Ascorbic acid,Open,0,1,0.08333,U6,,,,Untested,,,0,4
+Carnosine,Anserine,Co-administration,2,,,,,,,Untested,"10.1080/15502783.2022.2053300, 10.3390/nu9111199",Human exposure and functional studies only. See PEP1 and PEP2 for study-specific formulations. No antioxidant additivity test.,0,0
+Carnosine,L-Ascorbic acid,Open,0,,,,,,,Untested,,,0,0
+Anserine,L-Ascorbic acid,Open,0,,,,,,,Untested,,,0,0

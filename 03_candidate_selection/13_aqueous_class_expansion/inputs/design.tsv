@@ -1,0 +1,25 @@
+cid	class	form	food	food_key	water_key	check	aging_key
+5280343	Flavonols	Quercetin aglycone	Onion and tea	USDA	WQ	Resolve hydrate and dissolved recovery. Include a colour blank.	AQ
+5281672	Flavonols	Myricetin aglycone	Tea and berries	USDA	WM	Solid form and time to precipitation matter. Check parent loss.	AM
+5280863	Flavonols	Kaempferol aglycone	Leafy vegetables	USDA	WK	Measure parent compound without a delivery vehicle before dilution.	AK
+9064	Flavan-3-ols	(+)-Catechin	Tea	TEA	WCT	Match configuration and hydration state to the weighed solid.	ACT
+72276	Flavan-3-ols	(-)-Epicatechin	Tea	TEA	WEC	Separate epimers and check oxidation during the read.	AEC
+72277	Flavan-3-ols	(-)-Epigallocatechin	Tea	TEA	WEC	Use EGC only. Reject substitutions with EGCG. Check decay.	NUL
+72281	Flavanones	Hesperetin, CID-defined form	Citrus	USDA	WHT	Check enantiomer and precipitation after dilution.	AHT
+10621	Flavanones	Hesperidin, 7-O-rutinoside	Citrus juice	CIT	WHD	Large, poorly soluble glycoside. Measure recovery before promotion.	AHD
+439246	Flavanones	Naringenin, CID-defined form	Citrus	USDA	WNA	Specify stereochemistry and screen for turbidity.	ANA
+5280961	Soy isoflavones	Genistein aglycone	Soybeans	SOY	WIS	Use free aglycone. Check buffer-dependent recovery.	AGEN
+5281708	Soy isoflavones	Daidzein aglycone	Soybeans	SOY	WIS	Require a second comparable source. Check crystals after dilution.	ADAI
+5317750	Soy isoflavones	Glycitein aglycone	Soybeans	SOY	WGL	Exclude glycitin. Verify stock recovery and oxidative response direction.	AGL
+107971	Soy isoflavones	Daidzin, 7-O-glucoside	Soybeans	SOY	WDZ	Confirm intact glycoside and dissolved fraction. Track hydrolysis. Review adverse endothelial signal.	ADZ
+637542	Hydroxycinnamates	trans-p-Coumaric acid	Plant foods	HPLC	WPC	Resolve positional isomer and monitor light exposure.	APC
+1794427	Hydroxycinnamates	Chlorogenic acid, 5-CQA	Coffee	COF	WCGA	Use 5-CQA only. Monitor isomers and quinone reduction.	ACGA
+689043	Hydroxycinnamates	trans-Caffeic acid	Plant foods	HPLC	WCA	Exclude esters. Check oxygen-dependent colour formation.	ACA
+445858	Hydroxycinnamates	trans-Ferulic acid	Plant foods	HPLC	WFA	Track photoisomerization and pH effects.	AFA
+370	Hydroxybenzoates	Gallic acid	Plant foods	HPLC	WGA	Document hydrate and read-time loss. Verify blank drift.	AGA
+10742	Hydroxybenzoates	Syringic acid	Plant foods	HPLC	WSY	Check pH, recovery and colour blank. Exclude syringaresinol.	ASY
+72	Hydroxybenzoates	Protocatechuic acid, 3,4-DHBA	Plant foods	HPLC	WP	Verify free acid rather than salt and control for browning.	AP
+124886	Short peptides	Reduced L-glutathione	Fruit, vegetables and meat	FOODG	WG	Distinguish GSH from GSSG. Quantify pre-read oxidation.	AG
+439224	Short peptides	L-Carnosine	Meat	MEAT	WPE	Track metal dependence. Separate carbonyl trapping from radical capacity.	ACAR
+112072	Short peptides	L-Anserine	Meat	MEAT	WPE	Resolve methylhistidine isomer and free form versus salt.	AANS
+54670067	Reference	L-Ascorbic acid	Fruit and vegetables	FOODVC	WVC	Record time and oxygen exposure. Include a probe-only reduction control.	AVC

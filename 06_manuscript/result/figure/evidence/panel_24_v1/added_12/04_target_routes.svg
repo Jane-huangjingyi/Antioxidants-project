@@ -1,0 +1,273 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='1470.00pt' height='1065.00pt' viewBox='0 0 1470.00 1065.00'>
+<g class='svglite'>
+<defs>
+  <style type='text/css'><![CDATA[
+    .svglite line, .svglite polyline, .svglite polygon, .svglite path, .svglite rect, .svglite circle {
+      fill: none;
+      stroke: #000000;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-miterlimit: 10.00;
+    }
+    .svglite text {
+      white-space: pre;
+    }
+    .svglite g.glyphgroup path {
+      fill: inherit;
+      stroke: none;
+    }
+  ]]></style>
+</defs>
+<rect width='100%' height='100%' style='stroke: none; fill: #FFFFFF;'/>
+<defs>
+  <clipPath id='cpMC4wMHwxNDcwLjAwfDAuMDB8MTA2NS4wMA=='>
+    <rect x='0.00' y='0.00' width='1470.00' height='1065.00' />
+  </clipPath>
+</defs>
+<g clip-path='url(#cpMC4wMHwxNDcwLjAwfDAuMDB8MTA2NS4wMA==)'>
+<rect x='0.00' y='0.00' width='1470.00' height='1065.00' style='stroke-width: 0.75; stroke: none; fill: #FFFFFF;' />
+<rect x='0.00' y='0.00' width='1470.00' height='107.00' style='stroke-width: 0.75; stroke: none; fill: #102F44;' />
+<text x='31.00' y='47.74' style='font-size: 30.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='565.11px' lengthAdjust='spacingAndGlyphs'>From compound to measured response</text>
+<text x='32.00' y='84.73' style='font-size: 16.00px;fill: #C4E4E4; font-family: "Arial";' textLength='744.19px' lengthAdjust='spacingAndGlyphs'>Each horizontal path describes one experiment. Arrows follow the evidence from intervention to endpoint.</text>
+<text x='1440.00' y='41.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #C4E4E4; font-family: "Arial";' textLength='124.77px' lengthAdjust='spacingAndGlyphs'>04    /    TARGETS</text>
+<text x='1440.00' y='83.37' text-anchor='end' style='font-size: 15.00px; font-weight: bold;fill: #FFFFFF; font-family: "Arial";' textLength='74.17px' lengthAdjust='spacingAndGlyphs'>ADDED 12</text>
+<text x='35.00' y='143.37' style='font-size: 15.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='79.11px' lengthAdjust='spacingAndGlyphs'>Compound</text>
+<text x='290.00' y='143.37' style='font-size: 15.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='114.20px' lengthAdjust='spacingAndGlyphs'>Molecular focus</text>
+<text x='565.00' y='143.37' style='font-size: 15.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='147.56px' lengthAdjust='spacingAndGlyphs'>Experimental setting</text>
+<text x='880.00' y='143.37' style='font-size: 15.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='114.23px' lengthAdjust='spacingAndGlyphs'>Observed result</text>
+<text x='1275.00' y='143.37' style='font-size: 15.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='80.05px' lengthAdjust='spacingAndGlyphs'>Source key</text>
+<rect x='24.00' y='161.00' width='1422.00' height='35.00' style='stroke-width: 0.75; stroke: none; fill: #DCF1EB;' />
+<text x='36.00' y='183.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='269.59px' lengthAdjust='spacingAndGlyphs'>NRF2 signaling and lipid protection</text>
+<rect x='30.00' y='206.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #E9F6F2;' />
+<text x='41.00' y='226.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='91.95px' lengthAdjust='spacingAndGlyphs'>Caffeic Acid</text>
+<polyline points='239.00,221.00 271.00,221.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='265.82,223.99 271.00,221.00 265.82,218.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='290.00' y='226.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='53.38px' lengthAdjust='spacingAndGlyphs'>KEAP1</text>
+<polyline points='506.00,221.00 541.00,221.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='535.82,223.99 541.00,221.00 535.82,218.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='565.00' y='226.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='159.25px' lengthAdjust='spacingAndGlyphs'>Kelch domain co-crystal</text>
+<polyline points='826.00,221.00 858.00,221.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='852.82,223.99 858.00,221.00 852.82,218.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='880.00' y='226.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='194.25px' lengthAdjust='spacingAndGlyphs'>Contacts at N532 and M550</text>
+<text x='1275.00' y='217.65' style='font-size: 13.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='24.58px' lengthAdjust='spacingAndGlyphs'>M11</text>
+<text x='1275.00' y='234.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='51.08px' lengthAdjust='spacingAndGlyphs'>Structure</text>
+<polyline points='29.00,242.00 1440.00,242.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='250.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #E9F6F2;' />
+<text x='41.00' y='270.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='91.95px' lengthAdjust='spacingAndGlyphs'>Caffeic Acid</text>
+<polyline points='239.00,265.00 271.00,265.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='265.82,267.99 271.00,265.00 265.82,262.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='290.00' y='270.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='149.50px' lengthAdjust='spacingAndGlyphs'>KEAP1 / p62 / NRF2</text>
+<polyline points='506.00,265.00 541.00,265.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='535.82,267.99 541.00,265.00 535.82,262.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='565.00' y='270.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='217.64px' lengthAdjust='spacingAndGlyphs'>H9c2 cells under peroxide stress</text>
+<polyline points='826.00,265.00 858.00,265.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='852.82,267.99 858.00,265.00 852.82,262.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='880.00' y='270.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='280.94px' lengthAdjust='spacingAndGlyphs'>KEAP1 loss and nuclear NRF2 increase</text>
+<text x='1275.00' y='261.65' style='font-size: 13.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M12</text>
+<text x='1275.00' y='278.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='47.59px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<polyline points='29.00,286.00 1440.00,286.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='294.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #E9F6F2;' />
+<text x='41.00' y='314.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='88.09px' lengthAdjust='spacingAndGlyphs'>Kaempferol</text>
+<polyline points='239.00,309.00 271.00,309.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='265.82,311.99 271.00,309.00 265.82,306.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='290.00' y='314.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='41.81px' lengthAdjust='spacingAndGlyphs'>NRF2</text>
+<polyline points='506.00,309.00 541.00,309.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='535.82,311.99 541.00,309.00 535.82,306.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='565.00' y='314.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='181.72px' lengthAdjust='spacingAndGlyphs'>AC16 cells, NRF2 silencing</text>
+<polyline points='826.00,309.00 858.00,309.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='852.82,311.99 858.00,309.00 852.82,306.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='880.00' y='314.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='255.03px' lengthAdjust='spacingAndGlyphs'>Less protection from lipid oxidation</text>
+<text x='1275.00' y='305.65' style='font-size: 13.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M01</text>
+<text x='1275.00' y='322.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='70.69px' lengthAdjust='spacingAndGlyphs'>Dependency</text>
+<polyline points='29.00,330.00 1440.00,330.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='338.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #E9F6F2;' />
+<text x='41.00' y='358.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='89.88px' lengthAdjust='spacingAndGlyphs'>Epicatechin</text>
+<polyline points='239.00,353.00 271.00,353.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='265.82,355.99 271.00,353.00 265.82,350.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='290.00' y='358.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='41.81px' lengthAdjust='spacingAndGlyphs'>NRF2</text>
+<polyline points='506.00,353.00 541.00,353.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='535.82,355.99 541.00,353.00 535.82,350.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='565.00' y='358.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='167.64px' lengthAdjust='spacingAndGlyphs'>Mouse brain hemorrhage</text>
+<polyline points='826.00,353.00 858.00,353.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='852.82,355.99 858.00,353.00 852.82,350.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='880.00' y='358.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='243.36px' lengthAdjust='spacingAndGlyphs'>Nuclear NRF2 up, carbonyls down</text>
+<text x='1275.00' y='349.65' style='font-size: 13.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='23.14px' lengthAdjust='spacingAndGlyphs'>V02</text>
+<text x='1275.00' y='366.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='47.59px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<polyline points='29.00,374.00 1440.00,374.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='382.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #E9F6F2;' />
+<text x='41.00' y='402.73' style='font-size: 16.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='65.84px' lengthAdjust='spacingAndGlyphs'>Daidzein</text>
+<polyline points='239.00,397.00 271.00,397.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='265.82,399.99 271.00,397.00 265.82,394.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='290.00' y='402.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='145.03px' lengthAdjust='spacingAndGlyphs'>AKT / GSK3 / NRF2</text>
+<polyline points='506.00,397.00 541.00,397.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='535.82,399.99 541.00,397.00 535.82,394.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='565.00' y='402.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='155.09px' lengthAdjust='spacingAndGlyphs'>Concanavalin A in mice</text>
+<polyline points='826.00,397.00 858.00,397.00 ' style='stroke-width: 1.35; stroke: #006F65;' />
+<polygon points='852.82,399.99 858.00,397.00 852.82,394.01 ' style='stroke-width: 1.35; stroke: #006F65; fill: #006F65;' />
+<text x='880.00' y='402.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='196.67px' lengthAdjust='spacingAndGlyphs'>Lower DHE signal and MDA</text>
+<text x='1275.00' y='393.65' style='font-size: 13.00px; font-weight: bold;fill: #006F65; font-family: "Arial";' textLength='23.14px' lengthAdjust='spacingAndGlyphs'>V05</text>
+<text x='1275.00' y='410.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='47.59px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<polyline points='29.00,418.00 1440.00,418.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='24.00' y='431.00' width='1422.00' height='35.00' style='stroke-width: 0.75; stroke: none; fill: #E5EFFB;' />
+<text x='36.00' y='453.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='326.58px' lengthAdjust='spacingAndGlyphs'>Stress, transport and functional responses</text>
+<rect x='30.00' y='476.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='496.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='83.64px' lengthAdjust='spacingAndGlyphs'>Naringenin</text>
+<polyline points='239.00,491.00 271.00,491.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,493.99 271.00,491.00 265.82,488.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='496.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='68.52px' lengthAdjust='spacingAndGlyphs'>ER alpha</text>
+<polyline points='506.00,491.00 541.00,491.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,493.99 541.00,491.00 535.82,488.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='496.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='174.81px' lengthAdjust='spacingAndGlyphs'>Thermal shift in 293T cells</text>
+<polyline points='826.00,491.00 858.00,491.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,493.99 858.00,491.00 852.82,488.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='496.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='255.03px' lengthAdjust='spacingAndGlyphs'>ER alpha stabilized, ER beta did not</text>
+<text x='1275.00' y='487.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M06</text>
+<text x='1275.00' y='504.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='71.39px' lengthAdjust='spacingAndGlyphs'>Engagement</text>
+<polyline points='29.00,512.00 1440.00,512.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='520.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='540.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='83.64px' lengthAdjust='spacingAndGlyphs'>Naringenin</text>
+<polyline points='239.00,535.00 271.00,535.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,537.99 271.00,535.00 265.82,532.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='540.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='48.95px' lengthAdjust='spacingAndGlyphs'>Parkin</text>
+<polyline points='506.00,535.00 541.00,535.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,537.99 541.00,535.00 535.82,532.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='540.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='202.62px' lengthAdjust='spacingAndGlyphs'>Prkn knockout in diabetic mice</text>
+<polyline points='826.00,535.00 858.00,535.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,537.99 858.00,535.00 852.82,532.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='540.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='210.05px' lengthAdjust='spacingAndGlyphs'>Less benefit for wound repair</text>
+<text x='1275.00' y='531.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M07</text>
+<text x='1275.00' y='548.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='89.55px' lengthAdjust='spacingAndGlyphs'>Repair mediator</text>
+<polyline points='29.00,556.00 1440.00,556.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='564.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='584.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='65.84px' lengthAdjust='spacingAndGlyphs'>Daidzein</text>
+<polyline points='239.00,579.00 271.00,579.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,581.99 271.00,579.00 265.82,576.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='584.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='113.00px' lengthAdjust='spacingAndGlyphs'>SIRT3 / FOXO3</text>
+<polyline points='506.00,579.00 541.00,579.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,581.99 541.00,579.00 535.82,576.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='584.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='177.59px' lengthAdjust='spacingAndGlyphs'>Lipid stress in HepG2 cells</text>
+<polyline points='826.00,579.00 858.00,579.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,581.99 858.00,579.00 852.82,576.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='584.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='252.58px' lengthAdjust='spacingAndGlyphs'>FOXO3 loss weakened ROS control</text>
+<text x='1275.00' y='575.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M08</text>
+<text x='1275.00' y='592.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='46.19px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<polyline points='29.00,600.00 1440.00,600.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='608.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='628.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='67.64px' lengthAdjust='spacingAndGlyphs'>Glycitein</text>
+<polyline points='239.00,623.00 271.00,623.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,625.99 271.00,623.00 265.82,620.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='628.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='81.27px' lengthAdjust='spacingAndGlyphs'>JNK / AP-1</text>
+<polyline points='506.00,623.00 541.00,623.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,625.99 541.00,623.00 535.82,620.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='628.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='180.12px' lengthAdjust='spacingAndGlyphs'>Peroxide in lung fibroblasts</text>
+<polyline points='826.00,623.00 858.00,623.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,625.99 858.00,623.00 852.82,620.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='628.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='273.39px' lengthAdjust='spacingAndGlyphs'>ROS, JNK response and apoptosis fell</text>
+<text x='1275.00' y='619.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M09</text>
+<text x='1275.00' y='636.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='46.19px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<polyline points='29.00,644.00 1440.00,644.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='652.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='672.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='67.64px' lengthAdjust='spacingAndGlyphs'>Glycitein</text>
+<polyline points='239.00,667.00 271.00,667.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,669.99 271.00,667.00 265.82,664.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='672.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='56.05px' lengthAdjust='spacingAndGlyphs'>DAF-16</text>
+<polyline points='506.00,667.00 541.00,667.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,669.99 541.00,667.00 535.82,664.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='672.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='150.66px' lengthAdjust='spacingAndGlyphs'>Worm locomotor aging</text>
+<polyline points='826.00,667.00 858.00,667.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,669.99 858.00,667.00 852.82,664.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='672.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='266.70px' lengthAdjust='spacingAndGlyphs'>Knockdown removed mobility benefit</text>
+<text x='1275.00' y='663.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='23.14px' lengthAdjust='spacingAndGlyphs'>V06</text>
+<text x='1275.00' y='680.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='46.19px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<polyline points='29.00,688.00 1440.00,688.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='696.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='716.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='56.94px' lengthAdjust='spacingAndGlyphs'>Daidzin</text>
+<polyline points='239.00,711.00 271.00,711.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,713.99 271.00,711.00 265.82,708.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='716.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='53.38px' lengthAdjust='spacingAndGlyphs'>ALDH2</text>
+<polyline points='506.00,711.00 541.00,711.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,713.99 541.00,711.00 535.82,708.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='716.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='182.62px' lengthAdjust='spacingAndGlyphs'>Endothelial inhibition model</text>
+<polyline points='826.00,711.00 858.00,711.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,713.99 858.00,711.00 852.82,708.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='716.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='223.52px' lengthAdjust='spacingAndGlyphs'>Senescence markers increased</text>
+<text x='1275.00' y='707.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M10</text>
+<text x='1275.00' y='724.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='46.19px' lengthAdjust='spacingAndGlyphs'>Adverse</text>
+<polyline points='29.00,732.00 1440.00,732.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='740.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='760.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='91.08px' lengthAdjust='spacingAndGlyphs'>Ferulic Acid</text>
+<polyline points='239.00,755.00 271.00,755.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,757.99 271.00,755.00 265.82,752.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='760.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='56.05px' lengthAdjust='spacingAndGlyphs'>ACOD1</text>
+<polyline points='506.00,755.00 541.00,755.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,757.99 541.00,755.00 535.82,752.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='760.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='142.33px' lengthAdjust='spacingAndGlyphs'>Wound repair models</text>
+<polyline points='826.00,755.00 858.00,755.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,757.99 858.00,755.00 852.82,752.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='760.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='244.19px' lengthAdjust='spacingAndGlyphs'>Knockdown lost antioxidant effect</text>
+<text x='1275.00' y='751.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M13</text>
+<text x='1275.00' y='768.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='46.19px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<polyline points='29.00,776.00 1440.00,776.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='784.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='804.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='78.31px' lengthAdjust='spacingAndGlyphs'>Carnosine</text>
+<polyline points='239.00,799.00 271.00,799.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,801.99 271.00,799.00 265.82,796.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='804.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='102.33px' lengthAdjust='spacingAndGlyphs'>SIRT3 / SOD2</text>
+<polyline points='506.00,799.00 541.00,799.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,801.99 541.00,799.00 535.82,796.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='804.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='174.27px' lengthAdjust='spacingAndGlyphs'>High glucose in renal cells</text>
+<polyline points='826.00,799.00 858.00,799.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,801.99 858.00,799.00 852.82,796.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='804.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='225.14px' lengthAdjust='spacingAndGlyphs'>SOD2 activated, stress reduced</text>
+<text x='1275.00' y='795.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M15</text>
+<text x='1275.00' y='812.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='46.19px' lengthAdjust='spacingAndGlyphs'>Abstract</text>
+<polyline points='29.00,820.00 1440.00,820.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='828.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='848.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='68.53px' lengthAdjust='spacingAndGlyphs'>Anserine</text>
+<polyline points='239.00,843.00 271.00,843.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,845.99 271.00,843.00 265.82,840.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='848.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='102.33px' lengthAdjust='spacingAndGlyphs'>HO-1 / HSP70</text>
+<polyline points='506.00,843.00 541.00,843.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,845.99 541.00,843.00 535.82,840.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='848.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='174.27px' lengthAdjust='spacingAndGlyphs'>High glucose in renal cells</text>
+<polyline points='826.00,843.00 858.00,843.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,845.99 858.00,843.00 852.82,840.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='848.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='271.69px' lengthAdjust='spacingAndGlyphs'>Less carbonylation, SIRT1 unchanged</text>
+<text x='1275.00' y='839.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M16</text>
+<text x='1275.00' y='856.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='47.59px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<polyline points='29.00,864.00 1440.00,864.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='872.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='892.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='127.25px' lengthAdjust='spacingAndGlyphs'>Epigallocatechin</text>
+<polyline points='239.00,887.00 271.00,887.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,889.99 271.00,887.00 265.82,884.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='892.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='113.88px' lengthAdjust='spacingAndGlyphs'>Lipid oxidation</text>
+<polyline points='506.00,887.00 541.00,887.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,889.99 541.00,887.00 535.82,884.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='892.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='200.11px' lengthAdjust='spacingAndGlyphs'>Mouse epidermal microsomes</text>
+<polyline points='826.00,887.00 858.00,887.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,889.99 858.00,887.00 852.82,884.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='892.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='169.23px' lengthAdjust='spacingAndGlyphs'>Peroxidation decreased</text>
+<text x='1275.00' y='883.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='25.30px' lengthAdjust='spacingAndGlyphs'>M05</text>
+<text x='1275.00' y='900.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='60.20px' lengthAdjust='spacingAndGlyphs'>Phenotype</text>
+<polyline points='29.00,908.00 1440.00,908.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='30.00' y='916.00' width='203.00' height='30.00' style='stroke-width: 0.75; stroke: none; fill: #EFF4FC;' />
+<text x='41.00' y='936.73' style='font-size: 16.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='154.23px' lengthAdjust='spacingAndGlyphs'>Protocatechuic Acid</text>
+<polyline points='239.00,931.00 271.00,931.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='265.82,933.99 271.00,931.00 265.82,928.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='290.00' y='936.73' style='font-size: 16.00px; font-weight: bold;fill: #813536; font-family: "Arial";' textLength='80.08px' lengthAdjust='spacingAndGlyphs'>SOD / GPx</text>
+<polyline points='506.00,931.00 541.00,931.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='535.82,933.99 541.00,931.00 535.82,928.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='565.00' y='936.37' style='font-size: 15.00px;fill: #193449; font-family: "Arial";' textLength='181.53px' lengthAdjust='spacingAndGlyphs'>Mouse kidney, aging model</text>
+<polyline points='826.00,931.00 858.00,931.00 ' style='stroke-width: 1.35; stroke: #305F9D;' />
+<polygon points='852.82,933.99 858.00,931.00 852.82,928.01 ' style='stroke-width: 1.35; stroke: #305F9D; fill: #305F9D;' />
+<text x='880.00' y='936.37' style='font-size: 15.00px; font-weight: bold;fill: #193449; font-family: "Arial";' textLength='220.31px' lengthAdjust='spacingAndGlyphs'>Enzyme activity up, MDA down</text>
+<text x='1275.00' y='927.65' style='font-size: 13.00px; font-weight: bold;fill: #305F9D; font-family: "Arial";' textLength='23.14px' lengthAdjust='spacingAndGlyphs'>V10</text>
+<text x='1275.00' y='944.51' style='font-size: 12.60px;fill: #4A6578; font-family: "Arial";' textLength='47.59px' lengthAdjust='spacingAndGlyphs'>Readout</text>
+<polyline points='29.00,952.00 1440.00,952.00 ' style='stroke-width: 0.75; stroke: #E6EBED;' />
+<rect x='24.00' y='968.00' width='1422.00' height='69.00' style='stroke-width: 0.75; stroke: none; fill: #EFF5F6;' />
+<text x='38.00' y='993.37' style='font-size: 15.00px; font-weight: bold;fill: #102F44; font-family: "Arial";' textLength='982.72px' lengthAdjust='spacingAndGlyphs'>Separate studies can converge on a node without demonstrating a combination effect. Response direction applies to the indicated model.</text>
+<text x='38.00' y='1021.01' style='font-size: 14.00px;fill: #4A6578; font-family: "Arial";' textLength='1022.94px' lengthAdjust='spacingAndGlyphs'>Find each key under Mechanisms for the original DOI, comparator and figure location. Binding, pathway dependence and biomarker changes have distinct meanings.</text>
+</g>
+</g>
+</svg>
