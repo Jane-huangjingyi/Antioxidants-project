@@ -31,6 +31,8 @@ Methods and Results currently cover source-bounded discovery, identity reference
 
 The panel preserves the twelve compounds retained by the original rank-stability rule and adds twelve for class coverage. **Twenty** have positions in the original 51-compound ORAC-FL model. The panel includes **21 candidates for evaluation, L-ascorbic acid as a comparator and two reserves**, hesperidin and daidzin. Panel membership does not establish water compatibility or mixture performance.
 
+The [screening overview](result/figure/selection/panel_24_v1/dietary_antioxidant_workflow.png) illustrates the sequence from food sources to planned validation. Edit the [SVG](result/figure/selection/panel_24_v1/dietary_antioxidant_workflow.svg) or regenerate it with the [R script](code/29_panel_expansion/04_render_screening_overview.R).
+
 | Read in this order | Added 12 | All 24 | What to check |
 |---|---|---|---|
 | 01 Pathway atlas | [PNG](result/figure/evidence/panel_24_v1/added_12/01_pathway_atlas.png) · [SVG](result/figure/evidence/panel_24_v1/added_12/01_pathway_atlas.svg) | [PNG](result/figure/evidence/panel_24_v1/all_24/01_pathway_atlas.png) · [SVG](result/figure/evidence/panel_24_v1/all_24/01_pathway_atlas.svg) | Find the compound, read the example and use the key to look up its DOI. The matrix summarizes the full mapped set separately. |
@@ -38,6 +40,7 @@ The panel preserves the twelve compounds retained by the original rank-stability
 | 03 Pairs | [PNG](result/figure/evidence/panel_24_v1/added_12/03_pair_evidence.png) · [SVG](result/figure/evidence/panel_24_v1/added_12/03_pair_evidence.svg) | [PNG](result/figure/evidence/panel_24_v1/all_24/03_pair_evidence.png) · [SVG](result/figure/evidence/panel_24_v1/all_24/03_pair_evidence.svg) | Read study counts above the diagonal and overlap below it. The full table includes 144 cross-panel pairs. |
 | 04 Target routes | [PNG](result/figure/evidence/panel_24_v1/added_12/04_target_routes.png) · [SVG](result/figure/evidence/panel_24_v1/added_12/04_target_routes.svg) | [PNG](result/figure/evidence/panel_24_v1/all_24/04_target_routes.png) · [SVG](result/figure/evidence/panel_24_v1/all_24/04_target_routes.svg) | Follow each intervention to the measured node, biological setting and response. Arrows order the observations. |
 | 05 GO and KEGG | [PNG](result/figure/evidence/panel_24_v1/added_12/05_pathway_tests.png) · [SVG](result/figure/evidence/panel_24_v1/added_12/05_pathway_tests.svg) | [PNG](result/figure/evidence/panel_24_v1/all_24/05_pathway_tests.png) · [SVG](result/figure/evidence/panel_24_v1/all_24/05_pathway_tests.svg) | Compare the strict perturbation set and the wider measured-node set. |
+| 06 Gene sharing | Combined panel only | [PNG](result/figure/evidence/panel_24_v1/all_24/06_gene_node_sharing.png) · [SVG](result/figure/evidence/panel_24_v1/all_24/06_gene_node_sharing.svg) | Find a dot by row and column in the [node key](result/table/evidence/panel_24_v1/audit/all_24/25_gene_node_sharing.csv). Each entry in `compound_sources` links a compound to its evidence ID and DOI. |
 | Source tables | [Four distinct summaries](result/table/evidence/panel_24_v1/audit/added_12) | [Master tables](result/table/evidence/panel_24_v1/audit/all_24) | The additions use the master records plus summaries 03, 06, 08 and 14. |
 
 **Trace a result.** In either workbook open **Figure key** and copy the evidence ID to **Mechanisms**. The DOI, article link, source location, comparator and interpretation are in the same row. Use **Role links** for the taxon and Gene ID, **Gene roles** for the full inventory including readouts, and **Proteins** for the narrower subset. Read **In vivo** separately. A blank accession or rank stays unknown. For combinations use **Pairs**, then **Pair sources** and **Mixtures**. **Model papers** links directly to the observation IDs in **ORAC observations**.
@@ -46,7 +49,7 @@ The [original deliverables](result/index.md) include the unchanged [target workb
 
 ## Panel 24 reproduction
 
-Run from the repository root. The offline build uses Python 3.12 with NumPy and Pillow, R with grid, jsonlite and svglite, and Node with @oai/artifact-tool. The Python scripts and renderers read [the project paths](../config/paths.json). The current release reads the reviewed source snapshots and replays the full 51-compound fit before selecting the two views. The class and evidence workbooks refer to different review stages.
+Run from the repository root. The offline build uses Python 3.12 with NumPy and Pillow, R with grid, jsonlite, svglite and rsvg, and Node with @oai/artifact-tool. The Python scripts and renderers read [the project paths](../config/paths.json). The current release reads the reviewed source snapshots and replays the full 51-compound fit before selecting the two views. The class and evidence workbooks refer to different review stages.
 
 ```powershell
 $selection = '03_candidate_selection/13_aqueous_class_expansion/code'
@@ -56,6 +59,8 @@ $qc = '07_quality_control/code'
 .venv/Scripts/python.exe -B "$render/01_build_evidence_tables.py"
 Rscript "$render/03_1_render_class_panel.R"
 Rscript "$render/03_render_panel_figures.R"
+Rscript "$render/04_render_screening_overview.R"
+Rscript "$render/05_render_gene_node_sharing.R"
 node "$render/02_1_build_class_workbook.mjs"
 node "$render/02_build_evidence_workbooks.mjs"
 .venv/Scripts/python.exe -B "$qc/03_validate_class_panel.py"

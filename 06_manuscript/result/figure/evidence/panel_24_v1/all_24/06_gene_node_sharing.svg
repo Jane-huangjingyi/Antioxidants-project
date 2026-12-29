@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Gene sharing across the dietary antioxidant panel</title>
+<desc>106 nodes were linked to one compound and 30 to multiple compounds. Each species is counted separately.</desc>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#FFFFFF"/>
+<g id="headline">
+<rect x="0" y="0" width="1600" height="144" rx="0" fill="#123348"/>
+<text x="58" y="67" font-size="50" font-weight="700" fill="#FFFFFF" text-anchor="start" font-style="normal">30 of 136 gene nodes were shared across compounds</text>
+<text x="60" y="114" font-size="28" font-weight="400" fill="#D2E8F1" text-anchor="start" font-style="normal">Mapped evidence covered 21 of 24 dietary antioxidants across 7 species.</text>
+</g>
+<rect x="768" y="180" width="2" height="525" rx="0" fill="#D6E4E9"/>
+<g id="gene-inventory">
+<text x="58" y="208" font-size="37" font-weight="700" fill="#436FA9" text-anchor="start" font-style="normal">A</text>
+<text x="107" y="208" font-size="34" font-weight="700" fill="#152F42" text-anchor="start" font-style="normal">All mapped gene nodes</text>
+<text x="60" y="249" font-size="25" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">Each dot represents one Gene ID in one species.</text>
+<g id="node-grid">
+<circle id="gene-9606-231" data-compounds="1" cx="81" cy="299" r="14" fill="#436FA9"><title>AKR1B1 (human) | Gene ID 231 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-217" data-compounds="1" cx="119" cy="299" r="14" fill="#436FA9"><title>ALDH2 (human) | Gene ID 217 | 1 compound | Daidzin</title></circle>
+<circle id="gene-9606-246" data-compounds="1" cx="157" cy="299" r="14" fill="#436FA9"><title>ALOX15 (human) | Gene ID 246 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-240" data-compounds="1" cx="195" cy="299" r="14" fill="#436FA9"><title>ALOX5 (human) | Gene ID 240 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-362" data-compounds="1" cx="233" cy="299" r="14" fill="#436FA9"><title>AQP5 (human) | Gene ID 362 | 1 compound | Genistein</title></circle>
+<circle id="gene-9606-55054" data-compounds="1" cx="271" cy="299" r="14" fill="#436FA9"><title>ATG16L1 (human) | Gene ID 55054 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10116-113976" data-compounds="1" cx="309" cy="299" r="14" fill="#436FA9"><title>Acsl4 (rat) | Gene ID 113976 | 1 compound | Kaempferol</title></circle>
+<circle id="gene-10116-24192" data-compounds="1" cx="347" cy="299" r="14" fill="#436FA9"><title>Akr1b1 (rat) | Gene ID 24192 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-10116-24185" data-compounds="1" cx="385" cy="299" r="14" fill="#436FA9"><title>Akt1 (rat) | Gene ID 24185 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-25293" data-compounds="1" cx="423" cy="299" r="14" fill="#436FA9"><title>Aqp4 (rat) | Gene ID 25293 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10090-11911" data-compounds="1" cx="461" cy="299" r="14" fill="#436FA9"><title>Atf4 (mouse) | Gene ID 11911 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-79255" data-compounds="1" cx="499" cy="299" r="14" fill="#436FA9"><title>Atf4 (rat) | Gene ID 79255 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-9606-581" data-compounds="1" cx="537" cy="299" r="14" fill="#436FA9"><title>BAX (human) | Gene ID 581 | 1 compound | Glycitein</title></circle>
+<circle id="gene-10090-12013" data-compounds="1" cx="575" cy="299" r="14" fill="#436FA9"><title>Bach1 (mouse) | Gene ID 12013 | 1 compound | p-Coumaric acid</title></circle>
+<circle id="gene-10116-362844" data-compounds="1" cx="613" cy="299" r="14" fill="#436FA9"><title>Brd4 (rat) | Gene ID 362844 | 1 compound | Hesperidin</title></circle>
+<circle id="gene-9606-834" data-compounds="1" cx="651" cy="299" r="14" fill="#436FA9"><title>CASP1 (human) | Gene ID 834 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-493856" data-compounds="1" cx="689" cy="299" r="14" fill="#436FA9"><title>CISD2 (human) | Gene ID 493856 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-9606-1508" data-compounds="1" cx="81" cy="336" r="14" fill="#436FA9"><title>CTSB (human) | Gene ID 1508 | 1 compound | p-Coumaric acid</title></circle>
+<circle id="gene-9606-1535" data-compounds="1" cx="119" cy="336" r="14" fill="#436FA9"><title>CYBA (human) | Gene ID 1535 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-10090-12362" data-compounds="1" cx="157" cy="336" r="14" fill="#436FA9"><title>Casp1 (mouse) | Gene ID 12362 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-10116-25166" data-compounds="1" cx="195" cy="336" r="14" fill="#436FA9"><title>Casp1 (rat) | Gene ID 25166 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-10116-24248" data-compounds="1" cx="233" cy="336" r="14" fill="#436FA9"><title>Cat (rat) | Gene ID 24248 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-10090-12638" data-compounds="1" cx="271" cy="336" r="14" fill="#436FA9"><title>Cftr (mouse) | Gene ID 12638 | 1 compound | Glutathione</title></circle>
+<circle id="gene-10090-12894" data-compounds="1" cx="309" cy="336" r="14" fill="#436FA9"><title>Cpt1a (mouse) | Gene ID 12894 | 1 compound | Catechin</title></circle>
+<circle id="gene-9606-1843" data-compounds="1" cx="347" cy="336" r="14" fill="#436FA9"><title>DUSP1 (human) | Gene ID 1843 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-25253" data-compounds="1" cx="385" cy="336" r="14" fill="#436FA9"><title>Dpp4 (rat) | Gene ID 25253 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-1956" data-compounds="1" cx="423" cy="336" r="14" fill="#436FA9"><title>EGFR (human) | Gene ID 1956 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-2023" data-compounds="1" cx="461" cy="336" r="14" fill="#436FA9"><title>ENO1 (human) | Gene ID 2023 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-2113" data-compounds="1" cx="499" cy="336" r="14" fill="#436FA9"><title>ETS1 (human) | Gene ID 2113 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-2114" data-compounds="1" cx="537" cy="336" r="14" fill="#436FA9"><title>ETS2 (human) | Gene ID 2114 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-2495" data-compounds="1" cx="575" cy="336" r="14" fill="#436FA9"><title>FTH1 (human) | Gene ID 2495 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-294515" data-compounds="1" cx="613" cy="336" r="14" fill="#436FA9"><title>Foxo3 (rat) | Gene ID 294515 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-291470" data-compounds="1" cx="651" cy="336" r="14" fill="#436FA9"><title>Ftmt (rat) | Gene ID 291470 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-25150" data-compounds="1" cx="689" cy="336" r="14" fill="#436FA9"><title>Fyn (rat) | Gene ID 25150 | 1 compound | Genistein</title></circle>
+<circle id="gene-9606-2539" data-compounds="1" cx="81" cy="373" r="14" fill="#436FA9"><title>G6PD (human) | Gene ID 2539 | 1 compound | L-Ascorbic acid</title></circle>
+<circle id="gene-9606-2729" data-compounds="1" cx="119" cy="373" r="14" fill="#436FA9"><title>GCLC (human) | Gene ID 2729 | 1 compound | Catechin</title></circle>
+<circle id="gene-9606-2730" data-compounds="1" cx="157" cy="373" r="14" fill="#436FA9"><title>GCLM (human) | Gene ID 2730 | 1 compound | Catechin</title></circle>
+<circle id="gene-9606-2932" data-compounds="1" cx="195" cy="373" r="14" fill="#436FA9"><title>GSK3B (human) | Gene ID 2932 | 1 compound | L-Ascorbic acid</title></circle>
+<circle id="gene-9606-9446" data-compounds="1" cx="233" cy="373" r="14" fill="#436FA9"><title>GSTO1 (human) | Gene ID 9446 | 1 compound | L-Ascorbic acid</title></circle>
+<circle id="gene-10090-14629" data-compounds="1" cx="271" cy="373" r="14" fill="#436FA9"><title>Gclc (mouse) | Gene ID 14629 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10116-25283" data-compounds="1" cx="309" cy="373" r="14" fill="#436FA9"><title>Gclc (rat) | Gene ID 25283 | 1 compound | Catechin</title></circle>
+<circle id="gene-10090-14630" data-compounds="1" cx="347" cy="373" r="14" fill="#436FA9"><title>Gclm (mouse) | Gene ID 14630 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10116-29739" data-compounds="1" cx="385" cy="373" r="14" fill="#436FA9"><title>Gclm (rat) | Gene ID 29739 | 1 compound | Catechin</title></circle>
+<circle id="gene-10116-353316" data-compounds="1" cx="423" cy="373" r="14" fill="#436FA9"><title>Gsdme (rat) | Gene ID 353316 | 1 compound | Kaempferol</title></circle>
+<circle id="gene-10090-56637" data-compounds="1" cx="461" cy="373" r="14" fill="#436FA9"><title>Gsk3b (mouse) | Gene ID 56637 | 1 compound | Daidzein</title></circle>
+<circle id="gene-9606-3305" data-compounds="1" cx="499" cy="373" r="14" fill="#436FA9"><title>HSPA1L (human) | Gene ID 3305 | 1 compound | Hesperidin</title></circle>
+<circle id="gene-9606-3315" data-compounds="1" cx="537" cy="373" r="14" fill="#436FA9"><title>HSPB1 (human) | Gene ID 3315 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10090-15251" data-compounds="1" cx="575" cy="373" r="14" fill="#436FA9"><title>Hif1a (mouse) | Gene ID 15251 | 1 compound | Epicatechin</title></circle>
+<circle id="gene-10090-15289" data-compounds="1" cx="613" cy="373" r="14" fill="#436FA9"><title>Hmgb1 (mouse) | Gene ID 15289 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-9606-3606" data-compounds="1" cx="651" cy="373" r="14" fill="#436FA9"><title>IL18 (human) | Gene ID 3606 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-3553" data-compounds="1" cx="689" cy="373" r="14" fill="#436FA9"><title>IL1B (human) | Gene ID 3553 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-10116-24498" data-compounds="1" cx="81" cy="410" r="14" fill="#436FA9"><title>Il6 (rat) | Gene ID 24498 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-9913-280844" data-compounds="1" cx="119" cy="410" r="14" fill="#436FA9"><title>LPO (cattle) | Gene ID 280844 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-9606-2475" data-compounds="1" cx="157" cy="410" r="14" fill="#436FA9"><title>MTOR (human) | Gene ID 2475 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10090-56717" data-compounds="1" cx="195" cy="410" r="14" fill="#436FA9"><title>Mtor (mouse) | Gene ID 56717 | 1 compound | Catechin</title></circle>
+<circle id="gene-9606-653361" data-compounds="1" cx="233" cy="410" r="14" fill="#436FA9"><title>NCF1 (human) | Gene ID 653361 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-4688" data-compounds="1" cx="271" cy="410" r="14" fill="#436FA9"><title>NCF2 (human) | Gene ID 4688 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9986-100353014" data-compounds="1" cx="309" cy="410" r="14" fill="#436FA9"><title>NFE2L2 (rabbit) | Gene ID 100353014 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-4846" data-compounds="1" cx="347" cy="410" r="14" fill="#436FA9"><title>NOS3 (human) | Gene ID 4846 | 1 compound | L-Ascorbic acid</title></circle>
+<circle id="gene-9606-4851" data-compounds="1" cx="385" cy="410" r="14" fill="#436FA9"><title>NOTCH1 (human) | Gene ID 4851 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-4899" data-compounds="1" cx="423" cy="410" r="14" fill="#436FA9"><title>NRF1 (human) | Gene ID 4899 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10090-217011" data-compounds="1" cx="461" cy="410" r="14" fill="#436FA9"><title>Nle1 (mouse) | Gene ID 217011 | 1 compound | Epicatechin</title></circle>
+<circle id="gene-10090-216799" data-compounds="1" cx="499" cy="410" r="14" fill="#436FA9"><title>Nlrp3 (mouse) | Gene ID 216799 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-10116-287362" data-compounds="1" cx="537" cy="410" r="14" fill="#436FA9"><title>Nlrp3 (rat) | Gene ID 287362 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-10116-24314" data-compounds="1" cx="575" cy="410" r="14" fill="#436FA9"><title>Nqo1 (rat) | Gene ID 24314 | 1 compound | Catechin</title></circle>
+<circle id="gene-10116-26295" data-compounds="1" cx="613" cy="410" r="14" fill="#436FA9"><title>Ogt (rat) | Gene ID 26295 | 1 compound | Kaempferol</title></circle>
+<circle id="gene-9606-5290" data-compounds="1" cx="651" cy="410" r="14" fill="#436FA9"><title>PIK3CA (human) | Gene ID 5290 | 1 compound | Myricetin</title></circle>
+<circle id="gene-9606-65018" data-compounds="1" cx="689" cy="410" r="14" fill="#436FA9"><title>PINK1 (human) | Gene ID 65018 | 1 compound | Myricetin</title></circle>
+<circle id="gene-9606-5468" data-compounds="1" cx="81" cy="447" r="14" fill="#436FA9"><title>PPARG (human) | Gene ID 5468 | 1 compound | Genistein</title></circle>
+<circle id="gene-9606-10891" data-compounds="1" cx="119" cy="447" r="14" fill="#436FA9"><title>PPARGC1A (human) | Gene ID 10891 | 1 compound | Hesperidin</title></circle>
+<circle id="gene-9606-10935" data-compounds="1" cx="157" cy="447" r="14" fill="#436FA9"><title>PRDX3 (human) | Gene ID 10935 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-25824" data-compounds="1" cx="195" cy="447" r="14" fill="#436FA9"><title>PRDX5 (human) | Gene ID 25824 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-5562" data-compounds="1" cx="233" cy="447" r="14" fill="#436FA9"><title>PRKAA1 (human) | Gene ID 5562 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-5071" data-compounds="1" cx="271" cy="447" r="14" fill="#436FA9"><title>PRKN (human) | Gene ID 5071 | 1 compound | Myricetin</title></circle>
+<circle id="gene-10116-298947" data-compounds="1" cx="309" cy="447" r="14" fill="#436FA9"><title>Pik3cg (rat) | Gene ID 298947 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10090-19013" data-compounds="1" cx="347" cy="447" r="14" fill="#436FA9"><title>Ppara (mouse) | Gene ID 19013 | 1 compound | Catechin</title></circle>
+<circle id="gene-10116-78975" data-compounds="1" cx="385" cy="447" r="14" fill="#436FA9"><title>Prkaa2 (rat) | Gene ID 78975 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10090-50873" data-compounds="1" cx="423" cy="447" r="14" fill="#436FA9"><title>Prkn (mouse) | Gene ID 50873 | 1 compound | Naringenin</title></circle>
+<circle id="gene-10116-29527" data-compounds="1" cx="461" cy="447" r="14" fill="#436FA9"><title>Ptgs2 (rat) | Gene ID 29527 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10116-25622" data-compounds="1" cx="499" cy="447" r="14" fill="#436FA9"><title>Ptpn11 (rat) | Gene ID 25622 | 1 compound | Hesperidin</title></circle>
+<circle id="gene-10090-66824" data-compounds="1" cx="537" cy="447" r="14" fill="#436FA9"><title>Pycard (mouse) | Gene ID 66824 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-10116-282817" data-compounds="1" cx="575" cy="447" r="14" fill="#436FA9"><title>Pycard (rat) | Gene ID 282817 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-10116-309165" data-compounds="1" cx="613" cy="447" r="14" fill="#436FA9"><title>Rela (rat) | Gene ID 309165 | 1 compound | Catechin</title></circle>
+<circle id="gene-9606-23411" data-compounds="1" cx="651" cy="447" r="14" fill="#436FA9"><title>SIRT1 (human) | Gene ID 23411 | 1 compound | Anserine</title></circle>
+<circle id="gene-9606-51548" data-compounds="1" cx="689" cy="447" r="14" fill="#436FA9"><title>SIRT6 (human) | Gene ID 51548 | 1 compound | Myricetin</title></circle>
+<circle id="gene-9606-51547" data-compounds="1" cx="81" cy="484" r="14" fill="#436FA9"><title>SIRT7 (human) | Gene ID 51547 | 1 compound | Hesperetin</title></circle>
+<circle id="gene-9606-2542" data-compounds="1" cx="119" cy="484" r="14" fill="#436FA9"><title>SLC37A4 (human) | Gene ID 2542 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-9606-23013" data-compounds="1" cx="157" cy="484" r="14" fill="#436FA9"><title>SPEN (human) | Gene ID 23013 | 1 compound | Genistein</title></circle>
+<circle id="gene-9606-6741" data-compounds="1" cx="195" cy="484" r="14" fill="#436FA9"><title>SSB (human) | Gene ID 6741 | 1 compound | Genistein</title></circle>
+<circle id="gene-9606-6774" data-compounds="1" cx="233" cy="484" r="14" fill="#436FA9"><title>STAT3 (human) | Gene ID 6774 | 1 compound | Chlorogenic Acid</title></circle>
+<circle id="gene-10116-309757" data-compounds="1" cx="271" cy="484" r="14" fill="#436FA9"><title>Sirt1 (rat) | Gene ID 309757 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10090-64384" data-compounds="1" cx="309" cy="484" r="14" fill="#436FA9"><title>Sirt3 (mouse) | Gene ID 64384 | 1 compound | Kaempferol</title></circle>
+<circle id="gene-10116-293615" data-compounds="1" cx="347" cy="484" r="14" fill="#436FA9"><title>Sirt3 (rat) | Gene ID 293615 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10090-20655" data-compounds="1" cx="385" cy="484" r="14" fill="#436FA9"><title>Sod1 (mouse) | Gene ID 20655 | 1 compound | Epicatechin</title></circle>
+<circle id="gene-10090-20656" data-compounds="1" cx="423" cy="484" r="14" fill="#436FA9"><title>Sod2 (mouse) | Gene ID 20656 | 1 compound | Daidzein</title></circle>
+<circle id="gene-10116-24787" data-compounds="1" cx="461" cy="484" r="14" fill="#436FA9"><title>Sod2 (rat) | Gene ID 24787 | 1 compound | Quercetin</title></circle>
+<circle id="gene-10116-113894" data-compounds="1" cx="499" cy="484" r="14" fill="#436FA9"><title>Sqstm1 (rat) | Gene ID 113894 | 1 compound | Caffeic Acid</title></circle>
+<circle id="gene-9606-6929" data-compounds="1" cx="537" cy="484" r="14" fill="#436FA9"><title>TCF3 (human) | Gene ID 6929 | 1 compound | Quercetin</title></circle>
+<circle id="gene-9606-7037" data-compounds="1" cx="575" cy="484" r="14" fill="#436FA9"><title>TFRC (human) | Gene ID 7037 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-10090-21926" data-compounds="1" cx="613" cy="484" r="14" fill="#436FA9"><title>Tnf (mouse) | Gene ID 21926 | 1 compound | Daidzin</title></circle>
+<circle id="gene-10116-24835" data-compounds="1" cx="651" cy="484" r="14" fill="#436FA9"><title>Tnf (rat) | Gene ID 24835 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-10090-51789" data-compounds="1" cx="689" cy="484" r="14" fill="#436FA9"><title>Tnk2 (mouse) | Gene ID 51789 | 1 compound | p-Coumaric acid</title></circle>
+<circle id="gene-10116-24230" data-compounds="1" cx="81" cy="521" r="14" fill="#436FA9"><title>Tspo (rat) | Gene ID 24230 | 1 compound | Gallic Acid</title></circle>
+<circle id="gene-9606-11059" data-compounds="1" cx="119" cy="521" r="14" fill="#436FA9"><title>WWP1 (human) | Gene ID 11059 | 1 compound | p-Coumaric acid</title></circle>
+<circle id="gene-224308-936023" data-compounds="1" cx="157" cy="521" r="14" fill="#436FA9"><title>cotA (B. subtilis 168) | Gene ID 936023 | 1 compound | Syringic Acid</title></circle>
+<circle id="gene-6239-177343" data-compounds="1" cx="195" cy="521" r="14" fill="#436FA9"><title>skn-1 (C. elegans) | Gene ID 177343 | 1 compound | Glutathione</title></circle>
+<circle id="gene-9606-2182" data-compounds="2" cx="233" cy="521" r="14" fill="#00796F"><title>ACSL4 (human) | Gene ID 2182 | 2 compounds | Genistein | Quercetin</title></circle>
+<circle id="gene-9606-596" data-compounds="2" cx="271" cy="521" r="14" fill="#00796F"><title>BCL2 (human) | Gene ID 596 | 2 compounds | Genistein | Glycitein</title></circle>
+<circle id="gene-9606-836" data-compounds="2" cx="309" cy="521" r="14" fill="#00796F"><title>CASP3 (human) | Gene ID 836 | 2 compounds | Genistein | Glycitein</title></circle>
+<circle id="gene-9606-847" data-compounds="2" cx="347" cy="521" r="14" fill="#00796F"><title>CAT (human) | Gene ID 847 | 2 compounds | Daidzein | Genistein</title></circle>
+<circle id="gene-9606-2099" data-compounds="2" cx="385" cy="521" r="14" fill="#00796F"><title>ESR1 (human) | Gene ID 2099 | 2 compounds | Genistein | Naringenin</title></circle>
+<circle id="gene-9606-2100" data-compounds="2" cx="423" cy="521" r="14" fill="#00796F"><title>ESR2 (human) | Gene ID 2100 | 2 compounds | Genistein | Naringenin</title></circle>
+<circle id="gene-9606-2309" data-compounds="2" cx="461" cy="521" r="14" fill="#00796F"><title>FOXO3 (human) | Gene ID 2309 | 2 compounds | Daidzein | Quercetin</title></circle>
+<circle id="gene-10116-84027" data-compounds="2" cx="499" cy="521" r="14" fill="#00796F"><title>Gsk3b (rat) | Gene ID 84027 | 2 compounds | Gallic Acid | Genistein</title></circle>
+<circle id="gene-10116-117519" data-compounds="2" cx="537" cy="521" r="14" fill="#00796F"><title>Keap1 (rat) | Gene ID 117519 | 2 compounds | Caffeic Acid | Catechin</title></circle>
+<circle id="gene-10090-50490" data-compounds="2" cx="575" cy="521" r="14" fill="#00796F"><title>Nox4 (mouse) | Gene ID 50490 | 2 compounds | Gallic Acid | p-Coumaric acid</title></circle>
+<circle id="gene-10116-85431" data-compounds="2" cx="613" cy="521" r="14" fill="#00796F"><title>Nox4 (rat) | Gene ID 85431 | 2 compounds | Gallic Acid | Hesperidin</title></circle>
+<circle id="gene-10090-18104" data-compounds="2" cx="651" cy="521" r="14" fill="#00796F"><title>Nqo1 (mouse) | Gene ID 18104 | 2 compounds | Caffeic Acid | Epicatechin</title></circle>
+<circle id="gene-9606-6648" data-compounds="2" cx="689" cy="521" r="14" fill="#00796F"><title>SOD2 (human) | Gene ID 6648 | 2 compounds | Carnosine | Daidzein</title></circle>
+<circle id="gene-10116-310392" data-compounds="2" cx="81" cy="558" r="14" fill="#00796F"><title>Slc7a11 (rat) | Gene ID 310392 | 2 compounds | Kaempferol | Quercetin</title></circle>
+<circle id="gene-6239-172981" data-compounds="2" cx="119" cy="558" r="14" fill="#00796F"><title>daf-16 (C. elegans) | Gene ID 172981 | 2 compounds | Glycitein | Myricetin</title></circle>
+<circle id="gene-10090-625249" data-compounds="3" cx="157" cy="558" r="14" fill="#00796F"><title>Gpx4 (mouse) | Gene ID 625249 | 3 compounds | Catechin | Quercetin | Syringic Acid</title></circle>
+<circle id="gene-10116-29328" data-compounds="3" cx="195" cy="558" r="14" fill="#00796F"><title>Gpx4 (rat) | Gene ID 29328 | 3 compounds | Gallic Acid | Kaempferol | Quercetin</title></circle>
+<circle id="gene-10090-15368" data-compounds="3" cx="233" cy="558" r="14" fill="#00796F"><title>Hmox1 (mouse) | Gene ID 15368 | 3 compounds | Caffeic Acid | Quercetin | Syringic Acid</title></circle>
+<circle id="gene-10116-24451" data-compounds="3" cx="271" cy="558" r="14" fill="#00796F"><title>Hmox1 (rat) | Gene ID 24451 | 3 compounds | Catechin | Quercetin | Syringic Acid</title></circle>
+<circle id="gene-9606-114548" data-compounds="3" cx="309" cy="558" r="14" fill="#00796F"><title>NLRP3 (human) | Gene ID 114548 | 3 compounds | Carnosine | Chlorogenic Acid | p-Coumaric acid</title></circle>
+<circle id="gene-9606-1728" data-compounds="3" cx="347" cy="558" r="14" fill="#00796F"><title>NQO1 (human) | Gene ID 1728 | 3 compounds | Catechin | Hesperetin | Myricetin</title></circle>
+<circle id="gene-9606-23410" data-compounds="3" cx="385" cy="558" r="14" fill="#00796F"><title>SIRT3 (human) | Gene ID 23410 | 3 compounds | Carnosine | Daidzein | Quercetin</title></circle>
+<circle id="gene-9606-23657" data-compounds="3" cx="423" cy="558" r="14" fill="#00796F"><title>SLC7A11 (human) | Gene ID 23657 | 3 compounds | Chlorogenic Acid | Gallic Acid | Quercetin</title></circle>
+<circle id="gene-10090-26570" data-compounds="3" cx="461" cy="558" r="14" fill="#00796F"><title>Slc7a11 (mouse) | Gene ID 26570 | 3 compounds | Catechin | Quercetin | Syringic Acid</title></circle>
+<circle id="gene-9606-2879" data-compounds="5" cx="499" cy="558" r="14" fill="#00796F"><title>GPX4 (human) | Gene ID 2879 | 5 compounds | Chlorogenic Acid | Gallic Acid | Hesperidin | Kaempferol | Quercetin</title></circle>
+<circle id="gene-9606-3162" data-compounds="6" cx="537" cy="558" r="14" fill="#00796F"><title>HMOX1 (human) | Gene ID 3162 | 6 compounds | Anserine | Catechin | Chlorogenic Acid | Genistein | Hesperetin | Myricetin</title></circle>
+<circle id="gene-9913-280960" data-compounds="6" cx="575" cy="558" r="14" fill="#00796F"><title>XDH (cattle) | Gene ID 280960 | 6 compounds | Gallic Acid | Genistein | Hesperetin | Myricetin | Quercetin | p-Coumaric acid</title></circle>
+<circle id="gene-9606-4780" data-compounds="8" cx="613" cy="558" r="14" fill="#00796F"><title>NFE2L2 (human) | Gene ID 4780 | 8 compounds | Catechin | Chlorogenic Acid | Genistein | Hesperetin | Kaempferol | L-Ascorbic acid | Myricetin | Quercetin</title></circle>
+<circle id="gene-10116-83619" data-compounds="8" cx="651" cy="558" r="14" fill="#00796F"><title>Nfe2l2 (rat) | Gene ID 83619 | 8 compounds | Caffeic Acid | Catechin | Gallic Acid | Genistein | Kaempferol | Naringenin | Quercetin | Syringic Acid</title></circle>
+<circle id="gene-10090-18024" data-compounds="9" cx="689" cy="558" r="14" fill="#00796F"><title>Nfe2l2 (mouse) | Gene ID 18024 | 9 compounds | Caffeic Acid | Catechin | Chlorogenic Acid | Daidzein | Epicatechin | Gallic Acid | Hesperetin | Quercetin | Syringic Acid</title></circle>
+</g>
+<rect x="62" y="605" width="6" height="89" rx="3" fill="#436FA9"/>
+<text x="83" y="652" font-size="58" font-weight="700" fill="#436FA9" text-anchor="start" font-style="normal">106</text>
+<text x="197" y="650" font-size="32" font-weight="700" fill="#436FA9" text-anchor="start" font-style="normal">77.9%</text>
+<text x="84" y="691" font-size="26" font-weight="700" fill="#152F42" text-anchor="start" font-style="normal">One compound</text>
+<rect x="381" y="605" width="6" height="89" rx="3" fill="#00796F"/>
+<text x="402" y="652" font-size="58" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">30</text>
+<text x="485" y="650" font-size="32" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">22.1%</text>
+<text x="403" y="691" font-size="26" font-weight="700" fill="#152F42" text-anchor="start" font-style="normal">Two or more compounds</text>
+</g>
+<g id="shared-node-frequencies">
+<text x="817" y="208" font-size="37" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">B</text>
+<text x="865" y="208" font-size="34" font-weight="700" fill="#152F42" text-anchor="start" font-style="normal">How widely were genes shared?</text>
+<text x="818" y="249" font-size="25" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">24 of 30 (80%) were linked to two or three compounds.</text>
+<text x="882" y="305" font-size="22" font-weight="700" fill="#446478" text-anchor="middle" font-style="normal">Compounds</text>
+<text x="985" y="305" font-size="22" font-weight="700" fill="#446478" text-anchor="start" font-style="normal">Shared nodes</text>
+<text x="1307" y="305" font-size="22" font-weight="700" fill="#446478" text-anchor="start" font-style="normal">Example</text>
+<text x="1418" y="305" font-size="22" font-weight="700" fill="#446478" text-anchor="start" font-style="normal">Species</text>
+<rect x="818" y="320" width="723" height="2" rx="0" fill="#D6E4E9"/>
+<g id="degree-2">
+<text x="882" y="361" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">2</text>
+<rect x="985" y="340" width="246" height="24" rx="3" fill="#00796F"/>
+<text x="1307" y="360" font-size="23" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">SOD2</text>
+<text x="1418" y="360" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">human</text>
+<text x="1244" y="361" font-size="26" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">15</text>
+</g>
+<g id="degree-3">
+<text x="882" y="408" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">3</text>
+<rect x="985" y="387" width="147.6" height="24" rx="3" fill="#00796F"/>
+<text x="1307" y="407" font-size="23" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">NQO1</text>
+<text x="1418" y="407" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">human</text>
+<text x="1145.6" y="408" font-size="26" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">9</text>
+</g>
+<g id="degree-4">
+<text x="882" y="455" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">4</text>
+<rect x="1307" y="446" width="19" height="2" rx="0" fill="#446478"/>
+<text x="998" y="455" font-size="26" font-weight="700" fill="#446478" text-anchor="start" font-style="normal">0</text>
+</g>
+<g id="degree-5">
+<text x="882" y="502" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">5</text>
+<rect x="985" y="481" width="16.4" height="24" rx="3" fill="#00796F"/>
+<text x="1307" y="501" font-size="23" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">GPX4</text>
+<text x="1418" y="501" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">human</text>
+<text x="1014.4" y="502" font-size="26" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">1</text>
+</g>
+<g id="degree-6">
+<text x="882" y="549" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">6</text>
+<rect x="985" y="528" width="32.8" height="24" rx="3" fill="#00796F"/>
+<text x="1307" y="548" font-size="23" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">HMOX1</text>
+<text x="1418" y="548" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">human</text>
+<text x="1030.8" y="549" font-size="26" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">2</text>
+</g>
+<g id="degree-7">
+<text x="882" y="596" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">7</text>
+<rect x="1307" y="587" width="19" height="2" rx="0" fill="#446478"/>
+<text x="998" y="596" font-size="26" font-weight="700" fill="#446478" text-anchor="start" font-style="normal">0</text>
+</g>
+<g id="degree-8">
+<text x="882" y="643" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">8</text>
+<rect x="985" y="622" width="32.8" height="24" rx="3" fill="#00796F"/>
+<text x="1307" y="642" font-size="23" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">NFE2L2</text>
+<text x="1418" y="642" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">human</text>
+<text x="1030.8" y="643" font-size="26" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">2</text>
+</g>
+<g id="degree-9">
+<text x="882" y="690" font-size="26" font-weight="700" fill="#152F42" text-anchor="middle" font-style="normal">9</text>
+<rect x="985" y="669" width="16.4" height="24" rx="3" fill="#00796F"/>
+<text x="1307" y="689" font-size="23" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">Nfe2l2</text>
+<text x="1418" y="689" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">mouse</text>
+<text x="1014.4" y="690" font-size="26" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">1</text>
+</g>
+</g>
+<g id="interpretation">
+<rect x="50" y="737" width="1500" height="78" rx="12" fill="#E7F5F1"/>
+<text x="76" y="786" font-size="27" font-weight="700" fill="#00796F" text-anchor="start" font-style="normal">Most widely shared</text>
+<rect x="367" y="758" width="2" height="36" rx="0" fill="#AFD8CF"/>
+<text x="388" y="786" font-size="25" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">Nfe2l2</text>
+<text x="503" y="786" font-size="23" font-weight="400" fill="#152F42" text-anchor="start" font-style="normal">(mouse), 9 compounds</text>
+<rect x="762" y="758" width="2" height="36" rx="0" fill="#AFD8CF"/>
+<text x="783" y="786" font-size="25" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">NFE2L2</text>
+<text x="898" y="786" font-size="23" font-weight="400" fill="#152F42" text-anchor="start" font-style="normal">(human), 8 compounds</text>
+<rect x="1157" y="758" width="2" height="36" rx="0" fill="#AFD8CF"/>
+<text x="1178" y="786" font-size="25" font-weight="700" fill="#152F42" text-anchor="start" font-style="italic">Nfe2l2</text>
+<text x="1293" y="786" font-size="23" font-weight="400" fill="#152F42" text-anchor="start" font-style="normal">(rat), 8 compounds</text>
+<text x="60" y="865" font-size="23" font-weight="400" fill="#446478" text-anchor="start" font-style="normal">Links include measured responses and provisional leads. Sharing alone does not establish direct binding or synergy.</text>
+</g>
+</svg>
