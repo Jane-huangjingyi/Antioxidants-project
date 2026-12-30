@@ -1,0 +1,9 @@
+test,origin,numerator,denominator,doi,source_block,numerator_value,denominator_value,printed_ratio,first_fitted_ratio,interpretation
+A,FIRST_ROUND,AFF-0009,AFF-0076,10.1021/jf010586o,10.1021/jf010586o|OU2001_CENTRIFUGAL_75MM_PH74_37C_ACETONE,7.28,3.14,2.318471,2.177624,Same block only. No independent error or synergy inference.
+A,FIRST_ROUND,AFF-0009,AFF-0076,10.1021/jf0305231,10.1021/jf0305231|DAVALOS2004_75MM_PH74_37C_80MIN_METHANOL,10.5,5.7,1.842105,2.177624,Same block only. No independent error or synergy inference.
+A,FIRST_ROUND,AFF-0009,AFF-0076,10.1016/j.foodchem.2008.08.013,10.1016/j.foodchem.2008.08.013|TABART2009_PH_UNREPORTED_NET_AUC_240MIN_METHANOL,4.2,5.3,0.792453,2.177624,Same block only. No independent error or synergy inference.
+A,PDF_LEAD,AFF-0009,AFF-0076,10.1016/j.bioorg.2021.105458,10.1016/j.bioorg.2021.105458|TEST_A,6.8,3.4,2.0,2.177624,Same block only. No independent error or synergy inference.
+B,FIRST_ROUND,AFF-0069,AFF-0070,10.1021/jf0305231,10.1021/jf0305231|DAVALOS2004_75MM_PH74_37C_80MIN_METHANOL,6.63,4.47,1.483221,1.810092,Same block only. No independent error or synergy inference.
+B,FIRST_ROUND,AFF-0069,AFF-0070,10.3390/antiox11091784,10.3390/antiox11091784|2022_REPORTED_DOSE_2.5_UM,12.4,10.4,1.192308,1.810092,Same block only. No independent error or synergy inference.
+B,FIRST_ROUND,AFF-0069,AFF-0070,10.3390/antiox11091784,10.3390/antiox11091784|2022_REPORTED_DOSE_5_UM,12.0,9.0,1.333333,1.810092,Same block only. No independent error or synergy inference.
+B,PDF_LEAD,AFF-0069,AFF-0070,10.1016/j.ejmech.2025.118068,10.1016/j.ejmech.2025.118068|TEST_B,4.8,3.2,1.5,1.810092,Same block only. No independent error or synergy inference.
