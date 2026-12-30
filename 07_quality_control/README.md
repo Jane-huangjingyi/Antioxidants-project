@@ -1,5 +1,9 @@
 # 07. Scientific and reproducibility checks
 
+## First-round manuscript
+
+Run `python 07_quality_control/code/05_validate_part1.py` to compare the screening audit and held PDF leads with the 14-report model, display tables, original pathway matrix, SVG labels and embedded Word figures. Run `python run_pipeline.py --manuscript` to refit and redraw before checking. The [local replay](../00_project/Environment.md) additionally reopens the private exports and PDFs. The earlier source and frozen-asset tests can be run without rewriting their dated report using `python 07_quality_control/code/02_validate_workflow.py --check-only`.
+
 ## Panel 24 checks
 
 [Class validator](code/03_validate_class_panel.py) checks the reference hashes, ranking, original class workbook and figure. [Evidence validator](code/04_validate_panel_24.py) checks the two cohort views, DOI and Gene ID joins, eligibility counts, all pairs, editable figures, workbook packages and local links. Open the [QC results](result/qc/panel_24_v1/QC.md) or follow the [reproduction commands](../06_manuscript/README.md#panel-24-reproduction). The [omission tests](result/qc/panel_24_v1/audit/omissions.csv) list sensitivity to individual reports and genes.

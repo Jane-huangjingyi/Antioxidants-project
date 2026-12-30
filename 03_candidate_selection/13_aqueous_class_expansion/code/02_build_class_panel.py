@@ -76,11 +76,11 @@ def build(publish=True):
     lookup=index(read(panel_paths.asset('sources.tsv')),'key')
     assert ids.keys()==active.keys() and len(ids)==len({x['InChIKey'] for x in ids.values()})==24
     assert len(profiles)==len(inc)==193
-    # Verify why the historical display sheet has different values.
+    # Compare the independent Carthamus series only as a historical diagnostic.
     car=index(read(ROOT/'03_candidate_selection/12_evidence_expansion/run_carthamus_2026-11-27/Model_Positions.csv'),'candidate_id')
-    hist=index(read(S/'08_stability_ranking_with_values.csv'),'candidate_id')
-    assert all(abs(math.exp(float(car[i]['next_location']))-float(hist[i]['model_orac_mol_te_per_mol']))<.00051 for i in replay)
-    assert len(diag['published_value_differences_over_rounding'])==51
+    diag['carthamus_estimates_different_from_primary']=sum(
+        abs(math.exp(float(car[i]['next_location']))-r['fit_mol_TE_per_mol'])>.00051 for i,r in replay.items())
+    assert not diag['published_value_differences_over_rounding']
     mapping={c:(profiles[c]['candidate_id'] if c in profiles else {'439224':'EXT-CAR','112072':'EXT-ANS'}[c]) for c in active}
     rank_names={mapping[c]:ids[c]['Title'] for c in active}
     rank_names.update({'AFF-0071':'p-Coumaric acid','NEW-GSH':'Glutathione','AFF-0104':'L-Ascorbic acid'})

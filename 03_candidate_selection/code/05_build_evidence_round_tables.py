@@ -1,6 +1,7 @@
 """Build compound evidence coverage and compare two versioned rank tables."""
 import argparse
 import csv
+import json
 import subprocess
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -10,10 +11,13 @@ from importlib import import_module
 rank_builder = import_module("04_build_figure1_ranks")
 STEP = Path(__file__).resolve().parents[1]
 ROOT = STEP.parent
-TABLE = STEP / "06_manuscript/result/table"
+TABLE = rank_builder.TABLE
 IDENTITY = ROOT / "02_identity_and_evidence"
 BASELINE = "e4c300c4220a8c671d899149ae079336dabfbebc"
-RANK_PATH = "06_manuscript/result/table/selection/04_figure1_candidate_ranks.csv"
+RANK_PATH = (TABLE / "04_figure1_candidate_ranks.csv").relative_to(ROOT).as_posix()
+LEGACY_RANK_PATH = "03_candidate_selection/result/table/04_figure1_candidate_ranks.csv"
+# Both labels describe a separate scenario, excluded from the first-round fit.
+TRIAL_ONLY = {"CONDITIONAL_TRIAL_TABLE_UNIT", "TABLE_UNIT_RESEARCHER_CONFIRMED_INDEPENDENCE_PENDING"}
 SCOPED = {
     "CACHED_XML_SCOPE_RECORDED", "PUBLIC_FULLTEXT_SCOPE_RECORDED",
     "REUSE_RECORDED_SCOPE", "SCOPED_REVIEW_THIS_BATCH",
@@ -31,7 +35,8 @@ def snapshot(ref):
     sha = subprocess.check_output(
         ["git", "rev-parse", "--verify", f"{ref}^{{commit}}"], cwd=ROOT, text=True
     ).strip()
-    data = subprocess.check_output(["git", "show", f"{sha}:{RANK_PATH}"], cwd=ROOT)
+    path = LEGACY_RANK_PATH if sha == BASELINE else RANK_PATH
+    data = subprocess.check_output(["git", "show", f"{sha}:{path}"], cwd=ROOT)
     return sha, {r["candidate_id"]: r for r in csv.DictReader(data.decode("utf-8").splitlines())}
 
 
@@ -42,8 +47,8 @@ def main():
                         "download_raw/stage2_machine_screening/ORAC_Fulltext_Batches.csv")
     args = parser.parse_args()
     read = rank_builder.read
-    profiles = {r["candidate_id"]: r for r in read(IDENTITY / "06_manuscript/result/table/candidate_evidence_profiles.csv")}
-    coverage = {r["candidate_id"]: r for r in read(IDENTITY / "06_manuscript/result/table/01_candidate_report_coverage.csv")}
+    profiles = {r["candidate_id"]: r for r in read(rank_builder.EVIDENCE / "candidate_evidence_profiles.csv")}
+    coverage = {r["candidate_id"]: r for r in read(rank_builder.EVIDENCE / "01_candidate_report_coverage.csv")}
     first_sha, first = snapshot(BASELINE)
     current = {r["candidate_id"]: r for r in read(ROOT / RANK_PATH)}
     assert profiles.keys() == coverage.keys() == current.keys()
@@ -58,7 +63,7 @@ def main():
     provenance = IDENTITY / "inputs/provenance"
     conditional_trial = defaultdict(list)
     for row in read(provenance / "ORAC_Four_Phenolic_Acids_2025.csv"):
-        assert row["model_disposition"] == "CONDITIONAL_TRIAL_TABLE_UNIT"
+        assert row["model_disposition"] in TRIAL_ONLY and not row["independent_n"]
         assert row["candidate_id"] in profiles and row["doi"] not in observed_dois[row["candidate_id"]]
         conditional_trial[row["candidate_id"]].append(row["doi"])
     for name in ("ORAC_Control_Observations_2026-11-23.csv",
@@ -72,19 +77,22 @@ def main():
                 assert row["model_disposition"] == "EXTERNAL_DIAGNOSTIC_ONLY_SINGLE_SHARED_COMPOUND"
                 diagnostics[row["candidate_id"]].append(row["doi"])
     scoped, pending = defaultdict(set), defaultdict(set)
-    queue_available = args.queue.is_file()
-    if queue_available:
-        for r in read(args.queue):
-            bucket = scoped if r["review_status"] in SCOPED else pending
-            for cid in filter(None, r["candidate_ids"].split(";")):
-                bucket[cid].add(r["article_key"])
+    if not args.queue.is_file():
+        raise FileNotFoundError("Build ORAC_Fulltext_Batches.csv or pass --queue before replacing coverage.")
+    queue = read(args.queue)
+    summary = json.loads((rank_builder.EVIDENCE / "audit/Fulltext_Batch_Summary.json").read_text(encoding="utf-8"))
+    assert len(queue) == len({r["article_key"] for r in queue}) == summary["priority_reports"]
+    assert Counter(r["review_status"] for r in queue) == summary["review_status"]
+    for r in queue:
+        bucket = scoped if r["review_status"] in SCOPED else pending
+        for cid in filter(None, r["candidate_ids"].split(";")):
+            bucket[cid].add(r["article_key"])
 
     evidence = []
     for cid, r in current.items():
         source, profile, held_rows = coverage[cid], profiles[cid], held[cid]
         assert scoped[cid].isdisjoint(pending[cid])
-        if queue_available:
-            assert len(scoped[cid]) + len(pending[cid]) == int(source["orac_priority_name_reports"])
+        assert len(scoped[cid]) + len(pending[cid]) == int(source["orac_priority_name_reports"])
         assert observed_dois[cid] == set(filter(None, r["conditional_orac_dois"].split(";")))
         assert len(observed_dois[cid]) == int(r["conditional_orac_doi_reports"] or 0)
         evidence.append(dict(
@@ -92,8 +100,8 @@ def main():
             food_occurrence_status=profile["food_occurrence_status"],
             direct_name_report_links=source["direct_name_reports"],
             orac_priority_name_report_links=source["orac_priority_name_reports"],
-            priority_name_links_with_scope_logged=len(scoped[cid]) if queue_available else "",
-            priority_name_links_pending_scope=len(pending[cid]) if queue_available else "",
+            priority_name_links_with_scope_logged=len(scoped[cid]),
+            priority_name_links_pending_scope=len(pending[cid]),
             conditional_model_observations=counts[cid],
             conditional_model_doi_reports=int(r["conditional_orac_doi_reports"] or 0),
             conditional_model_dois=r["conditional_orac_dois"],
@@ -138,7 +146,7 @@ def main():
     write(TABLE / "05_compound_evidence_inclusion.csv", evidence)
     write(TABLE / "06_round_rank_comparison.csv", comparison)
     print(f"{len(evidence)} compounds, {sum(counts.values())} model observations, "
-          f"{len(comparison)} comparison rows, queue available={queue_available}")
+          f"{len(comparison)} comparison rows, {len(queue)} queue records")
 
 
 if __name__ == "__main__":

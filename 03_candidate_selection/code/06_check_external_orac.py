@@ -2,6 +2,7 @@
 import csv
 import math
 import subprocess
+from pathlib import PurePosixPath
 from importlib import import_module
 
 ledger = import_module("05_build_evidence_round_tables")
@@ -14,24 +15,14 @@ def baseline_training(first_sha, first):
                       for doi in filter(None, row["conditional_orac_dois"].split(";"))}
     assert len(observations) == 125
     assert {(cid, doi) for cid, doi, *_ in observations} == expected_pairs
-    table = ledger.TABLE
     for name in ("01_connected_model_input.csv", "02_harmonized_observations.csv"):
-        path = table / name
+        path = ledger.TABLE / name
+        legacy_path = PurePosixPath(ledger.LEGACY_RANK_PATH).with_name(name)
         committed = subprocess.check_output(
-            ["git", "show", f"{first_sha}:{path.relative_to(ledger.ROOT).as_posix()}"], cwd=ledger.ROOT
+            ["git", "show", f"{first_sha}:{legacy_path}"], cwd=ledger.ROOT
         )
         assert path.read_bytes().replace(b"\r\n", b"\n") == committed
-    read = ledger.rank_builder.read
-    training = [dict(candidate_id=row["candidate_id"], doi=row["doi"],
-                     source_block=row["source_block"], mean=row["mean_mol_te_per_mol"],
-                     reported_error=row["error_mol_te_per_mol"], error_type=row["error_type"])
-                for row in read(table / "01_connected_model_input.csv")]
-    training.extend(dict(candidate_id=row["candidate_id"], doi=row["doi"],
-                         source_block=row["doi"] + "|TABLE_PURE_ORAC_FL",
-                         mean=row["mean_mol_te_per_mol"], reported_error=row["sd_mol_te_per_mol"],
-                         error_type=row["error_definition"])
-                    for row in read(table / "02_harmonized_observations.csv") if row["usage"] == "CONDITIONAL")
-    return training
+    return import_module("01_fit_orac_fl").conditional_rows(ledger.TABLE)
 
 
 def main():

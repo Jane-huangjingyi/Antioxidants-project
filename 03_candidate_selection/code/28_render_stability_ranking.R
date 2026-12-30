@@ -5,8 +5,9 @@ library(jsonlite); source(file.path(root, "00_project", "paths.R"))
 d <- read.csv(file.path(tab_selection, "07_stability_priority_ranking.csv"), stringsAsFactors = FALSE)
 figdir <- fig_selection; dir.create(figdir, showWarnings = FALSE, recursive = TRUE)
 suppressPackageStartupMessages({ library(ggplot2); library(svglite) })
-d <- d[d$priority_rank <= 25, ]
-d$shift <- ifelse(d$max_rank_shift == "unavailable", 45, as.numeric(d$max_rank_shift))
+d <- d[!is.na(d$priority_rank) & d$priority_rank <= 25, ]
+stopifnot(nrow(d) == 25, all(d$max_rank_shift != "unavailable"))
+d$shift <- as.numeric(d$max_rank_shift)
 d$grp <- ifelse(d$status == "RETAIN_STABLE_WITHIN_10", "Retained (stable <=10)",
          ifelse(d$status == "HOLD_RANK_SHIFT_OVER_10", "Hold: shift >10", "Hold: unavailable on deletion"))
 d$grp <- factor(d$grp, levels = c("Retained (stable <=10)", "Hold: shift >10", "Hold: unavailable on deletion"))

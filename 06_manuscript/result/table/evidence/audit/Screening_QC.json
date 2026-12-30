@@ -1,5 +1,5 @@
 {
-  "version": "title_abstract_triage_v0.2",
+  "version": "title_abstract_triage_v0.2.1",
   "pubmed_unique_pmids": 65248,
   "europe_pmc_route_keys": 62458,
   "local_wos_accessions": 500,
@@ -32,5 +32,6 @@
     "food_occurrence": 31058,
     "conditions_or_processing": 18266
   },
+  "reports_with_direct_name_hits": 28688,
   "qc_status": "PASS_SNAPSHOT_INTEGRITY_ONLY"
 }

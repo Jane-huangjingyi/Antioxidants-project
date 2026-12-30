@@ -1,5 +1,6 @@
 """Reconcile a scoped full-text batch and test its effect on the connected ORAC model."""
 import csv
+import argparse
 import hashlib
 import json
 from collections import Counter, defaultdict
@@ -32,9 +33,15 @@ def review_queue(reviews):
     increment = {r["doi"] for r in read(PREVIOUS/"Source_Review.csv")}
     reference = IDENTITY/"inputs/provenance/results1_v1.0/original_observations.csv"
     frozen = {r["doi"] for r in read(reference)}
-    source = read(LOCAL/"Report_Screening.csv")
+    intake = LOCAL
+    if not (intake/"Report_Screening.csv").is_file():
+        previous = list((ROOT/"download_raw").glob("07*/stage2_machine_screening"))
+        if len(previous) != 1:
+            raise FileNotFoundError("Run 02_screen_public_snapshot.py to prepare the screening inputs.")
+        intake = previous[0]
+    source = read(intake/"Report_Screening.csv")
     routes = defaultdict(set)
-    for r in read(LOCAL/"Candidate_Report_Links.csv"):
+    for r in read(intake/"Candidate_Report_Links.csv"):
         if r["association"] == "NAME_LEAD":
             routes[r["article_key"]].add(r["candidate_id"])
     output = []
@@ -59,6 +66,7 @@ def review_queue(reviews):
                            review_status=status,human_review_status="NOT_REVIEWED"))
     output.sort(key=lambda r:(r["review_status"],not r["ascorbic_lead"],-r["names_linked"],r["article_key"]))
     assert len(output) == 567
+    LOCAL.mkdir(parents=True, exist_ok=True)
     write(LOCAL/"ORAC_Fulltext_Review_Queue.csv",output)
     return Counter(r["review_status"] for r in output), {k:sorted(v) for k,v in batch_hits.items()}
 
@@ -161,9 +169,20 @@ def ranking(base, conditional, protocol, profiles):
 
 
 def main():
-    profiles = {r["candidate_id"]:r for r in read(IDENTITY/"06_manuscript/result/table/candidate_evidence_profiles.csv")}
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--from-summary", action="store_true",
+                        help="Reuse the archived pre-batching counts and refit from distributed observations")
+    args = parser.parse_args()
+    profiles = {r["candidate_id"]:r for r in read(model.TAB_EVIDENCE/"candidate_evidence_profiles.csv")}
     reviews = {r["doi"]:r for r in read(FOLLOWUP/"Source_Review.csv")}
-    counts, batch = review_queue(reviews)
+    if args.from_summary:
+        saved = json.loads((model.MODEL / "02_whole_doi_validation.json").read_text(encoding="utf-8"))
+        counts = saved["priority_queue_status"]
+        batch = saved["queue_dispositions_by_reviewed_doi"]
+        assert sum(counts.values()) == 567 and set(batch) == set(reviews)
+        print("Reusing pre-batch screening metadata. Recomputing the model and validation metrics.")
+    else:
+        counts, batch = review_queue(reviews)
     prior_path = model.TABLE/"01_connected_model_input.csv"
     signature = hashlib.sha256(prior_path.read_bytes()).hexdigest()
     prior = [dict(evidence_id=r["evidence_id"],candidate_id=r["candidate_id"],doi=r["doi"],
@@ -183,7 +202,7 @@ def main():
                    queue_dispositions_by_reviewed_doi=batch,models=metrics,
                    top20_delta_against_prior=top20_delta,
                    empirical_cv_q75_descriptive=q75,prior_model_input_sha256=signature)
-    (model.MODEL/"02_whole_doi_validation.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8")
+    (model.MODEL/"02_whole_doi_validation.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8",newline="\n")
     print(json.dumps(summary,indent=2))
 
 

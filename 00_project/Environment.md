@@ -2,20 +2,26 @@
 
 On Windows, use Git long-path support when cloning: `git -c core.longpaths=true clone <repository-url>`. For an existing checkout, `git config core.longpaths true` enables it locally. The root `.gitattributes` retains original scientific source bytes and fixes active text exports to LF so source verification survives checkout on another platform.
 
-Core numerical workflow: Python 3.12 with the [pinned scientific dependencies](../03_candidate_selection/01_activity_model/requirements_structure.txt) for ORAC-FL and structure models. R figures use R >=4.3 with `ggplot2`, `svglite` and `jsonlite`. Supplementary historical graphics also use `dplyr`, `tidyr`, `readr`, `stringr`, `forcats`, `scales`, `ggrepel`, `igraph`, `ggraph` and `patchwork`. Install the dependencies in an ignored local environment:
+The first-round manuscript uses Python 3.12 with NumPy, Pillow and python-docx, plus R with ggplot2, svglite, jsonlite, patchwork and rsvg. The PDF replay uses PyMuPDF. The [structure requirements](../03_candidate_selection/01_activity_model/requirements_structure.txt) also cover RDKit and Pillow for the distinct structure and panel checks. Create an ignored virtual environment and install the packages below.
 
 ```powershell
 python -m venv .venv
 .venv/Scripts/python.exe -m pip install -r 03_candidate_selection/01_activity_model/requirements_structure.txt
-.venv/Scripts/python.exe run_pipeline.py --literature
+.venv/Scripts/python.exe -m pip install python-docx==1.2.0 PyMuPDF
 ```
 
 ```r
-install.packages(c("ggplot2", "svglite", "jsonlite"))
+install.packages(c("ggplot2", "svglite", "jsonlite", "patchwork", "rsvg"))
 ```
 
+From the repository root, run `.venv/Scripts/python.exe run_pipeline.py --manuscript` to refit from the distributed input tables, rebuild figures and Word, and compare the article with the evidence ledgers. This uses the archived screening summaries. It works without the local search exports or a Git history.
+
+For a full local replay, run `.venv/Scripts/python.exe run_pipeline.py --literature` before the manuscript command. Restore the raw exports, cached abstracts, XML, private queue history and [local source PDFs](../06_manuscript/result/table/evidence/audit/pdf_review/03_Local_PDF_Review_QC.md). The round comparison also reads commit `e4c300c` from the Git history. This command reruns screening, verification and numerical checks without updating the historical QC narrative. It leaves original files in place.
+
+The following commands reproduce earlier research stages in an activated environment. Historical figures also use dplyr, tidyr, readr, stringr, forcats, scales, ggrepel, igraph and ggraph.
+
 ```sh
-python run_pipeline.py --literature
+# Earlier analysis and graphics
 python run_pipeline.py --tables-only
 python run_pipeline.py
 python run_pipeline.py --legacy-figures

@@ -1,6 +1,6 @@
-"""Stability-priority ranking of ALL ranked compounds per the screening principle.
-Order: RETAIN_STABLE_WITHIN_10 first (by conditional rank), then HOLD_SHIFT_OVER_10 (by max shift asc),
-then HOLD_UNAVAILABLE_AFTER_DOI_DELETION. The top-12 = the retained set; 15/20 extend down the list.
+"""Order profiles by decision, then maximum rank shift, then conditional rank.
+Only the 51 modeled compounds have either rank. Unmodeled profiles follow the
+ranked records in register order, with both ranks blank.
 Run: python 03_candidate_selection/code/27_build_stability_ranking.py
 """
 import csv, sys
@@ -23,7 +23,7 @@ def cr(r):
 rows.sort(key=lambda r: (group(r), shift(r), cr(r)))
 out = []
 for i, r in enumerate(rows, 1):
-    out.append(dict(priority_rank=i, candidate_id=r["candidate_id"], compound=r["compound"],
+    out.append(dict(priority_rank=i if r["conditional_rank"] else "", candidate_id=r["candidate_id"], compound=r["compound"],
                     conditional_rank=r["conditional_rank"], status=r["validation_review_status"],
                     max_rank_shift=r["max_absolute_rank_shift"] or "unavailable",
                     orac_doi_reports=r["conditional_orac_doi_reports"], typed_sd_fraction=r["typed_sd_report_fraction"],
@@ -31,7 +31,7 @@ for i, r in enumerate(rows, 1):
 with (T / "07_stability_priority_ranking.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(out[0]), lineterminator="\n"); w.writeheader(); w.writerows(out)
 top12 = [r["compound"] for r in out[:12]]
-print("total ranked:", len(out))
+print("profiles:", len(out), "ranked:", sum(bool(r["priority_rank"]) for r in out))
 print("top12 (stability):", ", ".join(top12))
 print("13-15:", ", ".join(r["compound"] for r in out[12:15]))
 print("16-20:", ", ".join(r["compound"] for r in out[15:20]))

@@ -4,13 +4,13 @@
 
 [All 24 evidence workbook](table/evidence/panel_24_v1/All_24_Evidence.xlsx) · [Added 12 workbook](table/evidence/panel_24_v1/Added_12_Evidence.xlsx) · [Class selection](table/selection/panel_24_v1/Aqueous_Class_Panel.xlsx) · [Pathway atlas](figure/evidence/panel_24_v1/all_24/01_pathway_atlas.png) · [All figures](../README.md#panel-24-review) · [Methods and results](document/evidence/panel_24_v1/Methods_and_results.md) · [QC](../../07_quality_control/result/qc/panel_24_v1/QC.md)
 
-The extension keeps the original 12 and adds 12 for chemical coverage. The 24-compound panel has 121 eligible cells across 480 comparisons. Figure 1 and Tables 1–6 below remain the first-round manuscript package.
+The extension keeps the original 12 and adds 12 for chemical coverage. The 24-compound panel has 121 eligible cells across 480 comparisons. The original 12 have 105 eligible cells out of 240, with three held cells shown separately. For the first-round analysis use Figure 1 and Tables 4–6. Tables 1–3 document earlier discovery and review decisions.
 
 ## Original manuscript
 
-Everything needed to read the manuscript is here: main figures, main tables, and the Methods / Results / abstract text.
+Start with the [Part 1 manuscript](document/manuscript/Manuscript_Part1_Nature_Communications.docx). Review the [14 model reports](table/evidence/audit/Model_DOI_Recall_Audit.csv) and [held PDF leads](table/evidence/audit/pdf_review/04_Lead_to_Profile_Review.csv) separately.
 Canonical/process outputs remain in the stage folders and in `figure/selection|evidence|supplementary`, `table/selection|evidence|...`.
-Paths are defined once in `config/paths.json`; the package is rebuilt by `00_project/code/aggregate_article_package.py`.
+Run `python run_pipeline.py --manuscript` from the root to regenerate the package. The [environment guide](../../00_project/Environment.md) distinguishes distributed inputs and local retrieval files.
 
 ## Main figures (`figure/main/`)
 | Figure | File | Content |
@@ -32,9 +32,9 @@ Paths are defined once in `config/paths.json`; the package is rebuilt by `00_pro
 
 ## Article text (`document/manuscript/`)
 - [Abstract / Introduction / Discussion / legends](document/manuscript/04_part1_manuscript_sections.md)
-- [Methods (working)](document/manuscript/01_methods_working.md) · [Methods (full)](document/manuscript/Methods.md)
+- [Part 1 Methods](document/manuscript/01_methods_working.md) · [Earlier workflow methods](document/manuscript/Methods.md)
 - [Results](document/manuscript/02_results_working.md)
-- [Figure captions](document/manuscript/Figure_Captions.md)
+- [Earlier figure captions](document/manuscript/Figure_Captions.md)
 - [Part 1 Word manuscript](document/manuscript/Manuscript_Part1_Nature_Communications.docx)
 
 ## Supporting / process (not main)

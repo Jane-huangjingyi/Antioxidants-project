@@ -62,8 +62,13 @@ def replay():
             assert str(r[k])==ref[r['candidate_id']][k],(r,k,ref[r['candidate_id']][k])
     ids,_,_,beta=model.fit(data,'CV')
     val=dict(zip(ids,map(math.exp,beta)))
-    raw={r['candidate_id']:r['model_orac_mol_te_per_mol'] for r in read(S/'08_stability_ranking_with_values.csv')}
-    diff={i:round(val[i]-float(raw[i]),5) for i in ids if abs(val[i]-float(raw[i]))>.00051}
+    display={r['candidate_id']:r for r in read(S/'08_stability_ranking_with_values.csv') if r['conditional_rank']}
+    assert set(display)==set(ids)
+    diff={i:round(val[i]-float(display[i]['model_orac_mol_te_per_mol']),7) for i in ids
+          if abs(val[i]-float(display[i]['model_orac_mol_te_per_mol']))>.00000051}
+    assert not diff, diff
+    assert all(display[i]['conditional_rank']==ref[i]['plus_2021_conditionally'] for i in ids)
+    assert sum(int(r['n_obs']) for r in display.values())==len(data)
     primary,b,w,m=model.metrics_and_deletion(data,'CV',include_best=True)
     baseline={r['candidate_id']:r for r in read(S/'04_figure1_candidate_ranks.csv') if r['conditional_rank']}
     assert set(baseline)==set(ids)

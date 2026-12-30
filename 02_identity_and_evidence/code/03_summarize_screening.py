@@ -30,6 +30,10 @@ def screen_qc():
         (r["article_key"],r["candidate_id"]) for r in links
     })
     assert all(r["article_key"] in keys for r in links)
+    direct = Counter(r["article_key"] for r in links if r["association"] == "NAME_LEAD")
+    assert all(bool(r["matched_name_terms"]) == (r["association"] == "NAME_LEAD") for r in links)
+    assert all(int(r["candidate_name_hits"]) == direct[r["article_key"]] for r in report)
+    assert all(direct[r["article_key"]] for r in report if r["disposition"] == "HIGH_PRIORITY_ORAC_FULLTEXT")
     assert all(r["automated_exclusion"] == "NO" and r["final_inclusion"] == "NOT_ADJUDICATED" for r in report)
     assert all(r["audit_outcome"] == "PENDING" for r in sample)
     assert summary["abstract_checked"] + summary["title_only"] + summary["no_title_or_abstract"] == len(report)
@@ -52,8 +56,9 @@ def screen_qc():
         for r in rows(TABLE/"01_candidate_report_coverage.csv")
     ])
     summary["role_leads_nonexclusive"] = {label:results[role] for role,label in REPORT_ROLES.items()}
+    summary["reports_with_direct_name_hits"] = len(direct)
     summary["qc_status"] = "PASS_SNAPSHOT_INTEGRITY_ONLY"
-    (AUDIT/"Screening_QC.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8")
+    (AUDIT/"Screening_QC.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8",newline="\n")
 
 
 def readiness():

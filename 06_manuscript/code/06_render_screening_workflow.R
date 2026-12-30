@@ -42,9 +42,9 @@ stages <- list(
        heads = c("Database records", count(screen$provisional_intake_union, "records"), count(queue$priority_reports, "priority ORAC leads")),
        body = c("PubMed, Europe PMC and\navailable Web of Science export",
                 "DOI/PMID reconciliation and\nautomated title/abstract triage",
-                sprintf("%d with a logged review scope\n%d awaiting scope review",
+                sprintf("At the original checkpoint\n%d scoped / %d pending",
                         queue$priority_reports - pending, pending))),
-  list(label = "Verify", title = "Verify original measurements and harmonize units",
+  list(label = "Verify", title = "Combine targeted extraction with earlier source reviews",
        heads = c("Source and experiment", "Comparable measurements", "Evidence disposition"),
        body = c("Original figure or table,\nmaterial identity and repeats",
                 "Probe, pH, temperature, AUC,\nTrolox basis and dispersion",
@@ -163,8 +163,8 @@ draw_model <- function(y, stage, color, border) {
         "CV = reported SD / mean. Use multiplier 1 without a typed SD. Normalize weights to mean 1.",
         9.4, INK, align = "left")
   label(19.8, y - 14.5, sprintf(
-    "Whole-DOI holdout   |   %d matched observations   |   Log-RMSE %.3f",
-    fit$same_prior_test_rows, fit$same_prior_test_rmse
+    "Whole-DOI holdout   |   Log-RMSE %.3f on %d rows and %.3f on %d matched rows",
+    fit$rmse, fit$scored, fit$same_prior_test_rmse, fit$same_prior_test_rows
   ), 9.3, MUTED, align = "left")
 }
 

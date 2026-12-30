@@ -21,7 +21,7 @@ def main():
     assert {row["doi"] for row in source}.isdisjoint({row["doi"] for row in baseline})
     assert all(first[row["candidate_id"]]["conditional_rank"] for row in source)
     assert all(row["raw_unit"] == "mmol TE/mmol" and row["error_definition"] == "SEM"
-               and row["model_disposition"] == "CONDITIONAL_TRIAL_TABLE_UNIT" for row in source)
+               and row["model_disposition"] in ledger.TRIAL_ONLY and not row["independent_n"] for row in source)
     added = [dict(candidate_id=row["candidate_id"], doi=row["doi"],
                   source_block=row["doi"] + "|PH74_NET_AUC_100MIN_TABLE1",
                   mean=row["raw_mean"], reported_error=row["raw_error"], error_type="SEM")
@@ -75,7 +75,7 @@ def main():
                    baseline_holdout=base_diagnostics, trial_holdout=diagnostics,
                    matched_holdout=dict(rows=len(common), **paired_rmse))
     (directory / "Trial_Phenolic_Acid_Diagnostics.json").write_text(
-        json.dumps(summary, indent=2) + "\n", encoding="utf-8"
+        json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n"
     )
     print(json.dumps(summary, indent=2))
 

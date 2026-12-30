@@ -1,25 +1,14 @@
-# Git workflow and branch interpretation
+# Git workflow and scientific checkpoints
 
-The current working branch is `codex/systematic-antioxidant-evidence-20261117`. The reorganization starts from `c6bca4d13e33cf2ce7d1bae7e3d45e69cf4b23b4`; the earlier review, governance and Track B branches are contained in that baseline. Their approvals and HOLD states remain as recorded. A branch name is not a scientific approval.
+The reconciliation branch `codex/evidence-reconciliation-phases-1-2` starts at `94027335de5c215287e141a8c0a9aba9bbbb2524` on the aqueous class expansion line. The first-round rank reference remains `e4c300c4220a8c671d899149ae079336dabfbebc`. The earlier `codex/systematic-antioxidant-evidence-20261117` branch records a search milestone. Its date does not specify the current evidence version.
 
-## Current handling
-
-Use the current workflow branch as the single active checkout for this task. Do not merge each old branch again: the branch inventory reports whether its tip is already an ancestor. Preserve old branch names as traceable milestones; none is deleted automatically. The new organization is committed once after QC.
-
-At audit, local main pointed to `d29a6936603886e654b3cdfb24ccd3a1e76cee23`. Main was older than the reviewed working chain. This task does not silently merge or reset main, change remote defaults, or authorize database migration. After explicit integration approval, a fast-forward is sufficient if main has not diverged:
+Before sharing a result, check the current branch, its upstream and the exact commit. Use the branch or commit link to [Latest results](../Latest_Results.md) after verifying it is published. The default branch can point to an earlier analysis.
 
 ```sh
-git fetch origin
-git switch main
-git merge --ff-only codex/food-candidate-manuscript-workflow-20261105
-git push origin main
+git status -sb
+git branch -vv
+git log -1 --oneline
+git ls-remote --heads origin refs/heads/main refs/heads/codex/evidence-reconciliation-phases-1-2
 ```
 
-Those integration commands are instructions, not operations performed by this task. If `--ff-only` fails, inspect divergence and resolve deliberately; do not force-push. For a fresh clone before main integration:
-
-```sh
-git switch --track origin/codex/food-candidate-manuscript-workflow-20261105
-python run_pipeline.py --tables-only
-```
-
-Future changes should use one purpose-specific branch from the agreed current authority, retain source baselines, and commit only reviewed scope. See `07_quality_control/result/qc/table/audit/branch_inventory.json` for actual tips and containment.
+Review the working changes and run the [checks](../07_quality_control/README.md) before a selective commit. Keep licensed exports, source PDFs and record-level machine screening files under the ignored local data directory. Push the reviewed branch separately. Integration into main requires a separate decision. Preserve the frozen evidence, the original approval states and historical comparisons. The [branch inventory](../07_quality_control/result/qc/table/audit/branch_inventory.json) describes the reorganization snapshot only.

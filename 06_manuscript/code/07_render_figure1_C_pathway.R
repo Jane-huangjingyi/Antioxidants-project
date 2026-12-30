@@ -29,20 +29,35 @@ universe_label <- paste(U[1], tail(U, 1), sep = "-")
 ulab <- setNames(paste0(univ$pathway_code, "  ", univ$pathway_name), univ$pathway_code)
 uclass <- setNames(univ$pathway_class, univ$pathway_code)
 
-states <- c("FUNCTIONAL","BODY_READOUT","ABSTRACT_ONLY","CELL_ONLY","NOT_REPORTED_IN_CHECKED_SET","PENDING_EXPANSION")
+stopifnot(nrow(mat) == length(U) * length(comp_order),
+          !anyDuplicated(mat[c("compound","pathway_code")]),
+          setequal(mat$compound,comp_order), setequal(mat$pathway_code,U),
+          all(mat$solid_included %in% c("YES","NO")))
+# Keep the observed grade in the source. Eligibility drives the entire plot,
+# including its annotations, coverage bars and supplementary intersections.
+eligible <- mat$solid_included == "YES"
+observed <- mat$cell_state %in% c("FUNCTIONAL","BODY_READOUT")
+hold <- observed & !eligible
+stopifnot(all(!eligible | observed), all(nzchar(mat$integrity_flag[hold])),
+          !any(eligible & nzchar(mat$integrity_flag)))
+mat$cell_state[hold] <- "HOLD"
+states <- c("FUNCTIONAL","BODY_READOUT","ABSTRACT_ONLY","CELL_ONLY","HOLD","NOT_REPORTED_IN_CHECKED_SET","PENDING_EXPANSION")
 cols <- c(FUNCTIONAL="#08519c", BODY_READOUT="#6baed6", ABSTRACT_ONLY="#fcae91",
-          CELL_ONLY="#c994c7", NOT_REPORTED_IN_CHECKED_SET="#ffffff", PENDING_EXPANSION="#efefef")
-labs <- c(FUNCTIONAL="Functional participation (loss-of-function)",
-          BODY_READOUT="Body readout (in vivo / ex vivo / human)",
-          ABSTRACT_ONLY="Abstract-level candidate",
-          CELL_ONLY="Cell-only evidence",
-          NOT_REPORTED_IN_CHECKED_SET="No qualifying report in checked set",
+          CELL_ONLY="#c994c7", HOLD="#F5C34F", NOT_REPORTED_IN_CHECKED_SET="#EEF2F5", PENDING_EXPANSION="#a3b1b9")
+labs <- c(FUNCTIONAL="Functional evidence",
+          BODY_READOUT="Organism-level readout",
+          ABSTRACT_ONLY="Abstract only",
+          CELL_ONLY="Cells only",
+          HOLD="On hold",
+          NOT_REPORTED_IN_CHECKED_SET="No qualifying report",
           PENDING_EXPANSION="Pending search")
-n_solid <- sum(mat$cell_state %in% c("FUNCTIONAL","BODY_READOUT"))
+n_solid <- sum(eligible)
+n_hold <- sum(hold)
 n_abs <- sum(mat$cell_state=="ABSTRACT_ONLY")
 n_cell <- sum(mat$cell_state=="CELL_ONLY")
 n_nr <- sum(mat$cell_state=="NOT_REPORTED_IN_CHECKED_SET")
 n_pend <- sum(mat$cell_state=="PENDING_EXPANSION")
+stopifnot(n_solid + n_hold + n_abs + n_cell + n_nr + n_pend == nrow(mat))
 
 mat$compound <- factor(mat$compound, levels = comp_order)
 mat$xlab <- factor(unname(short[as.character(mat$compound)]), levels = comp_lab)
@@ -57,13 +72,13 @@ p_mat <- ggplot(mat, aes(x=xlab, y=plab)) +
   scale_fill_manual(values=cols, labels=labs, guide=guide_legend(nrow=2, byrow=TRUE)) +
   facet_wrap(~cl, scales="free_y", ncol=1) +
   scale_x_discrete(position="bottom") +
-  labs(x=NULL, y=NULL, fill="Evidence grade") +
+  labs(x=NULL, y=NULL, fill=NULL) +
   theme_minimal(base_size=11, base_family="sans") +
-  theme(axis.text.x=element_text(angle=45,hjust=1,vjust=1,size=8,margin=margin(t=6)),
-        axis.text.y=element_text(size=8), panel.grid=element_blank(),
+  theme(axis.text.x=element_text(angle=45,hjust=1,vjust=1,size=10,margin=margin(t=6)),
+        axis.text.y=element_text(size=9), panel.grid=element_blank(),
         strip.text=element_text(face="bold",size=10), legend.position="bottom",
         legend.key=element_rect(colour="grey75"),
-        legend.text=element_text(size=8), legend.title=element_text(size=8))
+        legend.text=element_text(size=10), legend.title=element_text(size=10))
 
 # right-margin: compounds with any evidence (incl. abstract) vs solid, per pathway
 any_ev <- mat$cell_state %in% c("FUNCTIONAL","BODY_READOUT","ABSTRACT_ONLY","CELL_ONLY")
@@ -90,13 +105,14 @@ p_cnt <- ggplot(cnt, aes(x=n, y=plab, fill=scope)) +
 p_C <- (p_mat | p_cnt) + plot_layout(widths=c(3.2,1)) +
   plot_annotation(
     title="Figure 1C  Antioxidant pathway evidence",
-    subtitle=sprintf("%s  |  %d pathways x %d retained compounds", universe_label,length(U),length(comp_order)),
-    caption=sprintf(paste0("%d full-text supported  |  %d abstract-level  |  %d cell-only  |  %d no qualifying report  |  %d pending\n",
-                          "Coverage bars: dark blue = full-text supported; orange = all mapped evidence, including abstract and cell-only."),
-                    n_solid,n_abs,n_cell,n_nr,n_pend),
+    subtitle=sprintf("%d of %d cells eligible across %d pathways and %d retained compounds",
+                     n_solid,nrow(mat),length(U),length(comp_order)),
+    caption=sprintf(paste0("%d eligible (%d functional and %d organism-level readouts)   |   %d on hold   |   %d abstract only   |   %d cells only   |   %d without a qualifying report\n",
+                          "Dark blue bars count eligible cells. Orange bars also include abstract and cell-only evidence. Both exclude holds."),
+                    n_solid,sum(mat$cell_state=="FUNCTIONAL"),sum(mat$cell_state=="BODY_READOUT"),n_hold,n_abs,n_cell,n_nr),
     theme=theme(plot.title=element_text(face="bold",size=14),
                 plot.subtitle=element_text(margin=margin(b=10)),
-                plot.caption=element_text(size=8,hjust=0,colour="grey30"),
+                plot.caption=element_text(size=9,hjust=0,colour="grey30"),
                 plot.margin=margin(10,16,10,16)))
 
 save_pair <- function(plot, path, w, h) {
@@ -141,8 +157,8 @@ p_sets <- ggplot(set_df,aes(x=n,y=y))+geom_col(fill="#6baed6",width=0.6,orientat
   scale_x_continuous(expand=expansion(mult=c(0,0.2)))+labs(x="Set size",y=NULL)+th+theme(axis.text.y=element_text(size=7),axis.line.x=element_line(color="grey60"))
 spacer <- ggplot()+theme_void()
 p_upset <- (spacer+p_isize+p_sets+p_matrix)+plot_layout(design="AB\nCD",widths=c(2.6,3),heights=c(0.6,4))+
-  plot_annotation(title="Supplementary - top-down UpSet of shared antioxidant pathways (solid evidence)",
-                  subtitle=sprintf("%s  |  %d retained compounds  |  exact combinations of full-text-supported pathways",
+  plot_annotation(title="Shared antioxidant pathways among retained compounds",
+                  subtitle=sprintf("%s  |  %d retained compounds  |  exact combinations of eligible pathways",
                                    universe_label,length(comp_order)),
                   theme=theme(plot.title=element_text(face="bold",size=11),plot.subtitle=element_text(size=8)))
 save_pair(p_upset, file.path(supp,"figure1_C_pathway_upset"), 12, 10)

@@ -493,8 +493,8 @@
 <text x='815.70' y='697.96' text-anchor='middle' style='font-size: 7.20px;fill: #4D4D4D; font-family: "Arial";' textLength='7.47px' lengthAdjust='spacingAndGlyphs'>11</text>
 <text x='841.26' y='697.96' text-anchor='middle' style='font-size: 7.20px;fill: #4D4D4D; font-family: "Arial";' textLength='8.00px' lengthAdjust='spacingAndGlyphs'>12</text>
 <text x='700.70' y='708.15' text-anchor='middle' style='font-size: 9.00px; font-family: "Arial";' textLength='133.00px' lengthAdjust='spacingAndGlyphs'>Intersection (shared pathway set)</text>
-<text x='9.96' y='26.89' style='font-size: 8.00px; font-family: "Arial";' textLength='312.91px' lengthAdjust='spacingAndGlyphs'>U1-U20  |  12 retained compounds  |  exact combinations of full-text-supported pathways</text>
-<text x='9.96' y='13.36' style='font-size: 11.00px; font-weight: bold; font-family: "Arial";' textLength='427.41px' lengthAdjust='spacingAndGlyphs'>Supplementary - top-down UpSet of shared antioxidant pathways (solid evidence)</text>
+<text x='9.96' y='26.89' style='font-size: 8.00px; font-family: "Arial";' textLength='273.77px' lengthAdjust='spacingAndGlyphs'>U1-U20  |  12 retained compounds  |  exact combinations of eligible pathways</text>
+<text x='9.96' y='13.36' style='font-size: 11.00px; font-weight: bold; font-family: "Arial";' textLength='302.69px' lengthAdjust='spacingAndGlyphs'>Shared antioxidant pathways among retained compounds</text>
 </g>
 </g>
 </svg>

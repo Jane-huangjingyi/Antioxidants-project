@@ -1,15 +1,16 @@
 """Build a shared Figure 1 ranking table from existing conditional ORAC-FL data."""
 import csv
+import sys
+from importlib import import_module
 from collections import defaultdict
 from fractions import Fraction
 from pathlib import Path
 from statistics import median
 
 STEP = Path(__file__).resolve().parents[1]
-TABLE = STEP / "06_manuscript/result/table"
-EVIDENCE = STEP.parent / "06_manuscript/result/table/evidence"
+sys.path.insert(0, str(STEP.parent / "00_project"))
+from project_paths import TAB_SELECTION as TABLE, TAB_EVIDENCE as EVIDENCE
 MAX_RANK_SHIFT = 10
-SD_TYPES = {"SD", "SD_TRIPLICATE_EXPERIMENTS"}
 SCENARIOS = ("plus_2021_conditionally", "prior", "plus_both_sensitivity",
              "only_add_2022_sensitivity", "empirical_cv_q75_sensitivity")
 
@@ -27,17 +28,9 @@ def descending_ranks(values):
 
 
 def conditional_observations():
-    prior = read(TABLE / "01_connected_model_input.csv")
-    followup = read(TABLE / "02_harmonized_observations.csv")
-    rows = [(r["candidate_id"], r["doi"], r["source_block"], float(r["mean_mol_te_per_mol"]),
-             r["error_type"] in SD_TYPES and bool(r["error_mol_te_per_mol"]))
-            for r in prior]
-    rows.extend((r["candidate_id"], r["doi"], r["doi"] + "|TABLE_PURE_ORAC_FL",
-                 float(r["mean_mol_te_per_mol"]),
-                 r["error_definition"] == "SD" and bool(r["sd_mol_te_per_mol"]))
-                for r in followup if r["usage"] == "CONDITIONAL")
-    assert len(rows) == len({row[:3] for row in rows})
-    return rows
+    model = import_module("01_fit_orac_fl")
+    return [(r["candidate_id"], r["doi"], r["source_block"], float(r["mean"]), model.cv(r) is not None)
+            for r in model.conditional_rows(TABLE)]
 
 
 def observed_relative_capacity(blocks):

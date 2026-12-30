@@ -62,7 +62,7 @@ def main():
     priority = rows(LOCAL/"ORAC_Fulltext_Review_Queue.csv")
     assert len(priority) == len({r["article_key"] for r in priority}) == 567
     keys, dois = checkpoint_ids()
-    review = AUDIT.parents[2]/"inputs/provenance/Fulltext_Scope_Review.csv"
+    review = screen.HERE.parent/"inputs/provenance/Fulltext_Scope_Review.csv"
     completed = {r["doi"]:r for r in rows(review)}
     assert completed.keys() <= {r["doi"] for r in priority}
     work = []
@@ -113,7 +113,7 @@ def main():
                    source_identity_checked_local_xml=sum(bool(r["local_xml_sha256"]) for r in work),
                    review_status=dict(sorted(Counter(r["review_status"] for r in work).items())),
                    new_scientific_inclusions_applied=0)
-    (AUDIT/"Fulltext_Batch_Summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8")
+    (AUDIT/"Fulltext_Batch_Summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8",newline="\n")
     print(json.dumps(summary,indent=2))
 
 

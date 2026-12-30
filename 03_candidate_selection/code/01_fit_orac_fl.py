@@ -8,9 +8,9 @@ from statistics import median, stdev
 import sys
 
 HERE = Path(__file__).resolve().parent
-TABLE = HERE.parent / "06_manuscript/result/table"
+sys.path.insert(0, str(HERE.parents[1] / "00_project"))
+from project_paths import TAB_SELECTION as TABLE, TAB_EVIDENCE, MODEL
 AUDIT = TABLE / "audit"
-MODEL = HERE.parent / "06_manuscript/result/model"
 BASE = HERE.parent / "08_capacity_review_validation"
 sys.path.insert(0, str(HERE.parent / "06_verified_source_update"))
 from fit_verified_source_diagnostics import design, fit_shrunk_paper_effects, np
@@ -21,6 +21,29 @@ SD_TYPES = {"SD", "SD_TRIPLICATE_EXPERIMENTS"}
 def read(path):
     with path.open(encoding="utf-8-sig", newline="") as file:
         return list(csv.DictReader(file))
+
+
+def conditional_rows(table):
+    """Load the 125 first-round ORAC-FL rows for both tables and panel replay."""
+    prior = [
+        dict(evidence_id=r["evidence_id"], candidate_id=r["candidate_id"], doi=r["doi"],
+             mean=r["mean_mol_te_per_mol"], reported_error=r["error_mol_te_per_mol"],
+             error_type=r["error_type"], source_block=r["source_block"], locator=r["locator"])
+        for r in read(table / "01_connected_model_input.csv")
+    ]
+    additions = [
+        dict(evidence_id=r["id"], candidate_id=r["candidate_id"], doi=r["doi"],
+             mean=r["mean_mol_te_per_mol"], reported_error=r["sd_mol_te_per_mol"],
+             error_type=r["error_definition"], source_block=r["doi"] + "|TABLE_PURE_ORAC_FL",
+             locator=r["locator"])
+        for r in read(table / "02_harmonized_observations.csv") if r["usage"] == "CONDITIONAL"
+    ]
+    rows = prior + additions
+    assert (len(prior), len(additions), len({r["doi"] for r in rows})) == (119, 6, 14)
+    assert len({r["candidate_id"] for r in rows}) == 51
+    assert len({r["evidence_id"] for r in rows}) == len(rows)
+    assert len({(r["candidate_id"], r["source_block"]) for r in rows}) == len(rows)
+    return rows
 
 
 def export(name, rows):
@@ -179,7 +202,7 @@ def main():
         by_study[key].append(float(v))
         if r["applied_cv"] is not None:
             by_study_cv[key].append(r["applied_cv"])
-    names = {r["candidate_id"]:r["compound_name"] for r in read(HERE.parents[1]/"06_manuscript/result/table/evidence/candidate_evidence_profiles.csv")}
+    names = {r["candidate_id"]:r["compound_name"] for r in read(TAB_EVIDENCE/"candidate_evidence_profiles.csv")}
     output=[]
     for cid in sorted(ids,key=lambda cid:ranks["updated_cv"][cid]):
         values = [median(v) for (c,d),v in by_study.items() if c==cid]
@@ -197,7 +220,7 @@ def main():
                    high_relative_sd_rows=sum(r["applied_cv"] is not None and r["applied_cv"]>=.25 for r in rows),
                    comparison=validation, provisional_shortlist=strong, stage1_snapshot_replaced=False)
     MODEL.mkdir(parents=True, exist_ok=True)
-    (MODEL/"01_orac_fl_fit_summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf8")
+    (MODEL/"01_orac_fl_fit_summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf8",newline="\n")
     print(json.dumps(summary,indent=2))
 
 

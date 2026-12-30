@@ -1,0 +1,136 @@
+{
+  "archive_comparison": {
+    "candidate_links_unchanged": true,
+    "corrected_direct_hit_counts": 3664,
+    "corrected_positive_count": 28688,
+    "disposition_changes": 0,
+    "earlier_positive_count": 30513,
+    "priority_queue_and_batches_unchanged": true
+  },
+  "automatic_exclusions": 0,
+  "combined_panel_doi_overlap": {
+    "eligible_pathway_cells": {
+      "matched_directly": 11,
+      "no_direct_doi_match": 73,
+      "repeated_intake_identifiers": 0,
+      "source_dois": 84,
+      "with_priority_record": 0
+    },
+    "mechanism": {
+      "matched_directly": 10,
+      "no_direct_doi_match": 95,
+      "repeated_intake_identifiers": 0,
+      "source_dois": 105,
+      "with_priority_record": 0
+    },
+    "model": {
+      "matched_directly": 9,
+      "no_direct_doi_match": 5,
+      "repeated_intake_identifiers": 0,
+      "source_dois": 14,
+      "with_priority_record": 7
+    },
+    "organism": {
+      "matched_directly": 2,
+      "no_direct_doi_match": 40,
+      "repeated_intake_identifiers": 0,
+      "source_dois": 42,
+      "with_priority_record": 0
+    },
+    "pairs": {
+      "matched_directly": 3,
+      "no_direct_doi_match": 12,
+      "repeated_intake_identifiers": 0,
+      "source_dois": 15,
+      "with_priority_record": 1
+    },
+    "union": {
+      "matched_directly": 28,
+      "no_direct_doi_match": 169,
+      "repeated_intake_identifiers": 0,
+      "source_dois": 197,
+      "with_priority_record": 7
+    }
+  },
+  "final_systematic_inclusion_completed": false,
+  "identifier_check": {
+    "flagged_groups": 90,
+    "flagged_rows": 187,
+    "independent_studies_counted": false,
+    "no_doi_or_pmid": 6055,
+    "priority_rows_in_collisions": 0,
+    "provisional_groups_including_flagged": 76286,
+    "provisional_records": 76383,
+    "repeated_doi_keys": 90,
+    "repeated_pmid_keys": 90
+  },
+  "machine_sample": {
+    "corrected_name_counts": 12,
+    "human_decisions": 0,
+    "review_routes": {
+      "CHECK_ASSAY_COMPARISON": 1,
+      "EXISTING_OTHER_ROUTE": 50,
+      "KEEP_HOLD_OR_RECONCILE_IDENTIFIERS": 50,
+      "LOW_NO_NEW_SIGNAL": 24,
+      "PRIORITY_QUEUE": 25,
+      "TITLE_ONLY_FOLLOWUP": 25
+    },
+    "rows": 175,
+    "rows_per_original_stratum": 25
+  },
+  "model_controls": {
+    "audit_routes": {
+      "CHECK_ASSAY_COMPARISON": 1,
+      "CHECK_ORAC_OR_PROBE": 1,
+      "PRE_2020_HISTORICAL_REFERENCE": 5,
+      "PRIORITY_QUEUE": 7
+    },
+    "independent_validation": false,
+    "matched_by_doi": 9,
+    "observations_by_route": {
+      "CHECK_ASSAY_COMPARISON": 3,
+      "CHECK_ORAC_OR_PROBE": 1,
+      "PRE_2020_HISTORICAL_REFERENCE": 54,
+      "PRIORITY_QUEUE": 67
+    },
+    "original_routes": {
+      "HIGH_PRIORITY_ORAC_FULLTEXT": 7,
+      "LOW_PRIORITY_OR_UNRESOLVED": 2,
+      "NO_DIRECT_DOI_MATCH": 5
+    },
+    "unique_model_dois": 14
+  },
+  "new_model_inclusions": 0,
+  "original_title_only": {
+    "cached_abstracts_rescreened": 526,
+    "core_files_scanned": 241,
+    "new_signal_rows": 24,
+    "remaining_without_accepted_abstract": 10433,
+    "rows": 10959,
+    "sources": {
+      "Europe_PMC": 10898,
+      "Europe_PMC;PubMed": 32,
+      "PubMed": 29
+    },
+    "supplemental_named_ORAC_leads": 24,
+    "with_identifier_or_title_or_text_conflict": 23
+  },
+  "screen_version": "title_abstract_triage_v0.2.1",
+  "supplemental_review": {
+    "by_original_route": {
+      "EVIDENCE_ROLE_FULLTEXT_QUEUE": 2,
+      "LOW_PRIORITY_OR_UNRESOLVED": 1068,
+      "TITLE_ONLY_ABSTRACT_PENDING": 98
+    },
+    "by_signal": {
+      "CHECK_ASSAY_COMPARISON": 195,
+      "CHECK_ORAC_OR_PROBE": 973
+    },
+    "queued": 1168,
+    "signals_kept_on_hold_outside_queue": {
+      "IDENTIFIER_OR_CORRECTION_HOLD": 37,
+      "TITLE_ONLY_ABSTRACT_PENDING": 1
+    },
+    "title_only_rows": 100
+  }
+}

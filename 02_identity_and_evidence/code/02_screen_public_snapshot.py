@@ -12,8 +12,10 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 STAGE = HERE.parent / "05_multidatabase_retrieval"
 CACHE = HERE.parent / "01_systematic_supplement/inputs/stage2_v1_1/pubmed_v1"
-LOCAL = ROOT / "download_raw/stage2_machine_screening"
-VERSION = "title_abstract_triage_v0.2"
+RAW = ROOT / "download_raw"
+LOCAL = RAW / "stage2_machine_screening"  # Derived data only. Leave the archived screen intact.
+VERSION = "title_abstract_triage_v0.2.1"
+SAMPLE_SEED = "title_abstract_triage_v0.2"  # Recheck exactly the original 25 records per stratum.
 
 METHODS = {
     "ORAC_FAMILY": r"\borac\b|oxygen radical absorb(?:ance|tion) capacity",
@@ -28,11 +30,28 @@ DETECTION = re.compile(r"\b(?:hplc|uplc|lc-ms|gc-ms|chromatograph\w+|spectrometr
 FOOD = re.compile(r"\b(?:food|dietary|edible|fruit|vegetable|tea|coffee|cocoa|grain|wine|milk|seed|spice)\w*\b")
 FACTORS = re.compile(r"\b(?:processing|storage|temperature|ripening|cultivar|stability|solvent|ph|extraction|cooking|fermentation)\b")
 METHOD_PATTERNS = {tag:re.compile(expr) for tag,expr in METHODS.items()}
+# Supplementary signals are kept outside the routing logic. No candidate name is
+# required. The comparison route deliberately covers papers that omit ORAC.
+ORAC_BROAD = re.compile(r"(?<![a-z0-9])(?:[hl][- ]?)?orac(?:[- ]?fl)?(?![a-z0-9])|"
+                        r"oxygen[- ]radical[s]?[- ]absorb(?:ance|tion)")
+INITIATOR = re.compile(r"\b(?:aaph|abap|peroxyl)\b")
+COMPARISON = re.compile(r"\b(?:compar\w*|different|various|multiple|several|evaluat\w*)\b")
+ASSAY = re.compile(r"\b(?:assays?|tests?|methods?|techniques?|protocols?)\b")
 REFERENCE = HERE.parent/"inputs/provenance/results1_v1.0"
-PROFILE_FILE = HERE.parent/"06_manuscript/result/table/candidate_evidence_profiles.csv"
-TABLE = HERE.parent/"06_manuscript/result/table"
+TABLE = ROOT/"06_manuscript/result/table/evidence"
+PROFILE_FILE = TABLE/"candidate_evidence_profiles.csv"
 AUDIT = TABLE/"audit"
 SEARCH_ALIASES = HERE.parent/"06_machine_screening/Search_Alias_Leads.csv"
+
+
+def source_dir(folder):
+    """Identify a single licensed intake or archived screening directory, never the replay."""
+    choices = [p for p in RAW.glob("07_*/" + folder) if p.is_dir()]
+    if folder == "stage2_institutional" and (RAW / folder).is_dir():
+        choices.append(RAW / folder)
+    if len(choices) != 1:
+        raise ValueError(f"Expected one local {folder} directory, found {choices}")
+    return choices[0]
 
 
 def rows(path):
@@ -116,6 +135,19 @@ def make_roles(text, has_abstract):
     return tags, role
 
 
+def recall_signals(title, text):
+    """Flag missed opportunities without changing the archived dispositions."""
+    signals = []
+    if ORAC_BROAD.search(text) or METHOD_PATTERNS["ORAC_FAMILY"].search(text):
+        signals.append("ORAC_TEXT")
+    if "fluorescein" in text and INITIATOR.search(text):
+        signals.append("PROBE_AND_INITIATOR")
+    title = normalized(title)
+    if "antioxid" in title and COMPARISON.search(title) and ASSAY.search(title):
+        signals.append("ASSAY_COMPARISON_TITLE")
+    return ";".join(signals)
+
+
 def main():
     LOCAL.mkdir(parents=True,exist_ok=True)
     europe = {r["article_key"]:r for r in rows(CACHE.parent/"Public_Article_Register.csv")}
@@ -146,7 +178,7 @@ def main():
         add(key,row["doi"],row["PMID"],row["title"],abstract,"PubMed",row["reconciliation_status"],
             linked,notice,correction,review)
     wos_status = {}
-    intake = LOCAL.parent/"stage2_institutional"
+    intake = source_dir("stage2_institutional")
     for row in rows(intake/"WoS_Local_Reconciliation.csv"):
         wos_status[row["accession"]] = row
     for row in rows(intake/"Institutional_Normalized_Records.csv"):
@@ -163,7 +195,7 @@ def main():
         legacy_links[row["article_key"]].add(row["candidate_id"])
         if row["candidate_id"] in names:
             inherited_totals[row["candidate_id"]].add(row["article_key"])
-    report, links = [], []
+    report, links, signals = [], [], []
     counts = Counter()
     cross = defaultdict(Counter)
     audit_groups = defaultdict(list)
@@ -178,6 +210,7 @@ def main():
             else:
                 ambiguous.add(term)
         tags,roles=make_roles(text,r["has_abstract"])
+        signals.append(dict(article_key=key, extra_signals=recall_signals(r["title"], text)))
         if r["retracted"] or r["notice"]:
             disposition="RETRACTION_RECORD_HOLD"
         elif r["correction"] or r.get("identifier_hold") or key.startswith("PENDING_PMID:"):
@@ -196,12 +229,14 @@ def main():
             disposition="LOW_PRIORITY_OR_UNRESOLVED"
         candidates= set(mentions) | (legacy_links[key] & names.keys())
         for cid in sorted(candidates):
-            direct=bool(mentions[cid])
+            # Inherited-only associations must not create empty direct-name keys.
+            terms = mentions.get(cid, ())
+            direct = bool(terms)
             cross[cid]["union_report_links"]+=1
             cross[cid]["direct_name_reports"]+=direct
             cross[cid]["orac_priority_name_reports"]+=bool(direct and disposition=="HIGH_PRIORITY_ORAC_FULLTEXT")
             links.append(dict(article_key=key,doi=r["doi"],candidate_id=cid,compound=names[cid],
-                              matched_name_terms=";".join(sorted(mentions[cid])),
+                              matched_name_terms=";".join(sorted(terms)),
                               evidence_role_leads=";".join(roles),assay_mentions=";".join(tags),
                               association="NAME_LEAD" if direct else "INHERITED_LINK_ONLY",
                               status="PENDING_MATERIAL_AND_ELIGIBILITY"))
@@ -215,6 +250,7 @@ def main():
         audit_groups[disposition].append(row)
     save(LOCAL/"Report_Screening.csv",report)
     save(LOCAL/"Candidate_Report_Links.csv",links)
+    save(LOCAL/"Recall_Signals.csv",signals)
     controls=[]
     for row in rows(STAGE/"Public_Database_DOI_Controls.csv"):
         matched=[r for r in report if r["doi"].lower()==row["doi"].lower()]
@@ -224,7 +260,7 @@ def main():
     save(AUDIT/"Anchor_Recall_Pilot.csv",controls)
     sample=[]
     for status, group in sorted(audit_groups.items()):
-        selected=sorted(group,key=lambda r:hashlib.sha256((VERSION+r["article_key"]).encode()).digest())[:25]
+        selected=sorted(group,key=lambda r:hashlib.sha256((SAMPLE_SEED+r["article_key"]).encode()).digest())[:25]
         sample.extend(dict(**r,audit_outcome="PENDING") for r in selected)
     save(LOCAL/"Recall_Audit_Sample.csv",sample)
     save(TABLE/"01_candidate_report_coverage.csv",[
@@ -257,7 +293,7 @@ def main():
                  candidate_report_links=len(links),audit_sample_rows=len(sample),
                  automated_exclusions=0,final_systematic_inclusion_completed=False,
                  dates="Search window 2020-01-01 to 2026-11-17; article-level first-publication eligibility pending")
-    (AUDIT/"Screening_Summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf8")
+    (AUDIT/"Screening_Summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf8",newline="\n")
     print(json.dumps(summary,indent=2))
 
 
